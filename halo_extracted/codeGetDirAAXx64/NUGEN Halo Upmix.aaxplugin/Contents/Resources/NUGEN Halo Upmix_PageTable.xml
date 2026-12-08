@@ -1,0 +1,2281 @@
+<?xml version='1.0' encoding='US-ASCII' standalone='yes'?>
+<PageTables vers='1.0.0.0'>
+	<PageTableLayouts>
+		<Plugin manID='NGAU' prodID='UPX0' plugID='UPX2'>
+			<Desc>NUGEN Halo Upmix Stereo to 5.1 Native</Desc>
+			<Layout>NUGEN Halo Upmi 5x6ch Layout</Layout>
+		</Plugin><!--manID='NGAU' prodID='UPX0' plugID='UPX2'-->
+		<Plugin manID='NGAU' prodID='UPX0' plugID='UPX3'>
+			<Desc>NUGEN Halo Upmix Stereo to 7.1 Native</Desc>
+			<Layout>NUGEN Halo Upmi 8x16ch Layout</Layout>
+		</Plugin><!--manID='NGAU' prodID='UPX0' plugID='UPX3'-->
+		<Plugin manID='NGAU' prodID='UPX0' plugID='UPX4'>
+			<Desc>NUGEN Halo Upmix LCR Native</Desc>
+			<Layout>NUGEN Halo Upmi 5x6ch Layout</Layout>
+		</Plugin><!--manID='NGAU' prodID='UPX0' plugID='UPX4'-->
+		<Plugin manID='NGAU' prodID='UPX0' plugID='UPX5'>
+			<Desc>NUGEN Halo Upmix Quad to Ambisonics (1st Order) Native</Desc>
+			<Layout>NUGEN Halo Upmi 8x16ch Layout</Layout>
+		</Plugin><!--manID='NGAU' prodID='UPX0' plugID='UPX5'-->
+		<Plugin manID='NGAU' prodID='UPX0' plugID='UPX6'>
+			<Desc>NUGEN Halo Upmix LCRS Native</Desc>
+			<Layout>NUGEN Halo Upmi 8x16ch Layout</Layout>
+		</Plugin><!--manID='NGAU' prodID='UPX0' plugID='UPX6'-->
+		<Plugin manID='NGAU' prodID='UPX0' plugID='UPX7'>
+			<Desc>NUGEN Halo Upmix 5.0 Native</Desc>
+			<Layout>NUGEN Halo Upmi 5x6ch Layout</Layout>
+		</Plugin><!--manID='NGAU' prodID='UPX0' plugID='UPX7'-->
+		<Plugin manID='NGAU' prodID='UPX0' plugID='UPX8'>
+			<Desc>NUGEN Halo Upmix 5.1 Native</Desc>
+			<Layout>NUGEN Halo Upmi 5x6ch Layout</Layout>
+		</Plugin><!--manID='NGAU' prodID='UPX0' plugID='UPX8'-->
+		<Plugin manID='NGAU' prodID='UPX0' plugID='UPX9'>
+			<Desc>NUGEN Halo Upmix 6.0 Native</Desc>
+			<Layout>NUGEN Halo Upmi 5x6ch Layout</Layout>
+		</Plugin><!--manID='NGAU' prodID='UPX0' plugID='UPX9'-->
+		<Plugin manID='NGAU' prodID='UPX0' plugID='UPX:'>
+			<Desc>NUGEN Halo Upmix 7.0 Native</Desc>
+			<Layout>NUGEN Halo Upmi 8x16ch Layout</Layout>
+		</Plugin><!--manID='NGAU' prodID='UPX0' plugID='UPX:'-->
+		<Plugin manID='NGAU' prodID='UPX0' plugID='UPXA'>
+			<Desc>NUGEN Halo Upmix LCRS to 6.0 Native</Desc>
+			<Layout>NUGEN Halo Upmi 5x6ch Layout</Layout>
+		</Plugin><!--manID='NGAU' prodID='UPX0' plugID='UPXA'-->
+		<Plugin manID='NGAU' prodID='UPX0' plugID='UPXB'>
+			<Desc>NUGEN Halo Upmix Quad to 7.1 Native</Desc>
+			<Layout>NUGEN Halo Upmi 8x16ch Layout</Layout>
+		</Plugin><!--manID='NGAU' prodID='UPX0' plugID='UPXB'-->
+		<Plugin manID='NGAU' prodID='UPX0' plugID='UPXC'>
+			<Desc>NUGEN Halo Upmix LCRS to 7.1 SDDS Native</Desc>
+			<Layout>NUGEN Halo Upmi 8x16ch Layout</Layout>
+		</Plugin><!--manID='NGAU' prodID='UPX0' plugID='UPXC'-->
+		<Plugin manID='NGAU' prodID='UPX0' plugID='UPXD'>
+			<Desc>NUGEN Halo Upmix 5.0 to 5.1 Native</Desc>
+			<Layout>NUGEN Halo Upmi 5x6ch Layout</Layout>
+		</Plugin><!--manID='NGAU' prodID='UPX0' plugID='UPXD'-->
+		<Plugin manID='NGAU' prodID='UPX0' plugID='UPXE'>
+			<Desc>NUGEN Halo Upmix 5.0 to 7.1 Native</Desc>
+			<Layout>NUGEN Halo Upmi 8x16ch Layout</Layout>
+		</Plugin><!--manID='NGAU' prodID='UPX0' plugID='UPXE'-->
+		<Plugin manID='NGAU' prodID='UPX0' plugID='UPXF'>
+			<Desc>NUGEN Halo Upmix 5.1 to 7.1 Native</Desc>
+			<Layout>NUGEN Halo Upmi 8x16ch Layout</Layout>
+		</Plugin><!--manID='NGAU' prodID='UPX0' plugID='UPXF'-->
+		<Plugin manID='NGAU' prodID='UPX0' plugID='UPXG'>
+			<Desc>NUGEN Halo Upmix 6.0 to 7.1 SDDS Native</Desc>
+			<Layout>NUGEN Halo Upmi 8x16ch Layout</Layout>
+		</Plugin><!--manID='NGAU' prodID='UPX0' plugID='UPXG'-->
+		<Plugin manID='NGAU' prodID='UPX0' plugID='UPXH'>
+			<Desc>NUGEN Halo Upmix 7.0 to 7.1 Native</Desc>
+			<Layout>NUGEN Halo Upmi 8x16ch Layout</Layout>
+		</Plugin><!--manID='NGAU' prodID='UPX0' plugID='UPXH'-->
+		<Plugin manID='NGAU' prodID='UPX0' plugID='UPXI'>
+			<Desc>NUGEN Halo Upmix 7.0 SDDS to 7.1 SDDS Native</Desc>
+			<Layout>NUGEN Halo Upmi 8x16ch Layout</Layout>
+		</Plugin><!--manID='NGAU' prodID='UPX0' plugID='UPXI'-->
+		<Plugin manID='NGAU' prodID='UPX0' plugID='UPXJ'>
+			<Desc>NUGEN Halo Upmix Stereo to 7.1.2 Native</Desc>
+			<Layout>NUGEN Halo Upmi 8x16ch Layout</Layout>
+		</Plugin><!--manID='NGAU' prodID='UPX0' plugID='UPXJ'-->
+		<Plugin manID='NGAU' prodID='UPX0' plugID='UPXK'>
+			<Desc>NUGEN Halo Upmix LCR to 7.1.2 Native</Desc>
+			<Layout>NUGEN Halo Upmi 8x16ch Layout</Layout>
+		</Plugin><!--manID='NGAU' prodID='UPX0' plugID='UPXK'-->
+		<Plugin manID='NGAU' prodID='UPX0' plugID='UPXL'>
+			<Desc>NUGEN Halo Upmix Quad to 7.1.2 Native</Desc>
+			<Layout>NUGEN Halo Upmi 8x16ch Layout</Layout>
+		</Plugin><!--manID='NGAU' prodID='UPX0' plugID='UPXL'-->
+		<Plugin manID='NGAU' prodID='UPX0' plugID='UPXM'>
+			<Desc>NUGEN Halo Upmix 5.0 to 7.1.2 Native</Desc>
+			<Layout>NUGEN Halo Upmi 8x16ch Layout</Layout>
+		</Plugin><!--manID='NGAU' prodID='UPX0' plugID='UPXM'-->
+		<Plugin manID='NGAU' prodID='UPX0' plugID='UPXN'>
+			<Desc>NUGEN Halo Upmix 5.1 to 7.1.2 Native</Desc>
+			<Layout>NUGEN Halo Upmi 8x16ch Layout</Layout>
+		</Plugin><!--manID='NGAU' prodID='UPX0' plugID='UPXN'-->
+		<Plugin manID='NGAU' prodID='UPX0' plugID='UPXO'>
+			<Desc>NUGEN Halo Upmix 7.0 to 7.1.2 Native</Desc>
+			<Layout>NUGEN Halo Upmi 8x16ch Layout</Layout>
+		</Plugin><!--manID='NGAU' prodID='UPX0' plugID='UPXO'-->
+		<Plugin manID='NGAU' prodID='UPX0' plugID='UPXP'>
+			<Desc>NUGEN Halo Upmix 7.1 to 7.1.2 Native</Desc>
+			<Layout>NUGEN Halo Upmi 8x16ch Layout</Layout>
+		</Plugin><!--manID='NGAU' prodID='UPX0' plugID='UPXP'-->
+		<Plugin manID='NGAU' prodID='UPX0' plugID='UPXQ'>
+			<Desc>NUGEN Halo Upmix 7.1.2 Native</Desc>
+			<Layout>NUGEN Halo Upmi 8x16ch Layout</Layout>
+		</Plugin><!--manID='NGAU' prodID='UPX0' plugID='UPXQ'-->
+		<Plugin manID='NGAU' prodID='UPX0' plugID='UPXR'>
+			<Desc>NUGEN Halo Upmix Stereo to Ambisonics (1st Order) Native</Desc>
+			<Layout>NUGEN Halo Upmi 8x16ch Layout</Layout>
+		</Plugin><!--manID='NGAU' prodID='UPX0' plugID='UPXR'-->
+		<Plugin manID='NGAU' prodID='UPX0' plugID='UPXS'>
+			<Desc>NUGEN Halo Upmix LCR to Ambisonics (1st Order) Native</Desc>
+			<Layout>NUGEN Halo Upmi 8x16ch Layout</Layout>
+		</Plugin><!--manID='NGAU' prodID='UPX0' plugID='UPXS'-->
+		<Plugin manID='NGAU' prodID='UPX0' plugID='UPXT'>
+			<Desc>NUGEN Halo Upmix Quad to Ambisonics (1st Order) Native</Desc>
+			<Layout>NUGEN Halo Upmi 8x16ch Layout</Layout>
+		</Plugin><!--manID='NGAU' prodID='UPX0' plugID='UPXT'-->
+		<Plugin manID='NGAU' prodID='UPX0' plugID='UPXU'>
+			<Desc>NUGEN Halo Upmix LCRS Native</Desc>
+			<Layout>NUGEN Halo Upmi 8x16ch Layout</Layout>
+		</Plugin><!--manID='NGAU' prodID='UPX0' plugID='UPXU'-->
+		<Plugin manID='NGAU' prodID='UPX0' plugID='UPXV'>
+			<Desc>NUGEN Halo Upmix 5.0 to Ambisonics (1st Order) Native</Desc>
+			<Layout>NUGEN Halo Upmi 8x16ch Layout</Layout>
+		</Plugin><!--manID='NGAU' prodID='UPX0' plugID='UPXV'-->
+		<Plugin manID='NGAU' prodID='UPX0' plugID='UPXW'>
+			<Desc>NUGEN Halo Upmix 5.1 to Ambisonics (1st Order) Native</Desc>
+			<Layout>NUGEN Halo Upmi 8x16ch Layout</Layout>
+		</Plugin><!--manID='NGAU' prodID='UPX0' plugID='UPXW'-->
+		<Plugin manID='NGAU' prodID='UPX0' plugID='UPXX'>
+			<Desc>NUGEN Halo Upmix 6.0 to LCRS Native</Desc>
+			<Layout>NUGEN Halo Upmi 8x16ch Layout</Layout>
+		</Plugin><!--manID='NGAU' prodID='UPX0' plugID='UPXX'-->
+		<Plugin manID='NGAU' prodID='UPX0' plugID='UPXY'>
+			<Desc>NUGEN Halo Upmix 7.0 to Ambisonics (1st Order) Native</Desc>
+			<Layout>NUGEN Halo Upmi 8x16ch Layout</Layout>
+		</Plugin><!--manID='NGAU' prodID='UPX0' plugID='UPXY'-->
+		<Plugin manID='NGAU' prodID='UPX0' plugID='UPXZ'>
+			<Desc>NUGEN Halo Upmix 7.0 SDDS to LCRS Native</Desc>
+			<Layout>NUGEN Halo Upmi 8x16ch Layout</Layout>
+		</Plugin><!--manID='NGAU' prodID='UPX0' plugID='UPXZ'-->
+		<Plugin manID='NGAU' prodID='UPX0' plugID='UPXh'>
+			<Desc>NUGEN Halo Upmix Stereo to Ambisonics (2nd Order) Native</Desc>
+			<Layout>NUGEN Halo Upmi 8x16ch Layout</Layout>
+		</Plugin><!--manID='NGAU' prodID='UPX0' plugID='UPXh'-->
+		<Plugin manID='NGAU' prodID='UPX0' plugID='UPXi'>
+			<Desc>NUGEN Halo Upmix LCR to Ambisonics (2nd Order) Native</Desc>
+			<Layout>NUGEN Halo Upmi 8x16ch Layout</Layout>
+		</Plugin><!--manID='NGAU' prodID='UPX0' plugID='UPXi'-->
+		<Plugin manID='NGAU' prodID='UPX0' plugID='UPXj'>
+			<Desc>NUGEN Halo Upmix Quad to Ambisonics (2nd Order) Native</Desc>
+			<Layout>NUGEN Halo Upmi 8x16ch Layout</Layout>
+		</Plugin><!--manID='NGAU' prodID='UPX0' plugID='UPXj'-->
+		<Plugin manID='NGAU' prodID='UPX0' plugID='UPXk'>
+			<Desc>NUGEN Halo Upmix 5.0 to Ambisonics (2nd Order) Native</Desc>
+			<Layout>NUGEN Halo Upmi 8x16ch Layout</Layout>
+		</Plugin><!--manID='NGAU' prodID='UPX0' plugID='UPXk'-->
+		<Plugin manID='NGAU' prodID='UPX0' plugID='UPXl'>
+			<Desc>NUGEN Halo Upmix 5.1 to Ambisonics (2nd Order) Native</Desc>
+			<Layout>NUGEN Halo Upmi 8x16ch Layout</Layout>
+		</Plugin><!--manID='NGAU' prodID='UPX0' plugID='UPXl'-->
+		<Plugin manID='NGAU' prodID='UPX0' plugID='UPXm'>
+			<Desc>NUGEN Halo Upmix 7.0 to Ambisonics (2nd Order) Native</Desc>
+			<Layout>NUGEN Halo Upmi 8x16ch Layout</Layout>
+		</Plugin><!--manID='NGAU' prodID='UPX0' plugID='UPXm'-->
+		<Plugin manID='NGAU' prodID='UPX0' plugID='UPXn'>
+			<Desc>NUGEN Halo Upmix 7.1 to Ambisonics (2nd Order) Native</Desc>
+			<Layout>NUGEN Halo Upmi 8x16ch Layout</Layout>
+		</Plugin><!--manID='NGAU' prodID='UPX0' plugID='UPXn'-->
+		<Plugin manID='NGAU' prodID='UPX0' plugID='UPXo'>
+			<Desc>NUGEN Halo Upmix 7.0 SDDS Native</Desc>
+			<Layout>NUGEN Halo Upmi 8x16ch Layout</Layout>
+		</Plugin><!--manID='NGAU' prodID='UPX0' plugID='UPXo'-->
+		<Plugin manID='NGAU' prodID='UPX0' plugID='UPXq'>
+			<Desc>NUGEN Halo Upmix 7.1 SDDS Native</Desc>
+			<Layout>NUGEN Halo Upmi 8x16ch Layout</Layout>
+		</Plugin><!--manID='NGAU' prodID='UPX0' plugID='UPXq'-->
+		<Plugin manID='NGAU' prodID='UPX0' plugID='UPXr'>
+			<Desc>NUGEN Halo Upmix 7.1 Native</Desc>
+			<Layout>NUGEN Halo Upmi 8x16ch Layout</Layout>
+		</Plugin><!--manID='NGAU' prodID='UPX0' plugID='UPXr'-->
+		<Plugin manID='NGAU' prodID='UPX0' plugID='UPXs'>
+			<Desc>NUGEN Halo Upmix LCR to 5.1 Native</Desc>
+			<Layout>NUGEN Halo Upmi 5x6ch Layout</Layout>
+		</Plugin><!--manID='NGAU' prodID='UPX0' plugID='UPXs'-->
+		<Plugin manID='NGAU' prodID='UPX0' plugID='UPXt'>
+			<Desc>NUGEN Halo Upmix LCR to 7.1 Native</Desc>
+			<Layout>NUGEN Halo Upmi 8x16ch Layout</Layout>
+		</Plugin><!--manID='NGAU' prodID='UPX0' plugID='UPXt'-->
+		<Plugin manID='NGAU' prodID='UPX0' plugID='UPXu'>
+			<Desc>NUGEN Halo Upmix Quad to 5.1 Native</Desc>
+			<Layout>NUGEN Halo Upmi 5x6ch Layout</Layout>
+		</Plugin><!--manID='NGAU' prodID='UPX0' plugID='UPXu'-->
+		<Plugin manID='NGAU' prodID='UPX0' plugID='UPXv'>
+			<Desc>NUGEN Halo Upmix 7.1 to Ambisonics (1st Order) Native</Desc>
+			<Layout>NUGEN Halo Upmi 8x16ch Layout</Layout>
+		</Plugin><!--manID='NGAU' prodID='UPX0' plugID='UPXv'-->
+		<Plugin manID='NGAU' prodID='UPX0' plugID='UPXw'>
+			<Desc>NUGEN Halo Upmix 7.1 SDDS to LCRS Native</Desc>
+			<Layout>NUGEN Halo Upmi 8x16ch Layout</Layout>
+		</Plugin><!--manID='NGAU' prodID='UPX0' plugID='UPXw'-->
+		<Plugin manID='NGAU' prodID='UPX0' plugID='UPY0'>
+			<Desc>NUGEN Halo Upmix Stereo to Ambisonics (3rd Order) Native</Desc>
+			<Layout>NUGEN Halo Upmi 8x16ch Layout</Layout>
+		</Plugin><!--manID='NGAU' prodID='UPX0' plugID='UPY0'-->
+		<Plugin manID='NGAU' prodID='UPX0' plugID='UPY1'>
+			<Desc>NUGEN Halo Upmix LCR to Ambisonics (3rd Order) Native</Desc>
+			<Layout>NUGEN Halo Upmi 8x16ch Layout</Layout>
+		</Plugin><!--manID='NGAU' prodID='UPX0' plugID='UPY1'-->
+		<Plugin manID='NGAU' prodID='UPX0' plugID='UPY2'>
+			<Desc>NUGEN Halo Upmix Quad to Ambisonics (3rd Order) Native</Desc>
+			<Layout>NUGEN Halo Upmi 8x16ch Layout</Layout>
+		</Plugin><!--manID='NGAU' prodID='UPX0' plugID='UPY2'-->
+		<Plugin manID='NGAU' prodID='UPX0' plugID='UPY3'>
+			<Desc>NUGEN Halo Upmix 5.0 to Ambisonics (3rd Order) Native</Desc>
+			<Layout>NUGEN Halo Upmi 8x16ch Layout</Layout>
+		</Plugin><!--manID='NGAU' prodID='UPX0' plugID='UPY3'-->
+		<Plugin manID='NGAU' prodID='UPX0' plugID='UPY4'>
+			<Desc>NUGEN Halo Upmix 5.1 to Ambisonics (3rd Order) Native</Desc>
+			<Layout>NUGEN Halo Upmi 8x16ch Layout</Layout>
+		</Plugin><!--manID='NGAU' prodID='UPX0' plugID='UPY4'-->
+		<Plugin manID='NGAU' prodID='UPX0' plugID='UPY5'>
+			<Desc>NUGEN Halo Upmix 7.0 to Ambisonics (3rd Order) Native</Desc>
+			<Layout>NUGEN Halo Upmi 8x16ch Layout</Layout>
+		</Plugin><!--manID='NGAU' prodID='UPX0' plugID='UPY5'-->
+		<Plugin manID='NGAU' prodID='UPX0' plugID='UPY6'>
+			<Desc>NUGEN Halo Upmix 7.1 to Ambisonics (3rd Order) Native</Desc>
+			<Layout>NUGEN Halo Upmi 8x16ch Layout</Layout>
+		</Plugin><!--manID='NGAU' prodID='UPX0' plugID='UPY6'-->
+		<PTLayout name='NUGEN Halo Upmi 5x6ch Layout'>
+			<PageTable type='Av48' pgsz='96'>
+				<Page num='1'>
+					<Cell row='1' col='1' knobID="" inOutButtonID="" selectButtonID=""/>
+					<Cell row='2' col='1' knobID="Vert. Link" inOutButtonID="Vert. Link" selectButtonID=""/>
+					<Cell row='3' col='1' knobID="Dialog Aggress." inOutButtonID="Dialog Isolate" selectButtonID=""/>
+					<Cell row='4' col='1' knobID="Divergence" inOutButtonID="Master Bypass" selectButtonID=""/>
+					<Cell row='1' col='2' knobID="" inOutButtonID="" selectButtonID=""/>
+					<Cell row='2' col='2' knobID="Vert. On Phase" inOutButtonID="" selectButtonID=""/>
+					<Cell row='3' col='2' knobID="C LF Freq" inOutButtonID="C LF Split" selectButtonID=""/>
+					<Cell row='4' col='2' knobID="Fade" inOutButtonID="" selectButtonID=""/>
+					<Cell row='1' col='3' knobID="" inOutButtonID="" selectButtonID=""/>
+					<Cell row='2' col='3' knobID="Vert. Off Phase" inOutButtonID="" selectButtonID=""/>
+					<Cell row='3' col='3' knobID="LF Divergence" inOutButtonID="Listen C LF" selectButtonID=""/>
+					<Cell row='4' col='3' knobID="Fade Rears" inOutButtonID="" selectButtonID=""/>
+					<Cell row='1' col='4' knobID="" inOutButtonID="" selectButtonID=""/>
+					<Cell row='2' col='4' knobID="V. Exclude C" inOutButtonID="V. Exclude C" selectButtonID=""/>
+					<Cell row='3' col='4' knobID="Exclude C" inOutButtonID="Exclude C" selectButtonID=""/>
+					<Cell row='4' col='4' knobID="Diffusion" inOutButtonID="" selectButtonID=""/>
+					<Cell row='1' col='5' knobID="" inOutButtonID="" selectButtonID=""/>
+					<Cell row='2' col='5' knobID="V. Exclude LFE" inOutButtonID="V. Exclude LFE" selectButtonID=""/>
+					<Cell row='3' col='5' knobID="Exclude LFE" inOutButtonID="Exclude LFE" selectButtonID=""/>
+					<Cell row='4' col='5' knobID="Shelf Gain" inOutButtonID="Rear Shelf Filter" selectButtonID="Shelf Freq"/>
+					<Cell row='1' col='6' knobID="" inOutButtonID="" selectButtonID=""/>
+					<Cell row='2' col='6' knobID="V. Shelf Gain" inOutButtonID="V. Shelf Filter" selectButtonID="V. Shelf Freq"/>
+					<Cell row='3' col='6' knobID="Arc Link" inOutButtonID="Arc Link" selectButtonID=""/>
+					<Cell row='4' col='6' knobID="LFE Gain" inOutButtonID="LFE" selectButtonID="LFE Freq"/>
+					<Cell row='1' col='7' knobID="" inOutButtonID="" selectButtonID=""/>
+					<Cell row='2' col='7' knobID="Mix Type" inOutButtonID="" selectButtonID="Input Mix Type"/>
+					<Cell row='3' col='7' knobID="Back Boost" inOutButtonID="Back Boost" selectButtonID=""/>
+					<Cell row='4' col='7' knobID="Exc. LFE Gain" inOutButtonID="LFE Split" selectButtonID=""/>
+					<Cell row='1' col='8' knobID="Downmix Exact" inOutButtonID="Downmix Exact" selectButtonID=""/>
+					<Cell row='2' col='8' knobID="Listen Downmix" inOutButtonID="Listen Downmix" selectButtonID=""/>
+					<Cell row='3' col='8' knobID="Listen Upmix" inOutButtonID="Listen Upmix" selectButtonID=""/>
+					<Cell row='4' col='8' knobID="Listen Source" inOutButtonID="Listen Source" selectButtonID=""/>
+				</Page><!--num='1'-->
+				<Page num='2'>
+					<Cell row='1' col='1' knobID="Trim LFE" inOutButtonID="Mute LFE" selectButtonID="Solo LFE"/>
+					<Cell row='2' col='1' knobID="Trim C" inOutButtonID="Mute C" selectButtonID="Solo C"/>
+					<Cell row='3' col='1' knobID="Trim R" inOutButtonID="Mute R" selectButtonID="Solo R"/>
+					<Cell row='4' col='1' knobID="Trim L" inOutButtonID="Mute L" selectButtonID="Solo L"/>
+					<Cell row='1' col='2' knobID="Trim Rsr" inOutButtonID="Mute Rsr" selectButtonID="Solo Rsr"/>
+					<Cell row='2' col='2' knobID="Trim Lsr" inOutButtonID="Mute Lsr" selectButtonID="Solo Lsr"/>
+					<Cell row='3' col='2' knobID="Trim Rs" inOutButtonID="Mute Rs" selectButtonID="Solo Rs"/>
+					<Cell row='4' col='2' knobID="Trim Ls" inOutButtonID="Mute Ls" selectButtonID="Solo Ls"/>
+					<Cell row='1' col='3' knobID="Trim Rts" inOutButtonID="Mute Rts" selectButtonID="Solo Rts"/>
+					<Cell row='2' col='3' knobID="Trim Lts" inOutButtonID="Mute Lts" selectButtonID="Solo Lts"/>
+					<Cell row='3' col='3' knobID="Trim Rtm" inOutButtonID="Mute Rtm" selectButtonID="Solo Rtm"/>
+					<Cell row='4' col='3' knobID="Trim Ltm" inOutButtonID="Mute Ltm" selectButtonID="Solo Ltm"/>
+					<Cell row='1' col='4' knobID="" inOutButtonID="" selectButtonID=""/>
+					<Cell row='2' col='4' knobID="" inOutButtonID="" selectButtonID=""/>
+					<Cell row='3' col='4' knobID="Trim Trr" inOutButtonID="Mute Trr" selectButtonID="Solo Trr"/>
+					<Cell row='4' col='4' knobID="Trim Trl" inOutButtonID="Mute Trl" selectButtonID="Solo Trl"/>
+					<Cell row='1' col='5' knobID="Trim Source R" inOutButtonID="Mute Source R" selectButtonID=""/>
+					<Cell row='2' col='5' knobID="Trim Source L" inOutButtonID="Mute Source L" selectButtonID=""/>
+					<Cell row='3' col='5' knobID="Mute Downmix R" inOutButtonID="Mute Downmix R" selectButtonID=""/>
+					<Cell row='4' col='5' knobID="Mute Downmix L" inOutButtonID="Mute Downmix L" selectButtonID=""/>
+					<Cell row='1' col='6' knobID="" inOutButtonID="" selectButtonID=""/>
+					<Cell row='2' col='6' knobID="Mute Source M3" inOutButtonID="Mute Source M3" selectButtonID=""/>
+					<Cell row='3' col='6' knobID="Mute Source M2" inOutButtonID="Mute Source M2" selectButtonID=""/>
+					<Cell row='4' col='6' knobID="Mute Source M1" inOutButtonID="Mute Source M1" selectButtonID=""/>
+					<Cell row='1' col='7' knobID="Downmix LsrRsr Coeff" inOutButtonID="" selectButtonID=""/>
+					<Cell row='2' col='7' knobID="Downmix LsRs Coeff" inOutButtonID="" selectButtonID=""/>
+					<Cell row='3' col='7' knobID="Downmix Lfe Coeff" inOutButtonID="" selectButtonID=""/>
+					<Cell row='4' col='7' knobID="Downmix C Coeff" inOutButtonID="" selectButtonID=""/>
+					<Cell row='1' col='8' knobID="Ambisonic " inOutButtonID="" selectButtonID="Ambisonic "/>
+					<Cell row='2' col='8' knobID="" inOutButtonID="" selectButtonID=""/>
+					<Cell row='3' col='8' knobID="Bypass" inOutButtonID="Bypass" selectButtonID=""/>
+					<Cell row='4' col='8' knobID="Master Bypass" inOutButtonID="Master Bypass" selectButtonID=""/>
+				</Page><!--num='2'-->
+			</PageTable><!--type='Av48' pgsz='96'-->
+			<PageTable type='Av81' pgsz='24'>
+				<Page num='1'>
+					<Cell row='1' col='1' knobID="" inOutButtonID="" selectButtonID=""/>
+					<Cell row='2' col='1' knobID="Exc. LFE Gain" inOutButtonID="LFE Split" selectButtonID=""/>
+					<Cell row='3' col='1' knobID="LFE Gain" inOutButtonID="LFE" selectButtonID="LFE Freq"/>
+					<Cell row='4' col='1' knobID="Shelf Gain" inOutButtonID="Rear Shelf Filter" selectButtonID="Shelf Freq"/>
+					<Cell row='5' col='1' knobID="Diffusion" inOutButtonID="" selectButtonID=""/>
+					<Cell row='6' col='1' knobID="Fade Rears" inOutButtonID="" selectButtonID=""/>
+					<Cell row='7' col='1' knobID="Fade" inOutButtonID="" selectButtonID=""/>
+					<Cell row='8' col='1' knobID="Divergence" inOutButtonID="Master Bypass" selectButtonID=""/>
+				</Page><!--num='1'-->
+				<Page num='2'>
+					<Cell row='1' col='1' knobID="" inOutButtonID="" selectButtonID=""/>
+					<Cell row='2' col='1' knobID="LF Divergence" inOutButtonID="Listen C LF" selectButtonID=""/>
+					<Cell row='3' col='1' knobID="C LF Freq" inOutButtonID="C LF Split" selectButtonID=""/>
+					<Cell row='4' col='1' knobID="Dialog Aggress." inOutButtonID="Dialog Isolate" selectButtonID=""/>
+					<Cell row='5' col='1' knobID="Downmix Exact" inOutButtonID="Downmix Exact" selectButtonID=""/>
+					<Cell row='6' col='1' knobID="Listen Downmix" inOutButtonID="Listen Downmix" selectButtonID=""/>
+					<Cell row='7' col='1' knobID="Listen Upmix" inOutButtonID="Listen Upmix" selectButtonID=""/>
+					<Cell row='8' col='1' knobID="Listen Source" inOutButtonID="Listen Source" selectButtonID=""/>
+				</Page><!--num='2'-->
+				<Page num='3'>
+					<Cell row='1' col='1' knobID="" inOutButtonID="" selectButtonID=""/>
+					<Cell row='2' col='1' knobID="Vert. Off Phase" inOutButtonID="" selectButtonID=""/>
+					<Cell row='3' col='1' knobID="Vert. On Phase" inOutButtonID="" selectButtonID=""/>
+					<Cell row='4' col='1' knobID="Vert. Link" inOutButtonID="Vert. Link" selectButtonID=""/>
+					<Cell row='5' col='1' knobID="Back Boost" inOutButtonID="Back Boost" selectButtonID=""/>
+					<Cell row='6' col='1' knobID="Arc Link" inOutButtonID="Arc Link" selectButtonID=""/>
+					<Cell row='7' col='1' knobID="Exclude LFE" inOutButtonID="Exclude LFE" selectButtonID=""/>
+					<Cell row='8' col='1' knobID="Exclude C" inOutButtonID="Exclude C" selectButtonID=""/>
+				</Page><!--num='3'-->
+				<Page num='4'>
+					<Cell row='1' col='1' knobID="" inOutButtonID="" selectButtonID=""/>
+					<Cell row='2' col='1' knobID="" inOutButtonID="" selectButtonID=""/>
+					<Cell row='3' col='1' knobID="" inOutButtonID="" selectButtonID=""/>
+					<Cell row='4' col='1' knobID="" inOutButtonID="" selectButtonID=""/>
+					<Cell row='5' col='1' knobID="Mix Type" inOutButtonID="" selectButtonID="Input Mix Type"/>
+					<Cell row='6' col='1' knobID="V. Shelf Gain" inOutButtonID="V. Shelf Filter" selectButtonID="V. Shelf Freq"/>
+					<Cell row='7' col='1' knobID="V. Exclude LFE" inOutButtonID="V. Exclude LFE" selectButtonID=""/>
+					<Cell row='8' col='1' knobID="V. Exclude C" inOutButtonID="V. Exclude C" selectButtonID=""/>
+				</Page><!--num='4'-->
+				<Page num='5'>
+					<Cell row='1' col='1' knobID="Trim Rsr" inOutButtonID="Mute Rsr" selectButtonID="Solo Rsr"/>
+					<Cell row='2' col='1' knobID="Trim Lsr" inOutButtonID="Mute Lsr" selectButtonID="Solo Lsr"/>
+					<Cell row='3' col='1' knobID="Trim Rs" inOutButtonID="Mute Rs" selectButtonID="Solo Rs"/>
+					<Cell row='4' col='1' knobID="Trim Ls" inOutButtonID="Mute Ls" selectButtonID="Solo Ls"/>
+					<Cell row='5' col='1' knobID="Trim LFE" inOutButtonID="Mute LFE" selectButtonID="Solo LFE"/>
+					<Cell row='6' col='1' knobID="Trim C" inOutButtonID="Mute C" selectButtonID="Solo C"/>
+					<Cell row='7' col='1' knobID="Trim R" inOutButtonID="Mute R" selectButtonID="Solo R"/>
+					<Cell row='8' col='1' knobID="Trim L" inOutButtonID="Mute L" selectButtonID="Solo L"/>
+				</Page><!--num='5'-->
+				<Page num='6'>
+					<Cell row='1' col='1' knobID="Trim Source R" inOutButtonID="Mute Source R" selectButtonID=""/>
+					<Cell row='2' col='1' knobID="Trim Source L" inOutButtonID="Mute Source L" selectButtonID=""/>
+					<Cell row='3' col='1' knobID="Trim Trr" inOutButtonID="Mute Trr" selectButtonID="Solo Trr"/>
+					<Cell row='4' col='1' knobID="Trim Trl" inOutButtonID="Mute Trl" selectButtonID="Solo Trl"/>
+					<Cell row='5' col='1' knobID="Trim Rts" inOutButtonID="Mute Rts" selectButtonID="Solo Rts"/>
+					<Cell row='6' col='1' knobID="Trim Lts" inOutButtonID="Mute Lts" selectButtonID="Solo Lts"/>
+					<Cell row='7' col='1' knobID="Trim Rtm" inOutButtonID="Mute Rtm" selectButtonID="Solo Rtm"/>
+					<Cell row='8' col='1' knobID="Trim Ltm" inOutButtonID="Mute Ltm" selectButtonID="Solo Ltm"/>
+				</Page><!--num='6'-->
+				<Page num='7'>
+					<Cell row='1' col='1' knobID="" inOutButtonID="" selectButtonID=""/>
+					<Cell row='2' col='1' knobID="" inOutButtonID="" selectButtonID=""/>
+					<Cell row='3' col='1' knobID="" inOutButtonID="" selectButtonID=""/>
+					<Cell row='4' col='1' knobID="Mute Source M3" inOutButtonID="Mute Source M3" selectButtonID=""/>
+					<Cell row='5' col='1' knobID="Mute Source M2" inOutButtonID="Mute Source M2" selectButtonID=""/>
+					<Cell row='6' col='1' knobID="Mute Source M1" inOutButtonID="Mute Source M1" selectButtonID=""/>
+					<Cell row='7' col='1' knobID="Mute Downmix R" inOutButtonID="Mute Downmix R" selectButtonID=""/>
+					<Cell row='8' col='1' knobID="Mute Downmix L" inOutButtonID="Mute Downmix L" selectButtonID=""/>
+				</Page><!--num='7'-->
+				<Page num='8'>
+					<Cell row='1' col='1' knobID="Ambisonic " inOutButtonID="" selectButtonID="Ambisonic "/>
+					<Cell row='2' col='1' knobID="" inOutButtonID="" selectButtonID=""/>
+					<Cell row='3' col='1' knobID="Bypass" inOutButtonID="Bypass" selectButtonID=""/>
+					<Cell row='4' col='1' knobID="Master Bypass" inOutButtonID="Master Bypass" selectButtonID=""/>
+					<Cell row='5' col='1' knobID="Downmix LsrRsr Coeff" inOutButtonID="" selectButtonID=""/>
+					<Cell row='6' col='1' knobID="Downmix LsRs Coeff" inOutButtonID="" selectButtonID=""/>
+					<Cell row='7' col='1' knobID="Downmix Lfe Coeff" inOutButtonID="" selectButtonID=""/>
+					<Cell row='8' col='1' knobID="Downmix C Coeff" inOutButtonID="" selectButtonID=""/>
+				</Page><!--num='8'-->
+			</PageTable><!--type='Av81' pgsz='24'-->
+			<PageTable type='PgTL' pgsz='1'>
+				<Page num='1'>
+					<ID>Master Bypass</ID>
+				</Page><!--num='1'-->
+				<Page num='2'>
+					<ID>Dialog Isolate</ID>
+				</Page><!--num='2'-->
+				<Page num='3'>
+					<ID>Dialog Aggress.</ID>
+				</Page><!--num='3'-->
+				<Page num='4'>
+					<ID>Shelf Freq</ID>
+				</Page><!--num='4'-->
+				<Page num='5'>
+					<ID>Shelf Gain</ID>
+				</Page><!--num='5'-->
+				<Page num='6'>
+					<ID>Rear Shelf Filter</ID>
+				</Page><!--num='6'-->
+				<Page num='7'>
+					<ID>LFE</ID>
+				</Page><!--num='7'-->
+				<Page num='8'>
+					<ID>LFE Freq</ID>
+				</Page><!--num='8'-->
+				<Page num='9'>
+					<ID>LFE Split</ID>
+				</Page><!--num='9'-->
+				<Page num='10'>
+					<ID>LFE Gain</ID>
+				</Page><!--num='10'-->
+				<Page num='11'>
+					<ID>Divergence</ID>
+				</Page><!--num='11'-->
+				<Page num='12'>
+					<ID>Fade</ID>
+				</Page><!--num='12'-->
+				<Page num='13'>
+					<ID>Fade Rears</ID>
+				</Page><!--num='13'-->
+				<Page num='14'>
+					<ID>Diffusion</ID>
+				</Page><!--num='14'-->
+				<Page num='15'>
+					<ID>Back Boost</ID>
+				</Page><!--num='15'-->
+				<Page num='16'>
+					<ID>C LF Split</ID>
+				</Page><!--num='16'-->
+				<Page num='17'>
+					<ID>LF Divergence</ID>
+				</Page><!--num='17'-->
+				<Page num='18'>
+					<ID>C LF Freq</ID>
+				</Page><!--num='18'-->
+				<Page num='19'>
+					<ID>Downmix C Coeff</ID>
+				</Page><!--num='19'-->
+				<Page num='20'>
+					<ID>Downmix LsRs Coeff</ID>
+				</Page><!--num='20'-->
+				<Page num='21'>
+					<ID>Downmix LsrRsr Coeff</ID>
+				</Page><!--num='21'-->
+				<Page num='22'>
+					<ID>Downmix Lfe Coeff</ID>
+				</Page><!--num='22'-->
+				<Page num='23'>
+					<ID>Downmix Exact</ID>
+				</Page><!--num='23'-->
+				<Page num='24'>
+					<ID>Bypass</ID>
+				</Page><!--num='24'-->
+				<Page num='25'>
+					<ID>Listen Source</ID>
+				</Page><!--num='25'-->
+				<Page num='26'>
+					<ID>Listen Upmix</ID>
+				</Page><!--num='26'-->
+				<Page num='27'>
+					<ID>Listen C LF</ID>
+				</Page><!--num='27'-->
+				<Page num='28'>
+					<ID>Listen Downmix</ID>
+				</Page><!--num='28'-->
+				<Page num='29'>
+					<ID>Trim Source L</ID>
+				</Page><!--num='29'-->
+				<Page num='30'>
+					<ID>Trim Source R</ID>
+				</Page><!--num='30'-->
+				<Page num='31'>
+					<ID>Trim L</ID>
+				</Page><!--num='31'-->
+				<Page num='32'>
+					<ID>Trim C</ID>
+				</Page><!--num='32'-->
+				<Page num='33'>
+					<ID>Trim R</ID>
+				</Page><!--num='33'-->
+				<Page num='34'>
+					<ID>Trim Ls</ID>
+				</Page><!--num='34'-->
+				<Page num='35'>
+					<ID>Trim Rs</ID>
+				</Page><!--num='35'-->
+				<Page num='36'>
+					<ID>Trim LFE</ID>
+				</Page><!--num='36'-->
+				<Page num='37'>
+					<ID>Trim Lts</ID>
+				</Page><!--num='37'-->
+				<Page num='38'>
+					<ID>Trim Rts</ID>
+				</Page><!--num='38'-->
+				<Page num='39'>
+					<ID>Trim Trl</ID>
+				</Page><!--num='39'-->
+				<Page num='40'>
+					<ID>Trim Trr</ID>
+				</Page><!--num='40'-->
+				<Page num='41'>
+					<ID>Trim Lsr</ID>
+				</Page><!--num='41'-->
+				<Page num='42'>
+					<ID>Trim Rsr</ID>
+				</Page><!--num='42'-->
+				<Page num='43'>
+					<ID>Mute Source L</ID>
+				</Page><!--num='43'-->
+				<Page num='44'>
+					<ID>Mute Source R</ID>
+				</Page><!--num='44'-->
+				<Page num='45'>
+					<ID>Mute L</ID>
+				</Page><!--num='45'-->
+				<Page num='46'>
+					<ID>Mute C</ID>
+				</Page><!--num='46'-->
+				<Page num='47'>
+					<ID>Mute R</ID>
+				</Page><!--num='47'-->
+				<Page num='48'>
+					<ID>Mute Ls</ID>
+				</Page><!--num='48'-->
+				<Page num='49'>
+					<ID>Mute Rs</ID>
+				</Page><!--num='49'-->
+				<Page num='50'>
+					<ID>Mute LFE</ID>
+				</Page><!--num='50'-->
+				<Page num='51'>
+					<ID>Mute Lts</ID>
+				</Page><!--num='51'-->
+				<Page num='52'>
+					<ID>Mute Rts</ID>
+				</Page><!--num='52'-->
+				<Page num='53'>
+					<ID>Mute Trl</ID>
+				</Page><!--num='53'-->
+				<Page num='54'>
+					<ID>Mute Trr</ID>
+				</Page><!--num='54'-->
+				<Page num='55'>
+					<ID>Mute Lsr</ID>
+				</Page><!--num='55'-->
+				<Page num='56'>
+					<ID>Mute Rsr</ID>
+				</Page><!--num='56'-->
+				<Page num='57'>
+					<ID>Mute Downmix L</ID>
+				</Page><!--num='57'-->
+				<Page num='58'>
+					<ID>Mute Downmix R</ID>
+				</Page><!--num='58'-->
+				<Page num='59'>
+					<ID>Solo L</ID>
+				</Page><!--num='59'-->
+				<Page num='60'>
+					<ID>Solo C</ID>
+				</Page><!--num='60'-->
+				<Page num='61'>
+					<ID>Solo R</ID>
+				</Page><!--num='61'-->
+				<Page num='62'>
+					<ID>Solo Ls</ID>
+				</Page><!--num='62'-->
+				<Page num='63'>
+					<ID>Solo Rs</ID>
+				</Page><!--num='63'-->
+				<Page num='64'>
+					<ID>Solo LFE</ID>
+				</Page><!--num='64'-->
+				<Page num='65'>
+					<ID>Solo Lts</ID>
+				</Page><!--num='65'-->
+				<Page num='66'>
+					<ID>Solo Rts</ID>
+				</Page><!--num='66'-->
+				<Page num='67'>
+					<ID>Solo Trl</ID>
+				</Page><!--num='67'-->
+				<Page num='68'>
+					<ID>Solo Trr</ID>
+				</Page><!--num='68'-->
+				<Page num='69'>
+					<ID>Solo Lsr</ID>
+				</Page><!--num='69'-->
+				<Page num='70'>
+					<ID>Solo Rsr</ID>
+				</Page><!--num='70'-->
+				<Page num='71'>
+					<ID>Arc Link</ID>
+				</Page><!--num='71'-->
+				<Page num='72'>
+					<ID>Mix Type</ID>
+				</Page><!--num='72'-->
+				<Page num='73'>
+					<ID>Vert. On Phase</ID>
+				</Page><!--num='73'-->
+				<Page num='74'>
+					<ID>Vert. Off Phase</ID>
+				</Page><!--num='74'-->
+				<Page num='75'>
+					<ID>V. Exclude C</ID>
+				</Page><!--num='75'-->
+				<Page num='76'>
+					<ID>V. Exclude LFE</ID>
+				</Page><!--num='76'-->
+				<Page num='77'>
+					<ID>V. Shelf Freq</ID>
+				</Page><!--num='77'-->
+				<Page num='78'>
+					<ID>V. Shelf Gain</ID>
+				</Page><!--num='78'-->
+				<Page num='79'>
+					<ID>V. Shelf Filter</ID>
+				</Page><!--num='79'-->
+				<Page num='80'>
+					<ID>Vert. Link</ID>
+				</Page><!--num='80'-->
+				<Page num='81'>
+					<ID>Mute Source M1</ID>
+				</Page><!--num='81'-->
+				<Page num='82'>
+					<ID>Mute Source M2</ID>
+				</Page><!--num='82'-->
+				<Page num='83'>
+					<ID>Mute Source M3</ID>
+				</Page><!--num='83'-->
+				<Page num='84'>
+					<ID>Input Mix Type</ID>
+				</Page><!--num='84'-->
+				<Page num='85'>
+					<ID>Exclude C</ID>
+				</Page><!--num='85'-->
+				<Page num='86'>
+					<ID>Exclude LFE</ID>
+				</Page><!--num='86'-->
+				<Page num='87'>
+					<ID>Exc. LFE Gain</ID>
+				</Page><!--num='87'-->
+				<Page num='88'>
+					<ID>Ambisonic </ID>
+				</Page><!--num='88'-->
+			</PageTable><!--type='PgTL' pgsz='1'-->
+		</PTLayout><!--name='NUGEN Halo Upmi 5x6ch Layout'-->
+		<PTLayout name='NUGEN Halo Upmi 8x16ch Layout'>
+            <PageTable type='Av48' pgsz='96'>
+                <Page num='1'>
+                    <Cell row='1' col='1' knobID="" inOutButtonID="" selectButtonID=""/>
+                    <Cell row='2' col='1' knobID="Vert. Link" inOutButtonID="Vert. Link" selectButtonID=""/>
+                    <Cell row='3' col='1' knobID="Dialog Aggress." inOutButtonID="Dialog Isolate" selectButtonID=""/>
+                    <Cell row='4' col='1' knobID="Divergence" inOutButtonID="Master Bypass" selectButtonID=""/>
+                    <Cell row='1' col='2' knobID="" inOutButtonID="" selectButtonID=""/>
+                    <Cell row='2' col='2' knobID="Vert. On Phase" inOutButtonID="" selectButtonID=""/>
+                    <Cell row='3' col='2' knobID="C LF Freq" inOutButtonID="C LF Split" selectButtonID=""/>
+                    <Cell row='4' col='2' knobID="Fade" inOutButtonID="" selectButtonID=""/>
+                    <Cell row='1' col='3' knobID="" inOutButtonID="" selectButtonID=""/>
+                    <Cell row='2' col='3' knobID="Vert. Off Phase" inOutButtonID="" selectButtonID=""/>
+                    <Cell row='3' col='3' knobID="LF Divergence" inOutButtonID="Listen C LF" selectButtonID=""/>
+                    <Cell row='4' col='3' knobID="Fade Rears" inOutButtonID="" selectButtonID=""/>
+                    <Cell row='1' col='4' knobID="" inOutButtonID="" selectButtonID=""/>
+                    <Cell row='2' col='4' knobID="V. Exclude C" inOutButtonID="V. Exclude C" selectButtonID=""/>
+                    <Cell row='3' col='4' knobID="Exclude C" inOutButtonID="Exclude C" selectButtonID=""/>
+                    <Cell row='4' col='4' knobID="Diffusion" inOutButtonID="" selectButtonID=""/>
+                    <Cell row='1' col='5' knobID="" inOutButtonID="" selectButtonID=""/>
+                    <Cell row='2' col='5' knobID="V. Exclude LFE" inOutButtonID="V. Exclude LFE" selectButtonID=""/>
+                    <Cell row='3' col='5' knobID="Exclude LFE" inOutButtonID="Exclude LFE" selectButtonID=""/>
+                    <Cell row='4' col='5' knobID="Shelf Gain" inOutButtonID="Rear Shelf Filter" selectButtonID="Shelf Freq"/>
+                    <Cell row='1' col='6' knobID="" inOutButtonID="" selectButtonID=""/>
+                    <Cell row='2' col='6' knobID="V. Shelf Gain" inOutButtonID="V. Shelf Filter" selectButtonID="V. Shelf Freq"/>
+                    <Cell row='3' col='6' knobID="Arc Link" inOutButtonID="Arc Link" selectButtonID=""/>
+                    <Cell row='4' col='6' knobID="LFE Gain" inOutButtonID="LFE" selectButtonID="LFE Freq"/>
+                    <Cell row='1' col='7' knobID="" inOutButtonID="" selectButtonID=""/>
+                    <Cell row='2' col='7' knobID="Mix Type" inOutButtonID="" selectButtonID="Input Mix Type"/>
+                    <Cell row='3' col='7' knobID="Back Boost" inOutButtonID="Back Boost" selectButtonID=""/>
+                    <Cell row='4' col='7' knobID="Exc. LFE Gain" inOutButtonID="LFE Split" selectButtonID=""/>
+                    <Cell row='1' col='8' knobID="Downmix Exact" inOutButtonID="Downmix Exact" selectButtonID=""/>
+                    <Cell row='2' col='8' knobID="Listen Downmix" inOutButtonID="Listen Downmix" selectButtonID=""/>
+                    <Cell row='3' col='8' knobID="Listen Upmix" inOutButtonID="Listen Upmix" selectButtonID=""/>
+                    <Cell row='4' col='8' knobID="Listen Source" inOutButtonID="Listen Source" selectButtonID=""/>
+                </Page><!--num='1'-->
+                <Page num='2'>
+                    <Cell row='1' col='1' knobID="Trim LFE" inOutButtonID="Mute LFE" selectButtonID="Solo LFE"/>
+                    <Cell row='2' col='1' knobID="Trim C" inOutButtonID="Mute C" selectButtonID="Solo C"/>
+                    <Cell row='3' col='1' knobID="Trim R" inOutButtonID="Mute R" selectButtonID="Solo R"/>
+                    <Cell row='4' col='1' knobID="Trim L" inOutButtonID="Mute L" selectButtonID="Solo L"/>
+                    <Cell row='1' col='2' knobID="Trim Rsr" inOutButtonID="Mute Rsr" selectButtonID="Solo Rsr"/>
+                    <Cell row='2' col='2' knobID="Trim Lsr" inOutButtonID="Mute Lsr" selectButtonID="Solo Lsr"/>
+                    <Cell row='3' col='2' knobID="Trim Rs" inOutButtonID="Mute Rs" selectButtonID="Solo Rs"/>
+                    <Cell row='4' col='2' knobID="Trim Ls" inOutButtonID="Mute Ls" selectButtonID="Solo Ls"/>
+                    <Cell row='1' col='3' knobID="Trim Rts" inOutButtonID="Mute Rts" selectButtonID="Solo Rts"/>
+                    <Cell row='2' col='3' knobID="Trim Lts" inOutButtonID="Mute Lts" selectButtonID="Solo Lts"/>
+                    <Cell row='3' col='3' knobID="Trim Rtm" inOutButtonID="Mute Rtm" selectButtonID="Solo Rtm"/>
+                    <Cell row='4' col='3' knobID="Trim Ltm" inOutButtonID="Mute Ltm" selectButtonID="Solo Ltm"/>
+                    <Cell row='1' col='4' knobID="" inOutButtonID="" selectButtonID=""/>
+                    <Cell row='2' col='4' knobID="" inOutButtonID="" selectButtonID=""/>
+                    <Cell row='3' col='4' knobID="Trim Trr" inOutButtonID="Mute Trr" selectButtonID="Solo Trr"/>
+                    <Cell row='4' col='4' knobID="Trim Trl" inOutButtonID="Mute Trl" selectButtonID="Solo Trl"/>
+                    <Cell row='1' col='5' knobID="Trim Source R" inOutButtonID="Mute Source R" selectButtonID=""/>
+                    <Cell row='2' col='5' knobID="Trim Source L" inOutButtonID="Mute Source L" selectButtonID=""/>
+                    <Cell row='3' col='5' knobID="Mute Downmix R" inOutButtonID="Mute Downmix R" selectButtonID=""/>
+                    <Cell row='4' col='5' knobID="Mute Downmix L" inOutButtonID="Mute Downmix L" selectButtonID=""/>
+                    <Cell row='1' col='6' knobID="" inOutButtonID="" selectButtonID=""/>
+                    <Cell row='2' col='6' knobID="Mute Source M3" inOutButtonID="Mute Source M3" selectButtonID=""/>
+                    <Cell row='3' col='6' knobID="Mute Source M2" inOutButtonID="Mute Source M2" selectButtonID=""/>
+                    <Cell row='4' col='6' knobID="Mute Source M1" inOutButtonID="Mute Source M1" selectButtonID=""/>
+                    <Cell row='1' col='7' knobID="Downmix LsrRsr Coeff" inOutButtonID="" selectButtonID=""/>
+                    <Cell row='2' col='7' knobID="Downmix LsRs Coeff" inOutButtonID="" selectButtonID=""/>
+                    <Cell row='3' col='7' knobID="Downmix Lfe Coeff" inOutButtonID="" selectButtonID=""/>
+                    <Cell row='4' col='7' knobID="Downmix C Coeff" inOutButtonID="" selectButtonID=""/>
+                    <Cell row='1' col='8' knobID="Ambisonic " inOutButtonID="" selectButtonID="Ambisonic "/>
+                    <Cell row='2' col='8' knobID="" inOutButtonID="" selectButtonID=""/>
+                    <Cell row='3' col='8' knobID="Bypass" inOutButtonID="Bypass" selectButtonID=""/>
+                    <Cell row='4' col='8' knobID="Master Bypass" inOutButtonID="Master Bypass" selectButtonID=""/>
+                </Page><!--num='2'-->
+            </PageTable><!--type='Av48' pgsz='96'-->
+            <PageTable type='Av81' pgsz='24'>
+                <Page num='1'>
+                    <Cell row='1' col='1' knobID="" inOutButtonID="" selectButtonID=""/>
+                    <Cell row='2' col='1' knobID="Exc. LFE Gain" inOutButtonID="LFE Split" selectButtonID=""/>
+                    <Cell row='3' col='1' knobID="LFE Gain" inOutButtonID="LFE" selectButtonID="LFE Freq"/>
+                    <Cell row='4' col='1' knobID="Shelf Gain" inOutButtonID="Rear Shelf Filter" selectButtonID="Shelf Freq"/>
+                    <Cell row='5' col='1' knobID="Diffusion" inOutButtonID="" selectButtonID=""/>
+                    <Cell row='6' col='1' knobID="Fade Rears" inOutButtonID="" selectButtonID=""/>
+                    <Cell row='7' col='1' knobID="Fade" inOutButtonID="" selectButtonID=""/>
+                    <Cell row='8' col='1' knobID="Divergence" inOutButtonID="Master Bypass" selectButtonID=""/>
+                </Page><!--num='1'-->
+                <Page num='2'>
+                    <Cell row='1' col='1' knobID="" inOutButtonID="" selectButtonID=""/>
+                    <Cell row='2' col='1' knobID="LF Divergence" inOutButtonID="Listen C LF" selectButtonID=""/>
+                    <Cell row='3' col='1' knobID="C LF Freq" inOutButtonID="C LF Split" selectButtonID=""/>
+                    <Cell row='4' col='1' knobID="Dialog Aggress." inOutButtonID="Dialog Isolate" selectButtonID=""/>
+                    <Cell row='5' col='1' knobID="Downmix Exact" inOutButtonID="Downmix Exact" selectButtonID=""/>
+                    <Cell row='6' col='1' knobID="Listen Downmix" inOutButtonID="Listen Downmix" selectButtonID=""/>
+                    <Cell row='7' col='1' knobID="Listen Upmix" inOutButtonID="Listen Upmix" selectButtonID=""/>
+                    <Cell row='8' col='1' knobID="Listen Source" inOutButtonID="Listen Source" selectButtonID=""/>
+                </Page><!--num='2'-->
+                <Page num='3'>
+                    <Cell row='1' col='1' knobID="" inOutButtonID="" selectButtonID=""/>
+                    <Cell row='2' col='1' knobID="Vert. Off Phase" inOutButtonID="" selectButtonID=""/>
+                    <Cell row='3' col='1' knobID="Vert. On Phase" inOutButtonID="" selectButtonID=""/>
+                    <Cell row='4' col='1' knobID="Vert. Link" inOutButtonID="Vert. Link" selectButtonID=""/>
+                    <Cell row='5' col='1' knobID="Back Boost" inOutButtonID="Back Boost" selectButtonID=""/>
+                    <Cell row='6' col='1' knobID="Arc Link" inOutButtonID="Arc Link" selectButtonID=""/>
+                    <Cell row='7' col='1' knobID="Exclude LFE" inOutButtonID="Exclude LFE" selectButtonID=""/>
+                    <Cell row='8' col='1' knobID="Exclude C" inOutButtonID="Exclude C" selectButtonID=""/>
+                </Page><!--num='3'-->
+                <Page num='4'>
+                    <Cell row='1' col='1' knobID="" inOutButtonID="" selectButtonID=""/>
+                    <Cell row='2' col='1' knobID="" inOutButtonID="" selectButtonID=""/>
+                    <Cell row='3' col='1' knobID="" inOutButtonID="" selectButtonID=""/>
+                    <Cell row='4' col='1' knobID="" inOutButtonID="" selectButtonID=""/>
+                    <Cell row='5' col='1' knobID="Mix Type" inOutButtonID="" selectButtonID="Input Mix Type"/>
+                    <Cell row='6' col='1' knobID="V. Shelf Gain" inOutButtonID="V. Shelf Filter" selectButtonID="V. Shelf Freq"/>
+                    <Cell row='7' col='1' knobID="V. Exclude LFE" inOutButtonID="V. Exclude LFE" selectButtonID=""/>
+                    <Cell row='8' col='1' knobID="V. Exclude C" inOutButtonID="V. Exclude C" selectButtonID=""/>
+                </Page><!--num='4'-->
+                <Page num='5'>
+                    <Cell row='1' col='1' knobID="Trim Rsr" inOutButtonID="Mute Rsr" selectButtonID="Solo Rsr"/>
+                    <Cell row='2' col='1' knobID="Trim Lsr" inOutButtonID="Mute Lsr" selectButtonID="Solo Lsr"/>
+                    <Cell row='3' col='1' knobID="Trim Rs" inOutButtonID="Mute Rs" selectButtonID="Solo Rs"/>
+                    <Cell row='4' col='1' knobID="Trim Ls" inOutButtonID="Mute Ls" selectButtonID="Solo Ls"/>
+                    <Cell row='5' col='1' knobID="Trim LFE" inOutButtonID="Mute LFE" selectButtonID="Solo LFE"/>
+                    <Cell row='6' col='1' knobID="Trim C" inOutButtonID="Mute C" selectButtonID="Solo C"/>
+                    <Cell row='7' col='1' knobID="Trim R" inOutButtonID="Mute R" selectButtonID="Solo R"/>
+                    <Cell row='8' col='1' knobID="Trim L" inOutButtonID="Mute L" selectButtonID="Solo L"/>
+                </Page><!--num='5'-->
+                <Page num='6'>
+                    <Cell row='1' col='1' knobID="Trim Source R" inOutButtonID="Mute Source R" selectButtonID=""/>
+                    <Cell row='2' col='1' knobID="Trim Source L" inOutButtonID="Mute Source L" selectButtonID=""/>
+                    <Cell row='3' col='1' knobID="Trim Trr" inOutButtonID="Mute Trr" selectButtonID="Solo Trr"/>
+                    <Cell row='4' col='1' knobID="Trim Trl" inOutButtonID="Mute Trl" selectButtonID="Solo Trl"/>
+                    <Cell row='5' col='1' knobID="Trim Rts" inOutButtonID="Mute Rts" selectButtonID="Solo Rts"/>
+                    <Cell row='6' col='1' knobID="Trim Lts" inOutButtonID="Mute Lts" selectButtonID="Solo Lts"/>
+                    <Cell row='7' col='1' knobID="Trim Rtm" inOutButtonID="Mute Rtm" selectButtonID="Solo Rtm"/>
+                    <Cell row='8' col='1' knobID="Trim Ltm" inOutButtonID="Mute Ltm" selectButtonID="Solo Ltm"/>
+                </Page><!--num='6'-->
+                <Page num='7'>
+                    <Cell row='1' col='1' knobID="" inOutButtonID="" selectButtonID=""/>
+                    <Cell row='2' col='1' knobID="" inOutButtonID="" selectButtonID=""/>
+                    <Cell row='3' col='1' knobID="" inOutButtonID="" selectButtonID=""/>
+                    <Cell row='4' col='1' knobID="Mute Source M3" inOutButtonID="Mute Source M3" selectButtonID=""/>
+                    <Cell row='5' col='1' knobID="Mute Source M2" inOutButtonID="Mute Source M2" selectButtonID=""/>
+                    <Cell row='6' col='1' knobID="Mute Source M1" inOutButtonID="Mute Source M1" selectButtonID=""/>
+                    <Cell row='7' col='1' knobID="Mute Downmix R" inOutButtonID="Mute Downmix R" selectButtonID=""/>
+                    <Cell row='8' col='1' knobID="Mute Downmix L" inOutButtonID="Mute Downmix L" selectButtonID=""/>
+                </Page><!--num='7'-->
+                <Page num='8'>
+                    <Cell row='1' col='1' knobID="Ambisonic " inOutButtonID="" selectButtonID="Ambisonic "/>
+                    <Cell row='2' col='1' knobID="" inOutButtonID="" selectButtonID=""/>
+                    <Cell row='3' col='1' knobID="Bypass" inOutButtonID="Bypass" selectButtonID=""/>
+                    <Cell row='4' col='1' knobID="Master Bypass" inOutButtonID="Master Bypass" selectButtonID=""/>
+                    <Cell row='5' col='1' knobID="Downmix LsrRsr Coeff" inOutButtonID="" selectButtonID=""/>
+                    <Cell row='6' col='1' knobID="Downmix LsRs Coeff" inOutButtonID="" selectButtonID=""/>
+                    <Cell row='7' col='1' knobID="Downmix Lfe Coeff" inOutButtonID="" selectButtonID=""/>
+                    <Cell row='8' col='1' knobID="Downmix C Coeff" inOutButtonID="" selectButtonID=""/>
+                </Page><!--num='8'-->
+            </PageTable><!--type='Av81' pgsz='24'-->
+            <PageTable type='PgTL' pgsz='1'>
+				<Page num='1'>
+					<ID>Master Bypass</ID>
+				</Page><!--num='1'-->
+				<Page num='2'>
+					<ID>Dialog Isolate</ID>
+				</Page><!--num='2'-->
+				<Page num='3'>
+					<ID>Dialog Aggress.</ID>
+				</Page><!--num='3'-->
+				<Page num='4'>
+					<ID>Shelf Freq</ID>
+				</Page><!--num='4'-->
+				<Page num='5'>
+					<ID>Shelf Gain</ID>
+				</Page><!--num='5'-->
+				<Page num='6'>
+					<ID>Rear Shelf Filter</ID>
+				</Page><!--num='6'-->
+				<Page num='7'>
+					<ID>LFE</ID>
+				</Page><!--num='7'-->
+				<Page num='8'>
+					<ID>LFE Freq</ID>
+				</Page><!--num='8'-->
+				<Page num='9'>
+					<ID>LFE Split</ID>
+				</Page><!--num='9'-->
+				<Page num='10'>
+					<ID>LFE Gain</ID>
+				</Page><!--num='10'-->
+				<Page num='11'>
+					<ID>Divergence</ID>
+				</Page><!--num='11'-->
+				<Page num='12'>
+					<ID>Fade</ID>
+				</Page><!--num='12'-->
+				<Page num='13'>
+					<ID>Fade Rears</ID>
+				</Page><!--num='13'-->
+				<Page num='14'>
+					<ID>Diffusion</ID>
+				</Page><!--num='14'-->
+				<Page num='15'>
+					<ID>Back Boost</ID>
+				</Page><!--num='15'-->
+				<Page num='16'>
+					<ID>C LF Split</ID>
+				</Page><!--num='16'-->
+				<Page num='17'>
+					<ID>LF Divergence</ID>
+				</Page><!--num='17'-->
+				<Page num='18'>
+					<ID>C LF Freq</ID>
+				</Page><!--num='18'-->
+				<Page num='19'>
+					<ID>Downmix C Coeff</ID>
+				</Page><!--num='19'-->
+				<Page num='20'>
+					<ID>Downmix LsRs Coeff</ID>
+				</Page><!--num='20'-->
+				<Page num='21'>
+					<ID>Downmix LsrRsr Coeff</ID>
+				</Page><!--num='21'-->
+				<Page num='22'>
+					<ID>Downmix Lfe Coeff</ID>
+				</Page><!--num='22'-->
+				<Page num='23'>
+					<ID>Downmix Exact</ID>
+				</Page><!--num='23'-->
+				<Page num='24'>
+					<ID>Bypass</ID>
+				</Page><!--num='24'-->
+				<Page num='25'>
+					<ID>Listen Source</ID>
+				</Page><!--num='25'-->
+				<Page num='26'>
+					<ID>Listen Upmix</ID>
+				</Page><!--num='26'-->
+				<Page num='27'>
+					<ID>Listen C LF</ID>
+				</Page><!--num='27'-->
+				<Page num='28'>
+					<ID>Listen Downmix</ID>
+				</Page><!--num='28'-->
+				<Page num='29'>
+					<ID>Trim Source L</ID>
+				</Page><!--num='29'-->
+				<Page num='30'>
+					<ID>Trim Source R</ID>
+				</Page><!--num='30'-->
+				<Page num='31'>
+					<ID>Trim L</ID>
+				</Page><!--num='31'-->
+				<Page num='32'>
+					<ID>Trim C</ID>
+				</Page><!--num='32'-->
+				<Page num='33'>
+					<ID>Trim R</ID>
+				</Page><!--num='33'-->
+				<Page num='34'>
+					<ID>Trim Ls</ID>
+				</Page><!--num='34'-->
+				<Page num='35'>
+					<ID>Trim Rs</ID>
+				</Page><!--num='35'-->
+				<Page num='36'>
+					<ID>Trim Lsr</ID>
+				</Page><!--num='36'-->
+				<Page num='37'>
+					<ID>Trim Rsr</ID>
+				</Page><!--num='37'-->
+				<Page num='38'>
+					<ID>Trim LFE</ID>
+				</Page><!--num='38'-->
+				<Page num='39'>
+					<ID>Trim Lts</ID>
+				</Page><!--num='39'-->
+				<Page num='40'>
+					<ID>Trim Rts</ID>
+				</Page><!--num='40'-->
+				<Page num='41'>
+					<ID>Trim Trl</ID>
+				</Page><!--num='41'-->
+				<Page num='42'>
+					<ID>Trim Trr</ID>
+				</Page><!--num='42'-->
+				<Page num='43'>
+					<ID>Mute Source L</ID>
+				</Page><!--num='43'-->
+				<Page num='44'>
+					<ID>Mute Source R</ID>
+				</Page><!--num='44'-->
+				<Page num='45'>
+					<ID>Mute L</ID>
+				</Page><!--num='45'-->
+				<Page num='46'>
+					<ID>Mute C</ID>
+				</Page><!--num='46'-->
+				<Page num='47'>
+					<ID>Mute R</ID>
+				</Page><!--num='47'-->
+				<Page num='48'>
+					<ID>Mute Ls</ID>
+				</Page><!--num='48'-->
+				<Page num='49'>
+					<ID>Mute Rs</ID>
+				</Page><!--num='49'-->
+				<Page num='50'>
+					<ID>Mute Lsr</ID>
+				</Page><!--num='50'-->
+				<Page num='51'>
+					<ID>Mute Rsr</ID>
+				</Page><!--num='51'-->
+				<Page num='52'>
+					<ID>Mute LFE</ID>
+				</Page><!--num='52'-->
+				<Page num='53'>
+					<ID>Mute Lts</ID>
+				</Page><!--num='53'-->
+				<Page num='54'>
+					<ID>Mute Rts</ID>
+				</Page><!--num='54'-->
+				<Page num='55'>
+					<ID>Mute Trl</ID>
+				</Page><!--num='55'-->
+				<Page num='56'>
+					<ID>Mute Trr</ID>
+				</Page><!--num='56'-->
+				<Page num='57'>
+					<ID>Mute Downmix L</ID>
+				</Page><!--num='57'-->
+				<Page num='58'>
+					<ID>Mute Downmix R</ID>
+				</Page><!--num='58'-->
+				<Page num='59'>
+					<ID>Solo L</ID>
+				</Page><!--num='59'-->
+				<Page num='60'>
+					<ID>Solo C</ID>
+				</Page><!--num='60'-->
+				<Page num='61'>
+					<ID>Solo R</ID>
+				</Page><!--num='61'-->
+				<Page num='62'>
+					<ID>Solo Ls</ID>
+				</Page><!--num='62'-->
+				<Page num='63'>
+					<ID>Solo Rs</ID>
+				</Page><!--num='63'-->
+				<Page num='64'>
+					<ID>Solo Lsr</ID>
+				</Page><!--num='64'-->
+				<Page num='65'>
+					<ID>Solo Rsr</ID>
+				</Page><!--num='65'-->
+				<Page num='66'>
+					<ID>Solo LFE</ID>
+				</Page><!--num='66'-->
+				<Page num='67'>
+					<ID>Solo Lts</ID>
+				</Page><!--num='67'-->
+				<Page num='68'>
+					<ID>Solo Rts</ID>
+				</Page><!--num='68'-->
+				<Page num='69'>
+					<ID>Solo Trl</ID>
+				</Page><!--num='69'-->
+				<Page num='70'>
+					<ID>Solo Trr</ID>
+				</Page><!--num='70'-->
+				<Page num='71'>
+					<ID>Arc Link</ID>
+				</Page><!--num='71'-->
+				<Page num='72'>
+					<ID>Mix Type</ID>
+				</Page><!--num='72'-->
+				<Page num='73'>
+					<ID>Vert. On Phase</ID>
+				</Page><!--num='73'-->
+				<Page num='74'>
+					<ID>Vert. Off Phase</ID>
+				</Page><!--num='74'-->
+				<Page num='75'>
+					<ID>V. Exclude C</ID>
+				</Page><!--num='75'-->
+				<Page num='76'>
+					<ID>V. Exclude LFE</ID>
+				</Page><!--num='76'-->
+				<Page num='77'>
+					<ID>V. Shelf Freq</ID>
+				</Page><!--num='77'-->
+				<Page num='78'>
+					<ID>V. Shelf Gain</ID>
+				</Page><!--num='78'-->
+				<Page num='79'>
+					<ID>V. Shelf Filter</ID>
+				</Page><!--num='79'-->
+				<Page num='80'>
+					<ID>Vert. Link</ID>
+				</Page><!--num='80'-->
+				<Page num='81'>
+					<ID>Mute Source M1</ID>
+				</Page><!--num='81'-->
+				<Page num='82'>
+					<ID>Mute Source M2</ID>
+				</Page><!--num='82'-->
+				<Page num='83'>
+					<ID>Mute Source M3</ID>
+				</Page><!--num='83'-->
+				<Page num='84'>
+					<ID>Input Mix Type</ID>
+				</Page><!--num='84'-->
+				<Page num='85'>
+					<ID>Exclude C</ID>
+				</Page><!--num='85'-->
+				<Page num='86'>
+					<ID>Exclude LFE</ID>
+				</Page><!--num='86'-->
+				<Page num='87'>
+					<ID>Exc. LFE Gain</ID>
+				</Page><!--num='87'-->
+				<Page num='88'>
+					<ID>Ambisonic </ID>
+				</Page><!--num='88'-->
+			</PageTable><!--type='PgTL' pgsz='1'-->
+		</PTLayout><!--name='NUGEN Halo Upmi 8x16ch Layout'-->
+	</PageTableLayouts>
+	<ControlNamesVariations>
+		<Ctrl ID='Ambisonic '>
+			<name typ='PgTL' sz='1'>A</name>
+			<name typ='PgTL' sz='2'>Am</name>
+			<name typ='PgTL' sz='3'>Amb</name>
+			<name typ='PgTL' sz='4'>Ambi</name>
+			<name typ='PgTL' sz='5'>Ambis</name>
+			<name typ='PgTL' sz='6'>Ambiso</name>
+			<name typ='PgTL' sz='7'>Ambison</name>
+			<name typ='PgTL' sz='8'>Ambisoni</name>
+			<name typ='PgTL' sz='9'>Ambisonic</name>
+		</Ctrl><!--ID='Ambisonic '-->
+		<Ctrl ID='Arc Link'>
+			<name typ='PgTL' sz='1'>A</name>
+			<name typ='PgTL' sz='2'>Ar</name>
+			<name typ='PgTL' sz='3'>Arc</name>
+			<name typ='PgTL' sz='4'>Arc </name>
+			<name typ='PgTL' sz='5'>Arc L</name>
+			<name typ='PgTL' sz='6'>Arc Li</name>
+			<name typ='PgTL' sz='7'>Arc Lin</name>
+		</Ctrl><!--ID='Arc Link'-->
+		<Ctrl ID='Back Boost'>
+			<name typ='PgTL' sz='1'>B</name>
+			<name typ='PgTL' sz='2'>Ba</name>
+			<name typ='PgTL' sz='3'>Bac</name>
+			<name typ='PgTL' sz='4'>Back</name>
+			<name typ='PgTL' sz='5'>Back </name>
+			<name typ='PgTL' sz='6'>Back B</name>
+			<name typ='PgTL' sz='7'>Back Bo</name>
+			<name typ='PgTL' sz='8'>Back Boo</name>
+			<name typ='PgTL' sz='9'>Back Boos</name>
+		</Ctrl><!--ID='Back Boost'-->
+		<Ctrl ID='Bypass'>
+			<name typ='PgTL' sz='1'>B</name>
+			<name typ='PgTL' sz='2'>By</name>
+			<name typ='PgTL' sz='3'>Byp</name>
+			<name typ='PgTL' sz='4'>Bypa</name>
+			<name typ='PgTL' sz='5'>Bypas</name>
+		</Ctrl><!--ID='Bypass'-->
+		<Ctrl ID='C LF Freq'>
+			<name typ='PgTL' sz='1'>C</name>
+			<name typ='PgTL' sz='2'>C </name>
+			<name typ='PgTL' sz='3'>C L</name>
+			<name typ='PgTL' sz='4'>C LF</name>
+			<name typ='PgTL' sz='5'>C LF </name>
+			<name typ='PgTL' sz='6'>C LF F</name>
+			<name typ='PgTL' sz='7'>C LF Fr</name>
+			<name typ='PgTL' sz='8'>C LF Fre</name>
+		</Ctrl><!--ID='C LF Freq'-->
+		<Ctrl ID='C LF Split'>
+			<name typ='PgTL' sz='1'>C</name>
+			<name typ='PgTL' sz='2'>C </name>
+			<name typ='PgTL' sz='3'>C L</name>
+			<name typ='PgTL' sz='4'>C LF</name>
+			<name typ='PgTL' sz='5'>C LF </name>
+			<name typ='PgTL' sz='6'>C LF S</name>
+			<name typ='PgTL' sz='7'>C LF Sp</name>
+			<name typ='PgTL' sz='8'>C LF Spl</name>
+			<name typ='PgTL' sz='9'>C LF Spli</name>
+		</Ctrl><!--ID='C LF Split'-->
+		<Ctrl ID='Dialog Aggress.'>
+			<name typ='PgTL' sz='1'>D</name>
+			<name typ='PgTL' sz='2'>Di</name>
+			<name typ='PgTL' sz='3'>Dia</name>
+			<name typ='PgTL' sz='4'>Dial</name>
+			<name typ='PgTL' sz='5'>Dialo</name>
+			<name typ='PgTL' sz='6'>Dialog</name>
+			<name typ='PgTL' sz='7'>Dialog </name>
+			<name typ='PgTL' sz='8'>Dialog A</name>
+			<name typ='PgTL' sz='9'>Dialog Ag</name>
+			<name typ='PgTL' sz='10'>Dialog Agg</name>
+			<name typ='PgTL' sz='11'>Dialog Aggr</name>
+			<name typ='PgTL' sz='12'>Dialog Aggre</name>
+			<name typ='PgTL' sz='13'>Dialog Aggres</name>
+			<name typ='PgTL' sz='14'>Dialog Aggress</name>
+		</Ctrl><!--ID='Dialog Aggress.'-->
+		<Ctrl ID='Dialog Isolate'>
+			<name typ='PgTL' sz='1'>D</name>
+			<name typ='PgTL' sz='2'>Di</name>
+			<name typ='PgTL' sz='3'>Dia</name>
+			<name typ='PgTL' sz='4'>Dial</name>
+			<name typ='PgTL' sz='5'>Dialo</name>
+			<name typ='PgTL' sz='6'>Dialog</name>
+			<name typ='PgTL' sz='7'>Dialog </name>
+			<name typ='PgTL' sz='8'>Dialog I</name>
+			<name typ='PgTL' sz='9'>Dialog Is</name>
+			<name typ='PgTL' sz='10'>Dialog Iso</name>
+			<name typ='PgTL' sz='11'>Dialog Isol</name>
+			<name typ='PgTL' sz='12'>Dialog Isola</name>
+			<name typ='PgTL' sz='13'>Dialog Isolat</name>
+		</Ctrl><!--ID='Dialog Isolate'-->
+		<Ctrl ID='Diffusion'>
+			<name typ='PgTL' sz='1'>D</name>
+			<name typ='PgTL' sz='2'>Di</name>
+			<name typ='PgTL' sz='3'>Dif</name>
+			<name typ='PgTL' sz='4'>Diff</name>
+			<name typ='PgTL' sz='5'>Diffu</name>
+			<name typ='PgTL' sz='6'>Diffus</name>
+			<name typ='PgTL' sz='7'>Diffusi</name>
+			<name typ='PgTL' sz='8'>Diffusio</name>
+		</Ctrl><!--ID='Diffusion'-->
+		<Ctrl ID='Divergence'>
+			<name typ='PgTL' sz='1'>D</name>
+			<name typ='PgTL' sz='2'>Di</name>
+			<name typ='PgTL' sz='3'>Div</name>
+			<name typ='PgTL' sz='4'>Dive</name>
+			<name typ='PgTL' sz='5'>Diver</name>
+			<name typ='PgTL' sz='6'>Diverg</name>
+			<name typ='PgTL' sz='7'>Diverge</name>
+			<name typ='PgTL' sz='8'>Divergen</name>
+			<name typ='PgTL' sz='9'>Divergenc</name>
+		</Ctrl><!--ID='Divergence'-->
+		<Ctrl ID='Downmix C Coeff'>
+			<name typ='PgTL' sz='1'>D</name>
+			<name typ='PgTL' sz='2'>Do</name>
+			<name typ='PgTL' sz='3'>Dow</name>
+			<name typ='PgTL' sz='4'>Down</name>
+			<name typ='PgTL' sz='5'>Downm</name>
+			<name typ='PgTL' sz='6'>Downmi</name>
+			<name typ='PgTL' sz='7'>Downmix</name>
+			<name typ='PgTL' sz='8'>Downmix </name>
+			<name typ='PgTL' sz='9'>Downmix C</name>
+			<name typ='PgTL' sz='10'>Downmix C </name>
+			<name typ='PgTL' sz='11'>Downmix C C</name>
+			<name typ='PgTL' sz='12'>Downmix C Co</name>
+			<name typ='PgTL' sz='13'>Downmix C Coe</name>
+			<name typ='PgTL' sz='14'>Downmix C Coef</name>
+		</Ctrl><!--ID='Downmix C Coeff'-->
+		<Ctrl ID='Downmix Exact'>
+			<name typ='PgTL' sz='1'>D</name>
+			<name typ='PgTL' sz='2'>Do</name>
+			<name typ='PgTL' sz='3'>Dow</name>
+			<name typ='PgTL' sz='4'>Down</name>
+			<name typ='PgTL' sz='5'>Downm</name>
+			<name typ='PgTL' sz='6'>Downmi</name>
+			<name typ='PgTL' sz='7'>Downmix</name>
+			<name typ='PgTL' sz='8'>Downmix </name>
+			<name typ='PgTL' sz='9'>Downmix E</name>
+			<name typ='PgTL' sz='10'>Downmix Ex</name>
+			<name typ='PgTL' sz='11'>Downmix Exa</name>
+			<name typ='PgTL' sz='12'>Downmix Exac</name>
+		</Ctrl><!--ID='Downmix Exact'-->
+		<Ctrl ID='Downmix Lfe Coeff'>
+			<name typ='PgTL' sz='1'>D</name>
+			<name typ='PgTL' sz='2'>Do</name>
+			<name typ='PgTL' sz='3'>Dow</name>
+			<name typ='PgTL' sz='4'>Down</name>
+			<name typ='PgTL' sz='5'>Downm</name>
+			<name typ='PgTL' sz='6'>Downmi</name>
+			<name typ='PgTL' sz='7'>Downmix</name>
+			<name typ='PgTL' sz='8'>Downmix </name>
+			<name typ='PgTL' sz='9'>Downmix L</name>
+			<name typ='PgTL' sz='10'>Downmix Lf</name>
+			<name typ='PgTL' sz='11'>Downmix Lfe</name>
+			<name typ='PgTL' sz='12'>Downmix Lfe </name>
+			<name typ='PgTL' sz='13'>Downmix Lfe C</name>
+			<name typ='PgTL' sz='14'>Downmix Lfe Co</name>
+			<name typ='PgTL' sz='15'>Downmix Lfe Coe</name>
+			<name typ='PgTL' sz='16'>Downmix Lfe Coef</name>
+		</Ctrl><!--ID='Downmix Lfe Coeff'-->
+		<Ctrl ID='Downmix LsRs Coeff'>
+			<name typ='PgTL' sz='1'>D</name>
+			<name typ='PgTL' sz='2'>Do</name>
+			<name typ='PgTL' sz='3'>Dow</name>
+			<name typ='PgTL' sz='4'>Down</name>
+			<name typ='PgTL' sz='5'>Downm</name>
+			<name typ='PgTL' sz='6'>Downmi</name>
+			<name typ='PgTL' sz='7'>Downmix</name>
+			<name typ='PgTL' sz='8'>Downmix </name>
+			<name typ='PgTL' sz='9'>Downmix L</name>
+			<name typ='PgTL' sz='10'>Downmix Ls</name>
+			<name typ='PgTL' sz='11'>Downmix LsR</name>
+			<name typ='PgTL' sz='12'>Downmix LsRs</name>
+			<name typ='PgTL' sz='13'>Downmix LsRs </name>
+			<name typ='PgTL' sz='14'>Downmix LsRs C</name>
+			<name typ='PgTL' sz='15'>Downmix LsRs Co</name>
+			<name typ='PgTL' sz='16'>Downmix LsRs Coe</name>
+			<name typ='PgTL' sz='17'>Downmix LsRs Coef</name>
+		</Ctrl><!--ID='Downmix LsRs Coeff'-->
+		<Ctrl ID='Downmix LsrRsr Coeff'>
+			<name typ='PgTL' sz='1'>D</name>
+			<name typ='PgTL' sz='2'>Do</name>
+			<name typ='PgTL' sz='3'>Dow</name>
+			<name typ='PgTL' sz='4'>Down</name>
+			<name typ='PgTL' sz='5'>Downm</name>
+			<name typ='PgTL' sz='6'>Downmi</name>
+			<name typ='PgTL' sz='7'>Downmix</name>
+			<name typ='PgTL' sz='8'>Downmix </name>
+			<name typ='PgTL' sz='9'>Downmix L</name>
+			<name typ='PgTL' sz='10'>Downmix Ls</name>
+			<name typ='PgTL' sz='11'>Downmix Lsr</name>
+			<name typ='PgTL' sz='12'>Downmix LsrR</name>
+			<name typ='PgTL' sz='13'>Downmix LsrRs</name>
+			<name typ='PgTL' sz='14'>Downmix LsrRsr</name>
+			<name typ='PgTL' sz='15'>Downmix LsrRsr </name>
+			<name typ='PgTL' sz='16'>Downmix LsrRsr C</name>
+			<name typ='PgTL' sz='17'>Downmix LsrRsr Co</name>
+			<name typ='PgTL' sz='18'>Downmix LsrRsr Coe</name>
+			<name typ='PgTL' sz='19'>Downmix LsrRsr Coef</name>
+		</Ctrl><!--ID='Downmix LsrRsr Coeff'-->
+		<Ctrl ID='Exc. LFE Gain'>
+			<name typ='PgTL' sz='1'>E</name>
+			<name typ='PgTL' sz='2'>Ex</name>
+			<name typ='PgTL' sz='3'>Exc</name>
+			<name typ='PgTL' sz='4'>Exc.</name>
+			<name typ='PgTL' sz='5'>Exc. </name>
+			<name typ='PgTL' sz='6'>Exc. L</name>
+			<name typ='PgTL' sz='7'>Exc. LF</name>
+			<name typ='PgTL' sz='8'>Exc. LFE</name>
+			<name typ='PgTL' sz='9'>Exc. LFE </name>
+			<name typ='PgTL' sz='10'>Exc. LFE G</name>
+			<name typ='PgTL' sz='11'>Exc. LFE Ga</name>
+			<name typ='PgTL' sz='12'>Exc. LFE Gai</name>
+		</Ctrl><!--ID='Exc. LFE Gain'-->
+		<Ctrl ID='Exclude C'>
+			<name typ='PgTL' sz='1'>E</name>
+			<name typ='PgTL' sz='2'>Ex</name>
+			<name typ='PgTL' sz='3'>Exc</name>
+			<name typ='PgTL' sz='4'>Excl</name>
+			<name typ='PgTL' sz='5'>Exclu</name>
+			<name typ='PgTL' sz='6'>Exclud</name>
+			<name typ='PgTL' sz='7'>Exclude</name>
+			<name typ='PgTL' sz='8'>Exclude </name>
+		</Ctrl><!--ID='Exclude C'-->
+		<Ctrl ID='Exclude LFE'>
+			<name typ='PgTL' sz='1'>E</name>
+			<name typ='PgTL' sz='2'>Ex</name>
+			<name typ='PgTL' sz='3'>Exc</name>
+			<name typ='PgTL' sz='4'>Excl</name>
+			<name typ='PgTL' sz='5'>Exclu</name>
+			<name typ='PgTL' sz='6'>Exclud</name>
+			<name typ='PgTL' sz='7'>Exclude</name>
+			<name typ='PgTL' sz='8'>Exclude </name>
+			<name typ='PgTL' sz='9'>Exclude L</name>
+			<name typ='PgTL' sz='10'>Exclude LF</name>
+		</Ctrl><!--ID='Exclude LFE'-->
+		<Ctrl ID='Fade'>
+			<name typ='PgTL' sz='1'>F</name>
+			<name typ='PgTL' sz='2'>Fa</name>
+			<name typ='PgTL' sz='3'>Fad</name>
+		</Ctrl><!--ID='Fade'-->
+		<Ctrl ID='Fade Rears'>
+			<name typ='PgTL' sz='1'>F</name>
+			<name typ='PgTL' sz='2'>Fa</name>
+			<name typ='PgTL' sz='3'>Fad</name>
+			<name typ='PgTL' sz='4'>Fade</name>
+			<name typ='PgTL' sz='5'>Fade </name>
+			<name typ='PgTL' sz='6'>Fade R</name>
+			<name typ='PgTL' sz='7'>Fade Re</name>
+			<name typ='PgTL' sz='8'>Fade Rea</name>
+			<name typ='PgTL' sz='9'>Fade Rear</name>
+		</Ctrl><!--ID='Fade Rears'-->
+		<Ctrl ID='Input Mix Type'>
+			<name typ='PgTL' sz='1'>I</name>
+			<name typ='PgTL' sz='2'>In</name>
+			<name typ='PgTL' sz='3'>Inp</name>
+			<name typ='PgTL' sz='4'>Inpu</name>
+			<name typ='PgTL' sz='5'>Input</name>
+			<name typ='PgTL' sz='6'>Input </name>
+			<name typ='PgTL' sz='7'>Input M</name>
+			<name typ='PgTL' sz='8'>Input Mi</name>
+			<name typ='PgTL' sz='9'>Input Mix</name>
+			<name typ='PgTL' sz='10'>Input Mix </name>
+			<name typ='PgTL' sz='11'>Input Mix T</name>
+			<name typ='PgTL' sz='12'>Input Mix Ty</name>
+			<name typ='PgTL' sz='13'>Input Mix Typ</name>
+		</Ctrl><!--ID='Input Mix Type'-->
+		<Ctrl ID='LF Divergence'>
+			<name typ='PgTL' sz='1'>L</name>
+			<name typ='PgTL' sz='2'>LF</name>
+			<name typ='PgTL' sz='3'>LF </name>
+			<name typ='PgTL' sz='4'>LF D</name>
+			<name typ='PgTL' sz='5'>LF Di</name>
+			<name typ='PgTL' sz='6'>LF Div</name>
+			<name typ='PgTL' sz='7'>LF Dive</name>
+			<name typ='PgTL' sz='8'>LF Diver</name>
+			<name typ='PgTL' sz='9'>LF Diverg</name>
+			<name typ='PgTL' sz='10'>LF Diverge</name>
+			<name typ='PgTL' sz='11'>LF Divergen</name>
+			<name typ='PgTL' sz='12'>LF Divergenc</name>
+		</Ctrl><!--ID='LF Divergence'-->
+		<Ctrl ID='LFE'>
+			<name typ='PgTL' sz='1'>L</name>
+			<name typ='PgTL' sz='2'>LF</name>
+		</Ctrl><!--ID='LFE'-->
+		<Ctrl ID='LFE Freq'>
+			<name typ='PgTL' sz='1'>L</name>
+			<name typ='PgTL' sz='2'>LF</name>
+			<name typ='PgTL' sz='3'>LFE</name>
+			<name typ='PgTL' sz='4'>LFE </name>
+			<name typ='PgTL' sz='5'>LFE F</name>
+			<name typ='PgTL' sz='6'>LFE Fr</name>
+			<name typ='PgTL' sz='7'>LFE Fre</name>
+		</Ctrl><!--ID='LFE Freq'-->
+		<Ctrl ID='LFE Gain'>
+			<name typ='PgTL' sz='1'>L</name>
+			<name typ='PgTL' sz='2'>LF</name>
+			<name typ='PgTL' sz='3'>LFE</name>
+			<name typ='PgTL' sz='4'>LFE </name>
+			<name typ='PgTL' sz='5'>LFE G</name>
+			<name typ='PgTL' sz='6'>LFE Ga</name>
+			<name typ='PgTL' sz='7'>LFE Gai</name>
+		</Ctrl><!--ID='LFE Gain'-->
+		<Ctrl ID='LFE Split'>
+			<name typ='PgTL' sz='1'>L</name>
+			<name typ='PgTL' sz='2'>LF</name>
+			<name typ='PgTL' sz='3'>LFE</name>
+			<name typ='PgTL' sz='4'>LFE </name>
+			<name typ='PgTL' sz='5'>LFE S</name>
+			<name typ='PgTL' sz='6'>LFE Sp</name>
+			<name typ='PgTL' sz='7'>LFE Spl</name>
+			<name typ='PgTL' sz='8'>LFE Spli</name>
+		</Ctrl><!--ID='LFE Split'-->
+		<Ctrl ID='Listen C LF'>
+			<name typ='PgTL' sz='1'>L</name>
+			<name typ='PgTL' sz='2'>Li</name>
+			<name typ='PgTL' sz='3'>Lis</name>
+			<name typ='PgTL' sz='4'>List</name>
+			<name typ='PgTL' sz='5'>Liste</name>
+			<name typ='PgTL' sz='6'>Listen</name>
+			<name typ='PgTL' sz='7'>Listen </name>
+			<name typ='PgTL' sz='8'>Listen C</name>
+			<name typ='PgTL' sz='9'>Listen C </name>
+			<name typ='PgTL' sz='10'>Listen C L</name>
+		</Ctrl><!--ID='Listen C LF'-->
+		<Ctrl ID='Listen Downmix'>
+			<name typ='PgTL' sz='1'>L</name>
+			<name typ='PgTL' sz='2'>Li</name>
+			<name typ='PgTL' sz='3'>Lis</name>
+			<name typ='PgTL' sz='4'>List</name>
+			<name typ='PgTL' sz='5'>Liste</name>
+			<name typ='PgTL' sz='6'>Listen</name>
+			<name typ='PgTL' sz='7'>Listen </name>
+			<name typ='PgTL' sz='8'>Listen D</name>
+			<name typ='PgTL' sz='9'>Listen Do</name>
+			<name typ='PgTL' sz='10'>Listen Dow</name>
+			<name typ='PgTL' sz='11'>Listen Down</name>
+			<name typ='PgTL' sz='12'>Listen Downm</name>
+			<name typ='PgTL' sz='13'>Listen Downmi</name>
+		</Ctrl><!--ID='Listen Downmix'-->
+		<Ctrl ID='Listen Source'>
+			<name typ='PgTL' sz='1'>L</name>
+			<name typ='PgTL' sz='2'>Li</name>
+			<name typ='PgTL' sz='3'>Lis</name>
+			<name typ='PgTL' sz='4'>List</name>
+			<name typ='PgTL' sz='5'>Liste</name>
+			<name typ='PgTL' sz='6'>Listen</name>
+			<name typ='PgTL' sz='7'>Listen </name>
+			<name typ='PgTL' sz='8'>Listen S</name>
+			<name typ='PgTL' sz='9'>Listen So</name>
+			<name typ='PgTL' sz='10'>Listen Sou</name>
+			<name typ='PgTL' sz='11'>Listen Sour</name>
+			<name typ='PgTL' sz='12'>Listen Sourc</name>
+		</Ctrl><!--ID='Listen Source'-->
+		<Ctrl ID='Listen Upmix'>
+			<name typ='PgTL' sz='1'>L</name>
+			<name typ='PgTL' sz='2'>Li</name>
+			<name typ='PgTL' sz='3'>Lis</name>
+			<name typ='PgTL' sz='4'>List</name>
+			<name typ='PgTL' sz='5'>Liste</name>
+			<name typ='PgTL' sz='6'>Listen</name>
+			<name typ='PgTL' sz='7'>Listen </name>
+			<name typ='PgTL' sz='8'>Listen U</name>
+			<name typ='PgTL' sz='9'>Listen Up</name>
+			<name typ='PgTL' sz='10'>Listen Upm</name>
+			<name typ='PgTL' sz='11'>Listen Upmi</name>
+		</Ctrl><!--ID='Listen Upmix'-->
+		<Ctrl ID='Master Bypass'>
+			<name typ='PgTL' sz='1'>M</name>
+			<name typ='PgTL' sz='2'>Ma</name>
+			<name typ='PgTL' sz='3'>Mas</name>
+			<name typ='PgTL' sz='4'>Mast</name>
+			<name typ='PgTL' sz='5'>Maste</name>
+			<name typ='PgTL' sz='6'>Master</name>
+			<name typ='PgTL' sz='7'>Master </name>
+			<name typ='PgTL' sz='8'>Master B</name>
+			<name typ='PgTL' sz='9'>Master By</name>
+			<name typ='PgTL' sz='10'>Master Byp</name>
+			<name typ='PgTL' sz='11'>Master Bypa</name>
+			<name typ='PgTL' sz='12'>Master Bypas</name>
+		</Ctrl><!--ID='Master Bypass'-->
+		<Ctrl ID='Mix Type'>
+			<name typ='PgTL' sz='1'>M</name>
+			<name typ='PgTL' sz='2'>Mi</name>
+			<name typ='PgTL' sz='3'>Mix</name>
+			<name typ='PgTL' sz='4'>Mix </name>
+			<name typ='PgTL' sz='5'>Mix T</name>
+			<name typ='PgTL' sz='6'>Mix Ty</name>
+			<name typ='PgTL' sz='7'>Mix Typ</name>
+		</Ctrl><!--ID='Mix Type'-->
+		<Ctrl ID='Mute C'>
+			<name typ='PgTL' sz='1'>M</name>
+			<name typ='PgTL' sz='2'>Mu</name>
+			<name typ='PgTL' sz='3'>Mut</name>
+			<name typ='PgTL' sz='4'>Mute</name>
+			<name typ='PgTL' sz='5'>Mute </name>
+		</Ctrl><!--ID='Mute C'-->
+		<Ctrl ID='Mute Downmix L'>
+			<name typ='PgTL' sz='1'>M</name>
+			<name typ='PgTL' sz='2'>Mu</name>
+			<name typ='PgTL' sz='3'>Mut</name>
+			<name typ='PgTL' sz='4'>Mute</name>
+			<name typ='PgTL' sz='5'>Mute </name>
+			<name typ='PgTL' sz='6'>Mute D</name>
+			<name typ='PgTL' sz='7'>Mute Do</name>
+			<name typ='PgTL' sz='8'>Mute Dow</name>
+			<name typ='PgTL' sz='9'>Mute Down</name>
+			<name typ='PgTL' sz='10'>Mute Downm</name>
+			<name typ='PgTL' sz='11'>Mute Downmi</name>
+			<name typ='PgTL' sz='12'>Mute Downmix</name>
+			<name typ='PgTL' sz='13'>Mute Downmix </name>
+		</Ctrl><!--ID='Mute Downmix L'-->
+		<Ctrl ID='Mute Downmix R'>
+			<name typ='PgTL' sz='1'>M</name>
+			<name typ='PgTL' sz='2'>Mu</name>
+			<name typ='PgTL' sz='3'>Mut</name>
+			<name typ='PgTL' sz='4'>Mute</name>
+			<name typ='PgTL' sz='5'>Mute </name>
+			<name typ='PgTL' sz='6'>Mute D</name>
+			<name typ='PgTL' sz='7'>Mute Do</name>
+			<name typ='PgTL' sz='8'>Mute Dow</name>
+			<name typ='PgTL' sz='9'>Mute Down</name>
+			<name typ='PgTL' sz='10'>Mute Downm</name>
+			<name typ='PgTL' sz='11'>Mute Downmi</name>
+			<name typ='PgTL' sz='12'>Mute Downmix</name>
+			<name typ='PgTL' sz='13'>Mute Downmix </name>
+		</Ctrl><!--ID='Mute Downmix R'-->
+		<Ctrl ID='Mute L'>
+			<name typ='PgTL' sz='1'>M</name>
+			<name typ='PgTL' sz='2'>Mu</name>
+			<name typ='PgTL' sz='3'>Mut</name>
+			<name typ='PgTL' sz='4'>Mute</name>
+			<name typ='PgTL' sz='5'>Mute </name>
+		</Ctrl><!--ID='Mute L'-->
+		<Ctrl ID='Mute LFE'>
+			<name typ='PgTL' sz='1'>M</name>
+			<name typ='PgTL' sz='2'>Mu</name>
+			<name typ='PgTL' sz='3'>Mut</name>
+			<name typ='PgTL' sz='4'>Mute</name>
+			<name typ='PgTL' sz='5'>Mute </name>
+			<name typ='PgTL' sz='6'>Mute L</name>
+			<name typ='PgTL' sz='7'>Mute LF</name>
+		</Ctrl><!--ID='Mute LFE'-->
+		<Ctrl ID='Mute Ls'>
+			<name typ='PgTL' sz='1'>M</name>
+			<name typ='PgTL' sz='2'>Mu</name>
+			<name typ='PgTL' sz='3'>Mut</name>
+			<name typ='PgTL' sz='4'>Mute</name>
+			<name typ='PgTL' sz='5'>Mute </name>
+			<name typ='PgTL' sz='6'>Mute L</name>
+		</Ctrl><!--ID='Mute Ls'-->
+		<Ctrl ID='Mute Lsr'>
+			<name typ='PgTL' sz='1'>M</name>
+			<name typ='PgTL' sz='2'>Mu</name>
+			<name typ='PgTL' sz='3'>Mut</name>
+			<name typ='PgTL' sz='4'>Mute</name>
+			<name typ='PgTL' sz='5'>Mute </name>
+			<name typ='PgTL' sz='6'>Mute L</name>
+			<name typ='PgTL' sz='7'>Mute Ls</name>
+		</Ctrl><!--ID='Mute Lsr'-->
+		<Ctrl ID='Mute Lts'>
+			<name typ='PgTL' sz='1'>M</name>
+			<name typ='PgTL' sz='2'>Mu</name>
+			<name typ='PgTL' sz='3'>Mut</name>
+			<name typ='PgTL' sz='4'>Mute</name>
+			<name typ='PgTL' sz='5'>Mute </name>
+			<name typ='PgTL' sz='6'>Mute L</name>
+			<name typ='PgTL' sz='7'>Mute Lt</name>
+		</Ctrl><!--ID='Mute Lts'-->
+		<Ctrl ID='Mute R'>
+			<name typ='PgTL' sz='1'>M</name>
+			<name typ='PgTL' sz='2'>Mu</name>
+			<name typ='PgTL' sz='3'>Mut</name>
+			<name typ='PgTL' sz='4'>Mute</name>
+			<name typ='PgTL' sz='5'>Mute </name>
+		</Ctrl><!--ID='Mute R'-->
+		<Ctrl ID='Mute Rs'>
+			<name typ='PgTL' sz='1'>M</name>
+			<name typ='PgTL' sz='2'>Mu</name>
+			<name typ='PgTL' sz='3'>Mut</name>
+			<name typ='PgTL' sz='4'>Mute</name>
+			<name typ='PgTL' sz='5'>Mute </name>
+			<name typ='PgTL' sz='6'>Mute R</name>
+		</Ctrl><!--ID='Mute Rs'-->
+		<Ctrl ID='Mute Rsr'>
+			<name typ='PgTL' sz='1'>M</name>
+			<name typ='PgTL' sz='2'>Mu</name>
+			<name typ='PgTL' sz='3'>Mut</name>
+			<name typ='PgTL' sz='4'>Mute</name>
+			<name typ='PgTL' sz='5'>Mute </name>
+			<name typ='PgTL' sz='6'>Mute R</name>
+			<name typ='PgTL' sz='7'>Mute Rs</name>
+		</Ctrl><!--ID='Mute Rsr'-->
+		<Ctrl ID='Mute Rts'>
+			<name typ='PgTL' sz='1'>M</name>
+			<name typ='PgTL' sz='2'>Mu</name>
+			<name typ='PgTL' sz='3'>Mut</name>
+			<name typ='PgTL' sz='4'>Mute</name>
+			<name typ='PgTL' sz='5'>Mute </name>
+			<name typ='PgTL' sz='6'>Mute R</name>
+			<name typ='PgTL' sz='7'>Mute Rt</name>
+		</Ctrl><!--ID='Mute Rts'-->
+		<Ctrl ID='Mute Source L'>
+			<name typ='PgTL' sz='1'>M</name>
+			<name typ='PgTL' sz='2'>Mu</name>
+			<name typ='PgTL' sz='3'>Mut</name>
+			<name typ='PgTL' sz='4'>Mute</name>
+			<name typ='PgTL' sz='5'>Mute </name>
+			<name typ='PgTL' sz='6'>Mute S</name>
+			<name typ='PgTL' sz='7'>Mute So</name>
+			<name typ='PgTL' sz='8'>Mute Sou</name>
+			<name typ='PgTL' sz='9'>Mute Sour</name>
+			<name typ='PgTL' sz='10'>Mute Sourc</name>
+			<name typ='PgTL' sz='11'>Mute Source</name>
+			<name typ='PgTL' sz='12'>Mute Source </name>
+		</Ctrl><!--ID='Mute Source L'-->
+		<Ctrl ID='Mute Source M1'>
+			<name typ='PgTL' sz='1'>M</name>
+			<name typ='PgTL' sz='2'>Mu</name>
+			<name typ='PgTL' sz='3'>Mut</name>
+			<name typ='PgTL' sz='4'>Mute</name>
+			<name typ='PgTL' sz='5'>Mute </name>
+			<name typ='PgTL' sz='6'>Mute S</name>
+			<name typ='PgTL' sz='7'>Mute So</name>
+			<name typ='PgTL' sz='8'>Mute Sou</name>
+			<name typ='PgTL' sz='9'>Mute Sour</name>
+			<name typ='PgTL' sz='10'>Mute Sourc</name>
+			<name typ='PgTL' sz='11'>Mute Source</name>
+			<name typ='PgTL' sz='12'>Mute Source </name>
+			<name typ='PgTL' sz='13'>Mute Source M</name>
+		</Ctrl><!--ID='Mute Source M1'-->
+		<Ctrl ID='Mute Source M2'>
+			<name typ='PgTL' sz='1'>M</name>
+			<name typ='PgTL' sz='2'>Mu</name>
+			<name typ='PgTL' sz='3'>Mut</name>
+			<name typ='PgTL' sz='4'>Mute</name>
+			<name typ='PgTL' sz='5'>Mute </name>
+			<name typ='PgTL' sz='6'>Mute S</name>
+			<name typ='PgTL' sz='7'>Mute So</name>
+			<name typ='PgTL' sz='8'>Mute Sou</name>
+			<name typ='PgTL' sz='9'>Mute Sour</name>
+			<name typ='PgTL' sz='10'>Mute Sourc</name>
+			<name typ='PgTL' sz='11'>Mute Source</name>
+			<name typ='PgTL' sz='12'>Mute Source </name>
+			<name typ='PgTL' sz='13'>Mute Source M</name>
+		</Ctrl><!--ID='Mute Source M2'-->
+		<Ctrl ID='Mute Source M3'>
+			<name typ='PgTL' sz='1'>M</name>
+			<name typ='PgTL' sz='2'>Mu</name>
+			<name typ='PgTL' sz='3'>Mut</name>
+			<name typ='PgTL' sz='4'>Mute</name>
+			<name typ='PgTL' sz='5'>Mute </name>
+			<name typ='PgTL' sz='6'>Mute S</name>
+			<name typ='PgTL' sz='7'>Mute So</name>
+			<name typ='PgTL' sz='8'>Mute Sou</name>
+			<name typ='PgTL' sz='9'>Mute Sour</name>
+			<name typ='PgTL' sz='10'>Mute Sourc</name>
+			<name typ='PgTL' sz='11'>Mute Source</name>
+			<name typ='PgTL' sz='12'>Mute Source </name>
+			<name typ='PgTL' sz='13'>Mute Source M</name>
+		</Ctrl><!--ID='Mute Source M3'-->
+		<Ctrl ID='Mute Source R'>
+			<name typ='PgTL' sz='1'>M</name>
+			<name typ='PgTL' sz='2'>Mu</name>
+			<name typ='PgTL' sz='3'>Mut</name>
+			<name typ='PgTL' sz='4'>Mute</name>
+			<name typ='PgTL' sz='5'>Mute </name>
+			<name typ='PgTL' sz='6'>Mute S</name>
+			<name typ='PgTL' sz='7'>Mute So</name>
+			<name typ='PgTL' sz='8'>Mute Sou</name>
+			<name typ='PgTL' sz='9'>Mute Sour</name>
+			<name typ='PgTL' sz='10'>Mute Sourc</name>
+			<name typ='PgTL' sz='11'>Mute Source</name>
+			<name typ='PgTL' sz='12'>Mute Source </name>
+		</Ctrl><!--ID='Mute Source R'-->
+		<Ctrl ID='Mute Trl'>
+			<name typ='PgTL' sz='1'>M</name>
+			<name typ='PgTL' sz='2'>Mu</name>
+			<name typ='PgTL' sz='3'>Mut</name>
+			<name typ='PgTL' sz='4'>Mute</name>
+			<name typ='PgTL' sz='5'>Mute </name>
+			<name typ='PgTL' sz='6'>Mute T</name>
+			<name typ='PgTL' sz='7'>Mute Tr</name>
+		</Ctrl><!--ID='Mute Trl'-->
+		<Ctrl ID='Mute Trr'>
+			<name typ='PgTL' sz='1'>M</name>
+			<name typ='PgTL' sz='2'>Mu</name>
+			<name typ='PgTL' sz='3'>Mut</name>
+			<name typ='PgTL' sz='4'>Mute</name>
+			<name typ='PgTL' sz='5'>Mute </name>
+			<name typ='PgTL' sz='6'>Mute T</name>
+			<name typ='PgTL' sz='7'>Mute Tr</name>
+		</Ctrl><!--ID='Mute Trr'-->
+		<Ctrl ID='Rear Shelf Filter'>
+			<name typ='PgTL' sz='1'>R</name>
+			<name typ='PgTL' sz='2'>Re</name>
+			<name typ='PgTL' sz='3'>Rea</name>
+			<name typ='PgTL' sz='4'>Rear</name>
+			<name typ='PgTL' sz='5'>Rear </name>
+			<name typ='PgTL' sz='6'>Rear S</name>
+			<name typ='PgTL' sz='7'>Rear Sh</name>
+			<name typ='PgTL' sz='8'>Rear She</name>
+			<name typ='PgTL' sz='9'>Rear Shel</name>
+			<name typ='PgTL' sz='10'>Rear Shelf</name>
+			<name typ='PgTL' sz='11'>Rear Shelf </name>
+			<name typ='PgTL' sz='12'>Rear Shelf F</name>
+			<name typ='PgTL' sz='13'>Rear Shelf Fi</name>
+			<name typ='PgTL' sz='14'>Rear Shelf Fil</name>
+			<name typ='PgTL' sz='15'>Rear Shelf Filt</name>
+			<name typ='PgTL' sz='16'>Rear Shelf Filte</name>
+		</Ctrl><!--ID='Rear Shelf Filter'-->
+		<Ctrl ID='Shelf Freq'>
+			<name typ='PgTL' sz='1'>S</name>
+			<name typ='PgTL' sz='2'>Sh</name>
+			<name typ='PgTL' sz='3'>She</name>
+			<name typ='PgTL' sz='4'>Shel</name>
+			<name typ='PgTL' sz='5'>Shelf</name>
+			<name typ='PgTL' sz='6'>Shelf </name>
+			<name typ='PgTL' sz='7'>Shelf F</name>
+			<name typ='PgTL' sz='8'>Shelf Fr</name>
+			<name typ='PgTL' sz='9'>Shelf Fre</name>
+		</Ctrl><!--ID='Shelf Freq'-->
+		<Ctrl ID='Shelf Gain'>
+			<name typ='PgTL' sz='1'>S</name>
+			<name typ='PgTL' sz='2'>Sh</name>
+			<name typ='PgTL' sz='3'>She</name>
+			<name typ='PgTL' sz='4'>Shel</name>
+			<name typ='PgTL' sz='5'>Shelf</name>
+			<name typ='PgTL' sz='6'>Shelf </name>
+			<name typ='PgTL' sz='7'>Shelf G</name>
+			<name typ='PgTL' sz='8'>Shelf Ga</name>
+			<name typ='PgTL' sz='9'>Shelf Gai</name>
+		</Ctrl><!--ID='Shelf Gain'-->
+		<Ctrl ID='Solo C'>
+			<name typ='PgTL' sz='1'>S</name>
+			<name typ='PgTL' sz='2'>So</name>
+			<name typ='PgTL' sz='3'>Sol</name>
+			<name typ='PgTL' sz='4'>Solo</name>
+			<name typ='PgTL' sz='5'>Solo </name>
+		</Ctrl><!--ID='Solo C'-->
+		<Ctrl ID='Solo L'>
+			<name typ='PgTL' sz='1'>S</name>
+			<name typ='PgTL' sz='2'>So</name>
+			<name typ='PgTL' sz='3'>Sol</name>
+			<name typ='PgTL' sz='4'>Solo</name>
+			<name typ='PgTL' sz='5'>Solo </name>
+		</Ctrl><!--ID='Solo L'-->
+		<Ctrl ID='Solo LFE'>
+			<name typ='PgTL' sz='1'>S</name>
+			<name typ='PgTL' sz='2'>So</name>
+			<name typ='PgTL' sz='3'>Sol</name>
+			<name typ='PgTL' sz='4'>Solo</name>
+			<name typ='PgTL' sz='5'>Solo </name>
+			<name typ='PgTL' sz='6'>Solo L</name>
+			<name typ='PgTL' sz='7'>Solo LF</name>
+		</Ctrl><!--ID='Solo LFE'-->
+		<Ctrl ID='Solo Ls'>
+			<name typ='PgTL' sz='1'>S</name>
+			<name typ='PgTL' sz='2'>So</name>
+			<name typ='PgTL' sz='3'>Sol</name>
+			<name typ='PgTL' sz='4'>Solo</name>
+			<name typ='PgTL' sz='5'>Solo </name>
+			<name typ='PgTL' sz='6'>Solo L</name>
+		</Ctrl><!--ID='Solo Ls'-->
+		<Ctrl ID='Solo Lsr'>
+			<name typ='PgTL' sz='1'>S</name>
+			<name typ='PgTL' sz='2'>So</name>
+			<name typ='PgTL' sz='3'>Sol</name>
+			<name typ='PgTL' sz='4'>Solo</name>
+			<name typ='PgTL' sz='5'>Solo </name>
+			<name typ='PgTL' sz='6'>Solo L</name>
+			<name typ='PgTL' sz='7'>Solo Ls</name>
+		</Ctrl><!--ID='Solo Lsr'-->
+		<Ctrl ID='Solo Lts'>
+			<name typ='PgTL' sz='1'>S</name>
+			<name typ='PgTL' sz='2'>So</name>
+			<name typ='PgTL' sz='3'>Sol</name>
+			<name typ='PgTL' sz='4'>Solo</name>
+			<name typ='PgTL' sz='5'>Solo </name>
+			<name typ='PgTL' sz='6'>Solo L</name>
+			<name typ='PgTL' sz='7'>Solo Lt</name>
+		</Ctrl><!--ID='Solo Lts'-->
+		<Ctrl ID='Solo R'>
+			<name typ='PgTL' sz='1'>S</name>
+			<name typ='PgTL' sz='2'>So</name>
+			<name typ='PgTL' sz='3'>Sol</name>
+			<name typ='PgTL' sz='4'>Solo</name>
+			<name typ='PgTL' sz='5'>Solo </name>
+		</Ctrl><!--ID='Solo R'-->
+		<Ctrl ID='Solo Rs'>
+			<name typ='PgTL' sz='1'>S</name>
+			<name typ='PgTL' sz='2'>So</name>
+			<name typ='PgTL' sz='3'>Sol</name>
+			<name typ='PgTL' sz='4'>Solo</name>
+			<name typ='PgTL' sz='5'>Solo </name>
+			<name typ='PgTL' sz='6'>Solo R</name>
+		</Ctrl><!--ID='Solo Rs'-->
+		<Ctrl ID='Solo Rsr'>
+			<name typ='PgTL' sz='1'>S</name>
+			<name typ='PgTL' sz='2'>So</name>
+			<name typ='PgTL' sz='3'>Sol</name>
+			<name typ='PgTL' sz='4'>Solo</name>
+			<name typ='PgTL' sz='5'>Solo </name>
+			<name typ='PgTL' sz='6'>Solo R</name>
+			<name typ='PgTL' sz='7'>Solo Rs</name>
+		</Ctrl><!--ID='Solo Rsr'-->
+		<Ctrl ID='Solo Rts'>
+			<name typ='PgTL' sz='1'>S</name>
+			<name typ='PgTL' sz='2'>So</name>
+			<name typ='PgTL' sz='3'>Sol</name>
+			<name typ='PgTL' sz='4'>Solo</name>
+			<name typ='PgTL' sz='5'>Solo </name>
+			<name typ='PgTL' sz='6'>Solo R</name>
+			<name typ='PgTL' sz='7'>Solo Rt</name>
+		</Ctrl><!--ID='Solo Rts'-->
+		<Ctrl ID='Solo Trl'>
+			<name typ='PgTL' sz='1'>S</name>
+			<name typ='PgTL' sz='2'>So</name>
+			<name typ='PgTL' sz='3'>Sol</name>
+			<name typ='PgTL' sz='4'>Solo</name>
+			<name typ='PgTL' sz='5'>Solo </name>
+			<name typ='PgTL' sz='6'>Solo T</name>
+			<name typ='PgTL' sz='7'>Solo Tr</name>
+		</Ctrl><!--ID='Solo Trl'-->
+		<Ctrl ID='Solo Trr'>
+			<name typ='PgTL' sz='1'>S</name>
+			<name typ='PgTL' sz='2'>So</name>
+			<name typ='PgTL' sz='3'>Sol</name>
+			<name typ='PgTL' sz='4'>Solo</name>
+			<name typ='PgTL' sz='5'>Solo </name>
+			<name typ='PgTL' sz='6'>Solo T</name>
+			<name typ='PgTL' sz='7'>Solo Tr</name>
+		</Ctrl><!--ID='Solo Trr'-->
+		<Ctrl ID='Trim C'>
+			<name typ='PgTL' sz='1'>T</name>
+			<name typ='PgTL' sz='2'>Tr</name>
+			<name typ='PgTL' sz='3'>Tri</name>
+			<name typ='PgTL' sz='4'>Trim</name>
+			<name typ='PgTL' sz='5'>Trim </name>
+		</Ctrl><!--ID='Trim C'-->
+		<Ctrl ID='Trim L'>
+			<name typ='PgTL' sz='1'>T</name>
+			<name typ='PgTL' sz='2'>Tr</name>
+			<name typ='PgTL' sz='3'>Tri</name>
+			<name typ='PgTL' sz='4'>Trim</name>
+			<name typ='PgTL' sz='5'>Trim </name>
+		</Ctrl><!--ID='Trim L'-->
+		<Ctrl ID='Trim LFE'>
+			<name typ='PgTL' sz='1'>T</name>
+			<name typ='PgTL' sz='2'>Tr</name>
+			<name typ='PgTL' sz='3'>Tri</name>
+			<name typ='PgTL' sz='4'>Trim</name>
+			<name typ='PgTL' sz='5'>Trim </name>
+			<name typ='PgTL' sz='6'>Trim L</name>
+			<name typ='PgTL' sz='7'>Trim LF</name>
+		</Ctrl><!--ID='Trim LFE'-->
+		<Ctrl ID='Trim Ls'>
+			<name typ='PgTL' sz='1'>T</name>
+			<name typ='PgTL' sz='2'>Tr</name>
+			<name typ='PgTL' sz='3'>Tri</name>
+			<name typ='PgTL' sz='4'>Trim</name>
+			<name typ='PgTL' sz='5'>Trim </name>
+			<name typ='PgTL' sz='6'>Trim L</name>
+		</Ctrl><!--ID='Trim Ls'-->
+		<Ctrl ID='Trim Lsr'>
+			<name typ='PgTL' sz='1'>T</name>
+			<name typ='PgTL' sz='2'>Tr</name>
+			<name typ='PgTL' sz='3'>Tri</name>
+			<name typ='PgTL' sz='4'>Trim</name>
+			<name typ='PgTL' sz='5'>Trim </name>
+			<name typ='PgTL' sz='6'>Trim L</name>
+			<name typ='PgTL' sz='7'>Trim Ls</name>
+		</Ctrl><!--ID='Trim Lsr'-->
+		<Ctrl ID='Trim Lts'>
+			<name typ='PgTL' sz='1'>T</name>
+			<name typ='PgTL' sz='2'>Tr</name>
+			<name typ='PgTL' sz='3'>Tri</name>
+			<name typ='PgTL' sz='4'>Trim</name>
+			<name typ='PgTL' sz='5'>Trim </name>
+			<name typ='PgTL' sz='6'>Trim L</name>
+			<name typ='PgTL' sz='7'>Trim Lt</name>
+		</Ctrl><!--ID='Trim Lts'-->
+		<Ctrl ID='Trim R'>
+			<name typ='PgTL' sz='1'>T</name>
+			<name typ='PgTL' sz='2'>Tr</name>
+			<name typ='PgTL' sz='3'>Tri</name>
+			<name typ='PgTL' sz='4'>Trim</name>
+			<name typ='PgTL' sz='5'>Trim </name>
+		</Ctrl><!--ID='Trim R'-->
+		<Ctrl ID='Trim Rs'>
+			<name typ='PgTL' sz='1'>T</name>
+			<name typ='PgTL' sz='2'>Tr</name>
+			<name typ='PgTL' sz='3'>Tri</name>
+			<name typ='PgTL' sz='4'>Trim</name>
+			<name typ='PgTL' sz='5'>Trim </name>
+			<name typ='PgTL' sz='6'>Trim R</name>
+		</Ctrl><!--ID='Trim Rs'-->
+		<Ctrl ID='Trim Rsr'>
+			<name typ='PgTL' sz='1'>T</name>
+			<name typ='PgTL' sz='2'>Tr</name>
+			<name typ='PgTL' sz='3'>Tri</name>
+			<name typ='PgTL' sz='4'>Trim</name>
+			<name typ='PgTL' sz='5'>Trim </name>
+			<name typ='PgTL' sz='6'>Trim R</name>
+			<name typ='PgTL' sz='7'>Trim Rs</name>
+		</Ctrl><!--ID='Trim Rsr'-->
+		<Ctrl ID='Trim Rts'>
+			<name typ='PgTL' sz='1'>T</name>
+			<name typ='PgTL' sz='2'>Tr</name>
+			<name typ='PgTL' sz='3'>Tri</name>
+			<name typ='PgTL' sz='4'>Trim</name>
+			<name typ='PgTL' sz='5'>Trim </name>
+			<name typ='PgTL' sz='6'>Trim R</name>
+			<name typ='PgTL' sz='7'>Trim Rt</name>
+		</Ctrl><!--ID='Trim Rts'-->
+		<Ctrl ID='Trim Source L'>
+			<name typ='PgTL' sz='1'>T</name>
+			<name typ='PgTL' sz='2'>Tr</name>
+			<name typ='PgTL' sz='3'>Tri</name>
+			<name typ='PgTL' sz='4'>Trim</name>
+			<name typ='PgTL' sz='5'>Trim </name>
+			<name typ='PgTL' sz='6'>Trim S</name>
+			<name typ='PgTL' sz='7'>Trim So</name>
+			<name typ='PgTL' sz='8'>Trim Sou</name>
+			<name typ='PgTL' sz='9'>Trim Sour</name>
+			<name typ='PgTL' sz='10'>Trim Sourc</name>
+			<name typ='PgTL' sz='11'>Trim Source</name>
+			<name typ='PgTL' sz='12'>Trim Source </name>
+		</Ctrl><!--ID='Trim Source L'-->
+		<Ctrl ID='Trim Source R'>
+			<name typ='PgTL' sz='1'>T</name>
+			<name typ='PgTL' sz='2'>Tr</name>
+			<name typ='PgTL' sz='3'>Tri</name>
+			<name typ='PgTL' sz='4'>Trim</name>
+			<name typ='PgTL' sz='5'>Trim </name>
+			<name typ='PgTL' sz='6'>Trim S</name>
+			<name typ='PgTL' sz='7'>Trim So</name>
+			<name typ='PgTL' sz='8'>Trim Sou</name>
+			<name typ='PgTL' sz='9'>Trim Sour</name>
+			<name typ='PgTL' sz='10'>Trim Sourc</name>
+			<name typ='PgTL' sz='11'>Trim Source</name>
+			<name typ='PgTL' sz='12'>Trim Source </name>
+		</Ctrl><!--ID='Trim Source R'-->
+		<Ctrl ID='Trim Trl'>
+			<name typ='PgTL' sz='1'>T</name>
+			<name typ='PgTL' sz='2'>Tr</name>
+			<name typ='PgTL' sz='3'>Tri</name>
+			<name typ='PgTL' sz='4'>Trim</name>
+			<name typ='PgTL' sz='5'>Trim </name>
+			<name typ='PgTL' sz='6'>Trim T</name>
+			<name typ='PgTL' sz='7'>Trim Tr</name>
+		</Ctrl><!--ID='Trim Trl'-->
+		<Ctrl ID='Trim Trr'>
+			<name typ='PgTL' sz='1'>T</name>
+			<name typ='PgTL' sz='2'>Tr</name>
+			<name typ='PgTL' sz='3'>Tri</name>
+			<name typ='PgTL' sz='4'>Trim</name>
+			<name typ='PgTL' sz='5'>Trim </name>
+			<name typ='PgTL' sz='6'>Trim T</name>
+			<name typ='PgTL' sz='7'>Trim Tr</name>
+		</Ctrl><!--ID='Trim Trr'-->
+		<Ctrl ID='V. Exclude C'>
+			<name typ='PgTL' sz='1'>V</name>
+			<name typ='PgTL' sz='2'>V.</name>
+			<name typ='PgTL' sz='3'>V. </name>
+			<name typ='PgTL' sz='4'>V. E</name>
+			<name typ='PgTL' sz='5'>V. Ex</name>
+			<name typ='PgTL' sz='6'>V. Exc</name>
+			<name typ='PgTL' sz='7'>V. Excl</name>
+			<name typ='PgTL' sz='8'>V. Exclu</name>
+			<name typ='PgTL' sz='9'>V. Exclud</name>
+			<name typ='PgTL' sz='10'>V. Exclude</name>
+			<name typ='PgTL' sz='11'>V. Exclude </name>
+		</Ctrl><!--ID='V. Exclude C'-->
+		<Ctrl ID='V. Exclude LFE'>
+			<name typ='PgTL' sz='1'>V</name>
+			<name typ='PgTL' sz='2'>V.</name>
+			<name typ='PgTL' sz='3'>V. </name>
+			<name typ='PgTL' sz='4'>V. E</name>
+			<name typ='PgTL' sz='5'>V. Ex</name>
+			<name typ='PgTL' sz='6'>V. Exc</name>
+			<name typ='PgTL' sz='7'>V. Excl</name>
+			<name typ='PgTL' sz='8'>V. Exclu</name>
+			<name typ='PgTL' sz='9'>V. Exclud</name>
+			<name typ='PgTL' sz='10'>V. Exclude</name>
+			<name typ='PgTL' sz='11'>V. Exclude </name>
+			<name typ='PgTL' sz='12'>V. Exclude L</name>
+			<name typ='PgTL' sz='13'>V. Exclude LF</name>
+		</Ctrl><!--ID='V. Exclude LFE'-->
+		<Ctrl ID='V. Shelf Filter'>
+			<name typ='PgTL' sz='1'>V</name>
+			<name typ='PgTL' sz='2'>V.</name>
+			<name typ='PgTL' sz='3'>V. </name>
+			<name typ='PgTL' sz='4'>V. S</name>
+			<name typ='PgTL' sz='5'>V. Sh</name>
+			<name typ='PgTL' sz='6'>V. She</name>
+			<name typ='PgTL' sz='7'>V. Shel</name>
+			<name typ='PgTL' sz='8'>V. Shelf</name>
+			<name typ='PgTL' sz='9'>V. Shelf </name>
+			<name typ='PgTL' sz='10'>V. Shelf F</name>
+			<name typ='PgTL' sz='11'>V. Shelf Fi</name>
+			<name typ='PgTL' sz='12'>V. Shelf Fil</name>
+			<name typ='PgTL' sz='13'>V. Shelf Filt</name>
+			<name typ='PgTL' sz='14'>V. Shelf Filte</name>
+		</Ctrl><!--ID='V. Shelf Filter'-->
+		<Ctrl ID='V. Shelf Freq'>
+			<name typ='PgTL' sz='1'>V</name>
+			<name typ='PgTL' sz='2'>V.</name>
+			<name typ='PgTL' sz='3'>V. </name>
+			<name typ='PgTL' sz='4'>V. S</name>
+			<name typ='PgTL' sz='5'>V. Sh</name>
+			<name typ='PgTL' sz='6'>V. She</name>
+			<name typ='PgTL' sz='7'>V. Shel</name>
+			<name typ='PgTL' sz='8'>V. Shelf</name>
+			<name typ='PgTL' sz='9'>V. Shelf </name>
+			<name typ='PgTL' sz='10'>V. Shelf F</name>
+			<name typ='PgTL' sz='11'>V. Shelf Fr</name>
+			<name typ='PgTL' sz='12'>V. Shelf Fre</name>
+		</Ctrl><!--ID='V. Shelf Freq'-->
+		<Ctrl ID='V. Shelf Gain'>
+			<name typ='PgTL' sz='1'>V</name>
+			<name typ='PgTL' sz='2'>V.</name>
+			<name typ='PgTL' sz='3'>V. </name>
+			<name typ='PgTL' sz='4'>V. S</name>
+			<name typ='PgTL' sz='5'>V. Sh</name>
+			<name typ='PgTL' sz='6'>V. She</name>
+			<name typ='PgTL' sz='7'>V. Shel</name>
+			<name typ='PgTL' sz='8'>V. Shelf</name>
+			<name typ='PgTL' sz='9'>V. Shelf </name>
+			<name typ='PgTL' sz='10'>V. Shelf G</name>
+			<name typ='PgTL' sz='11'>V. Shelf Ga</name>
+			<name typ='PgTL' sz='12'>V. Shelf Gai</name>
+		</Ctrl><!--ID='V. Shelf Gain'-->
+		<Ctrl ID='Vert. Link'>
+			<name typ='PgTL' sz='1'>V</name>
+			<name typ='PgTL' sz='2'>Ve</name>
+			<name typ='PgTL' sz='3'>Ver</name>
+			<name typ='PgTL' sz='4'>Vert</name>
+			<name typ='PgTL' sz='5'>Vert.</name>
+			<name typ='PgTL' sz='6'>Vert. </name>
+			<name typ='PgTL' sz='7'>Vert. L</name>
+			<name typ='PgTL' sz='8'>Vert. Li</name>
+			<name typ='PgTL' sz='9'>Vert. Lin</name>
+		</Ctrl><!--ID='Vert. Link'-->
+		<Ctrl ID='Vert. Off Phase'>
+			<name typ='PgTL' sz='1'>V</name>
+			<name typ='PgTL' sz='2'>Ve</name>
+			<name typ='PgTL' sz='3'>Ver</name>
+			<name typ='PgTL' sz='4'>Vert</name>
+			<name typ='PgTL' sz='5'>Vert.</name>
+			<name typ='PgTL' sz='6'>Vert. </name>
+			<name typ='PgTL' sz='7'>Vert. O</name>
+			<name typ='PgTL' sz='8'>Vert. Of</name>
+			<name typ='PgTL' sz='9'>Vert. Off</name>
+			<name typ='PgTL' sz='10'>Vert. Off </name>
+			<name typ='PgTL' sz='11'>Vert. Off P</name>
+			<name typ='PgTL' sz='12'>Vert. Off Ph</name>
+			<name typ='PgTL' sz='13'>Vert. Off Pha</name>
+			<name typ='PgTL' sz='14'>Vert. Off Phas</name>
+		</Ctrl><!--ID='Vert. Off Phase'-->
+		<Ctrl ID='Vert. On Phase'>
+			<name typ='PgTL' sz='1'>V</name>
+			<name typ='PgTL' sz='2'>Ve</name>
+			<name typ='PgTL' sz='3'>Ver</name>
+			<name typ='PgTL' sz='4'>Vert</name>
+			<name typ='PgTL' sz='5'>Vert.</name>
+			<name typ='PgTL' sz='6'>Vert. </name>
+			<name typ='PgTL' sz='7'>Vert. O</name>
+			<name typ='PgTL' sz='8'>Vert. On</name>
+			<name typ='PgTL' sz='9'>Vert. On </name>
+			<name typ='PgTL' sz='10'>Vert. On P</name>
+			<name typ='PgTL' sz='11'>Vert. On Ph</name>
+			<name typ='PgTL' sz='12'>Vert. On Pha</name>
+			<name typ='PgTL' sz='13'>Vert. On Phas</name>
+		</Ctrl><!--ID='Vert. On Phase'-->
+	</ControlNamesVariations>
+	<Editor vers='1.3.7.1'>
+		<PluginList>
+			<TDM>
+			</TDM>
+			<RTAS>
+				<PluginID manID='NGAU' prodID='UPX0' plugID='UPY6'>
+					<MenuStr>AAX Native: NUGEN Halo Upmi 8x16ch</MenuStr>
+				</PluginID><!--manID='NGAU' prodID='UPX0' plugID='UPY6'-->
+				<PluginID manID='NGAU' prodID='UPX0' plugID='UPY5'>
+					<MenuStr>AAX Native: NUGEN Halo Upmi 7x16ch</MenuStr>
+				</PluginID><!--manID='NGAU' prodID='UPX0' plugID='UPY5'-->
+				<PluginID manID='NGAU' prodID='UPX0' plugID='UPY4'>
+					<MenuStr>AAX Native: NUGEN Halo Upmi 6x16ch</MenuStr>
+				</PluginID><!--manID='NGAU' prodID='UPX0' plugID='UPY4'-->
+				<PluginID manID='NGAU' prodID='UPX0' plugID='UPY3'>
+					<MenuStr>AAX Native: NUGEN Halo Upmi 5x16ch</MenuStr>
+				</PluginID><!--manID='NGAU' prodID='UPX0' plugID='UPY3'-->
+				<PluginID manID='NGAU' prodID='UPX0' plugID='UPY2'>
+					<MenuStr>AAX Native: NUGEN Halo Upmi 4x16ch</MenuStr>
+				</PluginID><!--manID='NGAU' prodID='UPX0' plugID='UPY2'-->
+				<PluginID manID='NGAU' prodID='UPX0' plugID='UPY1'>
+					<MenuStr>AAX Native: NUGEN Halo Upmi 3x16ch</MenuStr>
+				</PluginID><!--manID='NGAU' prodID='UPX0' plugID='UPY1'-->
+				<PluginID manID='NGAU' prodID='UPX0' plugID='UPY0'>
+					<MenuStr>AAX Native: NUGEN Halo Upmi 2x16ch</MenuStr>
+				</PluginID><!--manID='NGAU' prodID='UPX0' plugID='UPY0'-->
+				<PluginID manID='NGAU' prodID='UPX0' plugID='UPXn'>
+					<MenuStr>AAX Native: NUGEN Halo Upmi 8x9ch</MenuStr>
+				</PluginID><!--manID='NGAU' prodID='UPX0' plugID='UPXn'-->
+				<PluginID manID='NGAU' prodID='UPX0' plugID='UPXm'>
+					<MenuStr>AAX Native: NUGEN Halo Upmi 7x9ch</MenuStr>
+				</PluginID><!--manID='NGAU' prodID='UPX0' plugID='UPXm'-->
+				<PluginID manID='NGAU' prodID='UPX0' plugID='UPXl'>
+					<MenuStr>AAX Native: NUGEN Halo Upmi 6x9ch</MenuStr>
+				</PluginID><!--manID='NGAU' prodID='UPX0' plugID='UPXl'-->
+				<PluginID manID='NGAU' prodID='UPX0' plugID='UPXk'>
+					<MenuStr>AAX Native: NUGEN Halo Upmi 5x9ch</MenuStr>
+				</PluginID><!--manID='NGAU' prodID='UPX0' plugID='UPXk'-->
+				<PluginID manID='NGAU' prodID='UPX0' plugID='UPXj'>
+					<MenuStr>AAX Native: NUGEN Halo Upmi 4x9ch</MenuStr>
+				</PluginID><!--manID='NGAU' prodID='UPX0' plugID='UPXj'-->
+				<PluginID manID='NGAU' prodID='UPX0' plugID='UPXi'>
+					<MenuStr>AAX Native: NUGEN Halo Upmi 3x9ch</MenuStr>
+				</PluginID><!--manID='NGAU' prodID='UPX0' plugID='UPXi'-->
+				<PluginID manID='NGAU' prodID='UPX0' plugID='UPXh'>
+					<MenuStr>AAX Native: NUGEN Halo Upmi 2x9ch</MenuStr>
+				</PluginID><!--manID='NGAU' prodID='UPX0' plugID='UPXh'-->
+				<PluginID manID='NGAU' prodID='UPX0' plugID='UPXw'>
+					<MenuStr>AAX Native: NUGEN Halo Upmi 8x4ch</MenuStr>
+				</PluginID><!--manID='NGAU' prodID='UPX0' plugID='UPXw'-->
+				<PluginID manID='NGAU' prodID='UPX0' plugID='UPXv'>
+					<MenuStr>AAX Native: NUGEN Halo Upmi 8x4ch</MenuStr>
+				</PluginID><!--manID='NGAU' prodID='UPX0' plugID='UPXv'-->
+				<PluginID manID='NGAU' prodID='UPX0' plugID='UPXZ'>
+					<MenuStr>AAX Native: NUGEN Halo Upmi 7x4ch</MenuStr>
+				</PluginID><!--manID='NGAU' prodID='UPX0' plugID='UPXZ'-->
+				<PluginID manID='NGAU' prodID='UPX0' plugID='UPXY'>
+					<MenuStr>AAX Native: NUGEN Halo Upmi 7x4ch</MenuStr>
+				</PluginID><!--manID='NGAU' prodID='UPX0' plugID='UPXY'-->
+				<PluginID manID='NGAU' prodID='UPX0' plugID='UPXX'>
+					<MenuStr>AAX Native: NUGEN Halo Upmi 6x4ch</MenuStr>
+				</PluginID><!--manID='NGAU' prodID='UPX0' plugID='UPXX'-->
+				<PluginID manID='NGAU' prodID='UPX0' plugID='UPXW'>
+					<MenuStr>AAX Native: NUGEN Halo Upmi 6x4ch</MenuStr>
+				</PluginID><!--manID='NGAU' prodID='UPX0' plugID='UPXW'-->
+				<PluginID manID='NGAU' prodID='UPX0' plugID='UPXV'>
+					<MenuStr>AAX Native: NUGEN Halo Upmi 5x4ch</MenuStr>
+				</PluginID><!--manID='NGAU' prodID='UPX0' plugID='UPXV'-->
+				<PluginID manID='NGAU' prodID='UPX0' plugID='UPXU'>
+					<MenuStr>AAX Native: NUGEN Halo Upmi 4ch</MenuStr>
+				</PluginID><!--manID='NGAU' prodID='UPX0' plugID='UPXU'-->
+				<PluginID manID='NGAU' prodID='UPX0' plugID='UPXT'>
+					<MenuStr>AAX Native: NUGEN Halo Upmi 4x4ch</MenuStr>
+				</PluginID><!--manID='NGAU' prodID='UPX0' plugID='UPXT'-->
+				<PluginID manID='NGAU' prodID='UPX0' plugID='UPXS'>
+					<MenuStr>AAX Native: NUGEN Halo Upmi 3x4ch</MenuStr>
+				</PluginID><!--manID='NGAU' prodID='UPX0' plugID='UPXS'-->
+				<PluginID manID='NGAU' prodID='UPX0' plugID='UPXR'>
+					<MenuStr>AAX Native: NUGEN Halo Upmi 2x4ch</MenuStr>
+				</PluginID><!--manID='NGAU' prodID='UPX0' plugID='UPXR'-->
+				<PluginID manID='NGAU' prodID='UPX0' plugID='UPXQ'>
+					<MenuStr>AAX Native: NUGEN Halo Upmi 10ch</MenuStr>
+				</PluginID><!--manID='NGAU' prodID='UPX0' plugID='UPXQ'-->
+				<PluginID manID='NGAU' prodID='UPX0' plugID='UPXP'>
+					<MenuStr>AAX Native: NUGEN Halo Upmi 8x10ch</MenuStr>
+				</PluginID><!--manID='NGAU' prodID='UPX0' plugID='UPXP'-->
+				<PluginID manID='NGAU' prodID='UPX0' plugID='UPXO'>
+					<MenuStr>AAX Native: NUGEN Halo Upmi 7x10ch</MenuStr>
+				</PluginID><!--manID='NGAU' prodID='UPX0' plugID='UPXO'-->
+				<PluginID manID='NGAU' prodID='UPX0' plugID='UPXN'>
+					<MenuStr>AAX Native: NUGEN Halo Upmi 6x10ch</MenuStr>
+				</PluginID><!--manID='NGAU' prodID='UPX0' plugID='UPXN'-->
+				<PluginID manID='NGAU' prodID='UPX0' plugID='UPXM'>
+					<MenuStr>AAX Native: NUGEN Halo Upmi 5x10ch</MenuStr>
+				</PluginID><!--manID='NGAU' prodID='UPX0' plugID='UPXM'-->
+				<PluginID manID='NGAU' prodID='UPX0' plugID='UPXL'>
+					<MenuStr>AAX Native: NUGEN Halo Upmi 4x10ch</MenuStr>
+				</PluginID><!--manID='NGAU' prodID='UPX0' plugID='UPXL'-->
+				<PluginID manID='NGAU' prodID='UPX0' plugID='UPXK'>
+					<MenuStr>AAX Native: NUGEN Halo Upmi 3x10ch</MenuStr>
+				</PluginID><!--manID='NGAU' prodID='UPX0' plugID='UPXK'-->
+				<PluginID manID='NGAU' prodID='UPX0' plugID='UPXJ'>
+					<MenuStr>AAX Native: NUGEN Halo Upmi 2x10ch</MenuStr>
+				</PluginID><!--manID='NGAU' prodID='UPX0' plugID='UPXJ'-->
+				<PluginID manID='NGAU' prodID='UPX0' plugID='UPXI'>
+					<MenuStr>AAX Native: NUGEN Halo Upmi 7x8ch</MenuStr>
+				</PluginID><!--manID='NGAU' prodID='UPX0' plugID='UPXI'-->
+				<PluginID manID='NGAU' prodID='UPX0' plugID='UPXH'>
+					<MenuStr>AAX Native: NUGEN Halo Upmi 7x8ch</MenuStr>
+				</PluginID><!--manID='NGAU' prodID='UPX0' plugID='UPXH'-->
+				<PluginID manID='NGAU' prodID='UPX0' plugID='UPXG'>
+					<MenuStr>AAX Native: NUGEN Halo Upmi 6x8ch</MenuStr>
+				</PluginID><!--manID='NGAU' prodID='UPX0' plugID='UPXG'-->
+				<PluginID manID='NGAU' prodID='UPX0' plugID='UPXF'>
+					<MenuStr>AAX Native: NUGEN Halo Upmi 6x8ch</MenuStr>
+				</PluginID><!--manID='NGAU' prodID='UPX0' plugID='UPXF'-->
+				<PluginID manID='NGAU' prodID='UPX0' plugID='UPXE'>
+					<MenuStr>AAX Native: NUGEN Halo Upmi 5x8ch</MenuStr>
+				</PluginID><!--manID='NGAU' prodID='UPX0' plugID='UPXE'-->
+				<PluginID manID='NGAU' prodID='UPX0' plugID='UPXD'>
+					<MenuStr>AAX Native: NUGEN Halo Upmi 5x6ch</MenuStr>
+				</PluginID><!--manID='NGAU' prodID='UPX0' plugID='UPXD'-->
+				<PluginID manID='NGAU' prodID='UPX0' plugID='UPXC'>
+					<MenuStr>AAX Native: NUGEN Halo Upmi 4x8ch</MenuStr>
+				</PluginID><!--manID='NGAU' prodID='UPX0' plugID='UPXC'-->
+				<PluginID manID='NGAU' prodID='UPX0' plugID='UPXB'>
+					<MenuStr>AAX Native: NUGEN Halo Upmi 4x8ch</MenuStr>
+				</PluginID><!--manID='NGAU' prodID='UPX0' plugID='UPXB'-->
+				<PluginID manID='NGAU' prodID='UPX0' plugID='UPXA'>
+					<MenuStr>AAX Native: NUGEN Halo Upmi 4x6ch</MenuStr>
+				</PluginID><!--manID='NGAU' prodID='UPX0' plugID='UPXA'-->
+				<PluginID manID='NGAU' prodID='UPX0' plugID='UPXu'>
+					<MenuStr>AAX Native: NUGEN Halo Upmi 4x6ch</MenuStr>
+				</PluginID><!--manID='NGAU' prodID='UPX0' plugID='UPXu'-->
+				<PluginID manID='NGAU' prodID='UPX0' plugID='UPXt'>
+					<MenuStr>AAX Native: NUGEN Halo Upmi 3x8ch</MenuStr>
+				</PluginID><!--manID='NGAU' prodID='UPX0' plugID='UPXt'-->
+				<PluginID manID='NGAU' prodID='UPX0' plugID='UPXs'>
+					<MenuStr>AAX Native: NUGEN Halo Upmi 3x6ch</MenuStr>
+				</PluginID><!--manID='NGAU' prodID='UPX0' plugID='UPXs'-->
+				<PluginID manID='NGAU' prodID='UPX0' plugID='UPXq'>
+					<MenuStr>AAX Native: NUGEN Halo Upmi 8ch</MenuStr>
+				</PluginID><!--manID='NGAU' prodID='UPX0' plugID='UPXq'-->
+				<PluginID manID='NGAU' prodID='UPX0' plugID='UPXr'>
+					<MenuStr>AAX Native: NUGEN Halo Upmi 8ch</MenuStr>
+				</PluginID><!--manID='NGAU' prodID='UPX0' plugID='UPXr'-->
+				<PluginID manID='NGAU' prodID='UPX0' plugID='UPXo'>
+					<MenuStr>AAX Native: NUGEN Halo Upmi 7ch</MenuStr>
+				</PluginID><!--manID='NGAU' prodID='UPX0' plugID='UPXo'-->
+				<PluginID manID='NGAU' prodID='UPX0' plugID='UPX:'>
+					<MenuStr>AAX Native: NUGEN Halo Upmi 7ch</MenuStr>
+				</PluginID><!--manID='NGAU' prodID='UPX0' plugID='UPX:'-->
+				<PluginID manID='NGAU' prodID='UPX0' plugID='UPX9'>
+					<MenuStr>AAX Native: NUGEN Halo Upmi 6ch</MenuStr>
+				</PluginID><!--manID='NGAU' prodID='UPX0' plugID='UPX9'-->
+				<PluginID manID='NGAU' prodID='UPX0' plugID='UPX8'>
+					<MenuStr>AAX Native: NUGEN Halo Upmi 6ch</MenuStr>
+				</PluginID><!--manID='NGAU' prodID='UPX0' plugID='UPX8'-->
+				<PluginID manID='NGAU' prodID='UPX0' plugID='UPX7'>
+					<MenuStr>AAX Native: NUGEN Halo Upmi 5ch</MenuStr>
+				</PluginID><!--manID='NGAU' prodID='UPX0' plugID='UPX7'-->
+				<PluginID manID='NGAU' prodID='UPX0' plugID='UPX6'>
+					<MenuStr>AAX Native: NUGEN Halo Upmi 4ch</MenuStr>
+				</PluginID><!--manID='NGAU' prodID='UPX0' plugID='UPX6'-->
+				<PluginID manID='NGAU' prodID='UPX0' plugID='UPX5'>
+					<MenuStr>AAX Native: NUGEN Halo Upmi 4x4ch</MenuStr>
+				</PluginID><!--manID='NGAU' prodID='UPX0' plugID='UPX5'-->
+				<PluginID manID='NGAU' prodID='UPX0' plugID='UPX4'>
+					<MenuStr>AAX Native: NUGEN Halo Upmi 3ch</MenuStr>
+				</PluginID><!--manID='NGAU' prodID='UPX0' plugID='UPX4'-->
+				<PluginID manID='NGAU' prodID='UPX0' plugID='UPX3'>
+					<MenuStr>AAX Native: NUGEN Halo Upmi 2x8ch</MenuStr>
+				</PluginID><!--manID='NGAU' prodID='UPX0' plugID='UPX3'-->
+				<PluginID manID='NGAU' prodID='UPX0' plugID='UPX2'>
+					<MenuStr>AAX Native: NUGEN Halo Upmi 2x6ch</MenuStr>
+				</PluginID><!--manID='NGAU' prodID='UPX0' plugID='UPX2'-->
+			</RTAS>
+		</PluginList>
+		<DiscCtrls>
+			<CtrlID>Arc Link</CtrlID>
+			<CtrlID>Back Boost</CtrlID>
+			<CtrlID>Bypass</CtrlID>
+			<CtrlID>C LF Split</CtrlID>
+			<CtrlID>Dialog Isolate</CtrlID>
+			<CtrlID>Downmix Exact</CtrlID>
+			<CtrlID>Exclude C</CtrlID>
+			<CtrlID>Exclude LFE</CtrlID>
+			<CtrlID>LFE</CtrlID>
+			<CtrlID>LFE Split</CtrlID>
+			<CtrlID>Listen C LF</CtrlID>
+			<CtrlID>Listen Downmix</CtrlID>
+			<CtrlID>Listen Source</CtrlID>
+			<CtrlID>Listen Upmix</CtrlID>
+			<CtrlID>Master Bypass</CtrlID>
+			<CtrlID>Mute C</CtrlID>
+			<CtrlID>Mute Downmix L</CtrlID>
+			<CtrlID>Mute Downmix R</CtrlID>
+			<CtrlID>Mute L</CtrlID>
+			<CtrlID>Mute LFE</CtrlID>
+			<CtrlID>Mute Ls</CtrlID>
+			<CtrlID>Mute Lsr</CtrlID>
+			<CtrlID>Mute Lts</CtrlID>
+			<CtrlID>Mute R</CtrlID>
+			<CtrlID>Mute Rs</CtrlID>
+			<CtrlID>Mute Rsr</CtrlID>
+			<CtrlID>Mute Rts</CtrlID>
+			<CtrlID>Mute Source L</CtrlID>
+			<CtrlID>Mute Source M1</CtrlID>
+			<CtrlID>Mute Source M2</CtrlID>
+			<CtrlID>Mute Source M3</CtrlID>
+			<CtrlID>Mute Source R</CtrlID>
+			<CtrlID>Mute Trl</CtrlID>
+			<CtrlID>Mute Trr</CtrlID>
+			<CtrlID>Rear Shelf Filter</CtrlID>
+			<CtrlID>Solo C</CtrlID>
+			<CtrlID>Solo L</CtrlID>
+			<CtrlID>Solo LFE</CtrlID>
+			<CtrlID>Solo Ls</CtrlID>
+			<CtrlID>Solo Lsr</CtrlID>
+			<CtrlID>Solo Lts</CtrlID>
+			<CtrlID>Solo R</CtrlID>
+			<CtrlID>Solo Rs</CtrlID>
+			<CtrlID>Solo Rsr</CtrlID>
+			<CtrlID>Solo Rts</CtrlID>
+			<CtrlID>Solo Trl</CtrlID>
+			<CtrlID>Solo Trr</CtrlID>
+			<CtrlID>V. Exclude C</CtrlID>
+			<CtrlID>V. Exclude LFE</CtrlID>
+			<CtrlID>V. Shelf Filter</CtrlID>
+			<CtrlID>Vert. Link</CtrlID>
+		</DiscCtrls>
+	</Editor><!--vers='1.3.7.1'-->
+</PageTables><!--vers='1.0.0.0'-->

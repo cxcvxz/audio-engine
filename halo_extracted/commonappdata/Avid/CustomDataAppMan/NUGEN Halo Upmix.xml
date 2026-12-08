@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Product UIName="NUGEN Halo Upmix">
+  <EntitlementList>
+    <Entitlement>
+      <FNC DisplayName="NUGEN Halo Upmix">
+        <ProductCode>{C5A79F18-4DFD-AA65-2903-591F8E004AC4}</ProductCode>
+        <ProductVersion>1.0</ProductVersion>
+      </FNC>
+    </Entitlement>
+  </EntitlementList>
+  <VersionInfo>
+    <Windows>
+      <Is64Bits>Yes</Is64Bits>
+      <RegistryPath>HKEY_LOCAL_MACHINE\SOFTWARE\NuGen Audio\HaloUpmix_1</RegistryPath>
+    </Windows>
+    <Mac>
+      <BundleID>com.nugenaudio.Upmixer</BundleID>
+      <PackageBundleID />
+    </Mac>
+  </VersionInfo>
+  <OnDemand>Yes</OnDemand>
+  <LinkName>NUGEN Halo Upmix</LinkName>
+  <ParentLinkName />
+  <IconID>NUGEN Halo Upmix</IconID>
+  <NeedRegistration>No</NeedRegistration>
+</Product>

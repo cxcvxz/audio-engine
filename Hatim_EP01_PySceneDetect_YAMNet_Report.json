@@ -1,0 +1,5799 @@
+[
+  {
+    "region": "Act 1: Prologue & Opening Dialogue",
+    "start_sec": 0.0,
+    "end_sec": 5.04,
+    "duration_sec": 5.04,
+    "start_timecode": "00:00:00.000",
+    "end_timecode": "00:00:05.040",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.2578
+      },
+      {
+        "label": "Opera",
+        "confidence": 0.057
+      },
+      {
+        "label": "Classical music",
+        "confidence": 0.0467
+      },
+      {
+        "label": "Police car (siren)",
+        "confidence": 0.0426
+      },
+      {
+        "label": "Singing",
+        "confidence": 0.0425
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 1: Prologue & Opening Dialogue",
+    "start_sec": 5.04,
+    "end_sec": 35.52,
+    "duration_sec": 30.48,
+    "start_timecode": "00:00:05.040",
+    "end_timecode": "00:00:35.520",
+    "top_acoustic_events": [
+      {
+        "label": "Speech",
+        "confidence": 0.5344
+      },
+      {
+        "label": "Music",
+        "confidence": 0.2878
+      },
+      {
+        "label": "Explosion",
+        "confidence": 0.0365
+      },
+      {
+        "label": "Gunshot, gunfire",
+        "confidence": 0.0237
+      },
+      {
+        "label": "Burst, pop",
+        "confidence": 0.0191
+      }
+    ],
+    "primary_event": "Speech"
+  },
+  {
+    "region": "Act 1: Prologue & Opening Dialogue",
+    "start_sec": 35.52,
+    "end_sec": 37.52,
+    "duration_sec": 2.0,
+    "start_timecode": "00:00:35.520",
+    "end_timecode": "00:00:37.520",
+    "top_acoustic_events": [
+      {
+        "label": "Speech",
+        "confidence": 0.6727
+      },
+      {
+        "label": "Music",
+        "confidence": 0.276
+      },
+      {
+        "label": "Narration, monologue",
+        "confidence": 0.0067
+      },
+      {
+        "label": "Silence",
+        "confidence": 0.0056
+      },
+      {
+        "label": "Television",
+        "confidence": 0.0011
+      }
+    ],
+    "primary_event": "Speech"
+  },
+  {
+    "region": "Act 1: Prologue & Opening Dialogue",
+    "start_sec": 37.52,
+    "end_sec": 40.68,
+    "duration_sec": 3.16,
+    "start_timecode": "00:00:37.520",
+    "end_timecode": "00:00:40.680",
+    "top_acoustic_events": [
+      {
+        "label": "Speech",
+        "confidence": 0.9545
+      },
+      {
+        "label": "Music",
+        "confidence": 0.0666
+      },
+      {
+        "label": "Narration, monologue",
+        "confidence": 0.0185
+      },
+      {
+        "label": "Conversation",
+        "confidence": 0.0017
+      },
+      {
+        "label": "Speech synthesizer",
+        "confidence": 0.0008
+      }
+    ],
+    "primary_event": "Speech"
+  },
+  {
+    "region": "Act 1: Prologue & Opening Dialogue",
+    "start_sec": 40.68,
+    "end_sec": 44.04,
+    "duration_sec": 3.36,
+    "start_timecode": "00:00:40.680",
+    "end_timecode": "00:00:44.040",
+    "top_acoustic_events": [
+      {
+        "label": "Speech",
+        "confidence": 0.9318
+      },
+      {
+        "label": "Music",
+        "confidence": 0.2751
+      },
+      {
+        "label": "Narration, monologue",
+        "confidence": 0.003
+      },
+      {
+        "label": "Musical instrument",
+        "confidence": 0.0008
+      },
+      {
+        "label": "Outside, urban or manmade",
+        "confidence": 0.0006
+      }
+    ],
+    "primary_event": "Speech"
+  },
+  {
+    "region": "Act 1: Prologue & Opening Dialogue",
+    "start_sec": 44.04,
+    "end_sec": 45.4,
+    "duration_sec": 1.36,
+    "start_timecode": "00:00:44.040",
+    "end_timecode": "00:00:45.400",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.6961
+      },
+      {
+        "label": "Speech",
+        "confidence": 0.3689
+      },
+      {
+        "label": "Narration, monologue",
+        "confidence": 0.0028
+      },
+      {
+        "label": "Singing",
+        "confidence": 0.0023
+      },
+      {
+        "label": "Television",
+        "confidence": 0.0021
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 1: Prologue & Opening Dialogue",
+    "start_sec": 45.4,
+    "end_sec": 46.96,
+    "duration_sec": 1.56,
+    "start_timecode": "00:00:45.400",
+    "end_timecode": "00:00:46.960",
+    "top_acoustic_events": [
+      {
+        "label": "Speech",
+        "confidence": 0.8938
+      },
+      {
+        "label": "Music",
+        "confidence": 0.3294
+      },
+      {
+        "label": "Narration, monologue",
+        "confidence": 0.0108
+      },
+      {
+        "label": "Background music",
+        "confidence": 0.0018
+      },
+      {
+        "label": "Speech synthesizer",
+        "confidence": 0.0015
+      }
+    ],
+    "primary_event": "Speech"
+  },
+  {
+    "region": "Act 1: Prologue & Opening Dialogue",
+    "start_sec": 46.96,
+    "end_sec": 48.28,
+    "duration_sec": 1.32,
+    "start_timecode": "00:00:46.960",
+    "end_timecode": "00:00:48.280",
+    "top_acoustic_events": [
+      {
+        "label": "Speech",
+        "confidence": 0.8192
+      },
+      {
+        "label": "Music",
+        "confidence": 0.2772
+      },
+      {
+        "label": "Narration, monologue",
+        "confidence": 0.0102
+      },
+      {
+        "label": "Speech synthesizer",
+        "confidence": 0.0028
+      },
+      {
+        "label": "Conversation",
+        "confidence": 0.0004
+      }
+    ],
+    "primary_event": "Speech"
+  },
+  {
+    "region": "Act 1: Prologue & Opening Dialogue",
+    "start_sec": 48.28,
+    "end_sec": 49.68,
+    "duration_sec": 1.4,
+    "start_timecode": "00:00:48.280",
+    "end_timecode": "00:00:49.680",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.7004
+      },
+      {
+        "label": "Speech",
+        "confidence": 0.1154
+      },
+      {
+        "label": "Narration, monologue",
+        "confidence": 0.0025
+      },
+      {
+        "label": "Inside, small room",
+        "confidence": 0.0024
+      },
+      {
+        "label": "Television",
+        "confidence": 0.0011
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 1: Prologue & Opening Dialogue",
+    "start_sec": 49.68,
+    "end_sec": 54.0,
+    "duration_sec": 4.32,
+    "start_timecode": "00:00:49.680",
+    "end_timecode": "00:00:54.000",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.7692
+      },
+      {
+        "label": "Clip-clop",
+        "confidence": 0.0376
+      },
+      {
+        "label": "Horse",
+        "confidence": 0.0218
+      },
+      {
+        "label": "Bicycle",
+        "confidence": 0.0124
+      },
+      {
+        "label": "Animal",
+        "confidence": 0.0069
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 1: Prologue & Opening Dialogue",
+    "start_sec": 54.0,
+    "end_sec": 55.72,
+    "duration_sec": 1.72,
+    "start_timecode": "00:00:54.000",
+    "end_timecode": "00:00:55.720",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.73
+      },
+      {
+        "label": "Speech",
+        "confidence": 0.0088
+      },
+      {
+        "label": "Jingle, tinkle",
+        "confidence": 0.0086
+      },
+      {
+        "label": "Music for children",
+        "confidence": 0.0071
+      },
+      {
+        "label": "Inside, small room",
+        "confidence": 0.0033
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 1: Prologue & Opening Dialogue",
+    "start_sec": 55.72,
+    "end_sec": 58.12,
+    "duration_sec": 2.4,
+    "start_timecode": "00:00:55.720",
+    "end_timecode": "00:00:58.120",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.9489
+      },
+      {
+        "label": "Sad music",
+        "confidence": 0.0164
+      },
+      {
+        "label": "Tender music",
+        "confidence": 0.0152
+      },
+      {
+        "label": "Background music",
+        "confidence": 0.005
+      },
+      {
+        "label": "Lullaby",
+        "confidence": 0.004
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 1: Prologue & Opening Dialogue",
+    "start_sec": 58.12,
+    "end_sec": 61.32,
+    "duration_sec": 3.2,
+    "start_timecode": "00:00:58.120",
+    "end_timecode": "00:01:01.320",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.9246
+      },
+      {
+        "label": "Tender music",
+        "confidence": 0.0082
+      },
+      {
+        "label": "Sad music",
+        "confidence": 0.008
+      },
+      {
+        "label": "Speech",
+        "confidence": 0.0048
+      },
+      {
+        "label": "Musical instrument",
+        "confidence": 0.0044
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 1: Prologue & Opening Dialogue",
+    "start_sec": 61.32,
+    "end_sec": 64.72,
+    "duration_sec": 3.4,
+    "start_timecode": "00:01:01.320",
+    "end_timecode": "00:01:04.720",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.8716
+      },
+      {
+        "label": "Bowed string instrument",
+        "confidence": 0.0133
+      },
+      {
+        "label": "Violin, fiddle",
+        "confidence": 0.009
+      },
+      {
+        "label": "Musical instrument",
+        "confidence": 0.0088
+      },
+      {
+        "label": "Orchestra",
+        "confidence": 0.0063
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 1: Prologue & Opening Dialogue",
+    "start_sec": 64.72,
+    "end_sec": 81.92,
+    "duration_sec": 17.2,
+    "start_timecode": "00:01:04.720",
+    "end_timecode": "00:01:21.920",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.8727
+      },
+      {
+        "label": "Tender music",
+        "confidence": 0.0118
+      },
+      {
+        "label": "Musical instrument",
+        "confidence": 0.0086
+      },
+      {
+        "label": "Bowed string instrument",
+        "confidence": 0.0072
+      },
+      {
+        "label": "Sad music",
+        "confidence": 0.0067
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 1: Prologue & Opening Dialogue",
+    "start_sec": 81.92,
+    "end_sec": 83.12,
+    "duration_sec": 1.2,
+    "start_timecode": "00:01:21.920",
+    "end_timecode": "00:01:23.120",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.8193
+      },
+      {
+        "label": "Bowed string instrument",
+        "confidence": 0.0251
+      },
+      {
+        "label": "Musical instrument",
+        "confidence": 0.0225
+      },
+      {
+        "label": "Cello",
+        "confidence": 0.0135
+      },
+      {
+        "label": "Violin, fiddle",
+        "confidence": 0.0107
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 1: Prologue & Opening Dialogue",
+    "start_sec": 83.12,
+    "end_sec": 84.32,
+    "duration_sec": 1.2,
+    "start_timecode": "00:01:23.120",
+    "end_timecode": "00:01:24.320",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.653
+      },
+      {
+        "label": "Television",
+        "confidence": 0.0131
+      },
+      {
+        "label": "Silence",
+        "confidence": 0.0054
+      },
+      {
+        "label": "Musical instrument",
+        "confidence": 0.0048
+      },
+      {
+        "label": "Bowed string instrument",
+        "confidence": 0.0039
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 1: Prologue & Opening Dialogue",
+    "start_sec": 84.32,
+    "end_sec": 87.36,
+    "duration_sec": 3.04,
+    "start_timecode": "00:01:24.320",
+    "end_timecode": "00:01:27.360",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.6475
+      },
+      {
+        "label": "Silence",
+        "confidence": 0.0305
+      },
+      {
+        "label": "Bowed string instrument",
+        "confidence": 0.008
+      },
+      {
+        "label": "Musical instrument",
+        "confidence": 0.0077
+      },
+      {
+        "label": "Violin, fiddle",
+        "confidence": 0.0058
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 1: Prologue & Opening Dialogue",
+    "start_sec": 87.36,
+    "end_sec": 88.96,
+    "duration_sec": 1.6,
+    "start_timecode": "00:01:27.360",
+    "end_timecode": "00:01:28.960",
+    "top_acoustic_events": [
+      {
+        "label": "Speech",
+        "confidence": 0.7374
+      },
+      {
+        "label": "Music",
+        "confidence": 0.0828
+      },
+      {
+        "label": "Narration, monologue",
+        "confidence": 0.0074
+      },
+      {
+        "label": "Conversation",
+        "confidence": 0.0025
+      },
+      {
+        "label": "Radio",
+        "confidence": 0.0021
+      }
+    ],
+    "primary_event": "Speech"
+  },
+  {
+    "region": "Act 1: Prologue & Opening Dialogue",
+    "start_sec": 88.96,
+    "end_sec": 90.0,
+    "duration_sec": 1.04,
+    "start_timecode": "00:01:28.960",
+    "end_timecode": "00:01:30.000",
+    "top_acoustic_events": [
+      {
+        "label": "Silence",
+        "confidence": 0.3522
+      },
+      {
+        "label": "Music",
+        "confidence": 0.0751
+      },
+      {
+        "label": "Speech",
+        "confidence": 0.0014
+      },
+      {
+        "label": "Inside, small room",
+        "confidence": 0.0011
+      },
+      {
+        "label": "Musical instrument",
+        "confidence": 0.0009
+      }
+    ],
+    "primary_event": "Silence"
+  },
+  {
+    "region": "Act 1: Prologue & Opening Dialogue",
+    "start_sec": 90.0,
+    "end_sec": 91.52,
+    "duration_sec": 1.52,
+    "start_timecode": "00:01:30.000",
+    "end_timecode": "00:01:31.520",
+    "top_acoustic_events": [
+      {
+        "label": "Speech",
+        "confidence": 0.7753
+      },
+      {
+        "label": "Music",
+        "confidence": 0.0771
+      },
+      {
+        "label": "Narration, monologue",
+        "confidence": 0.0121
+      },
+      {
+        "label": "Outside, urban or manmade",
+        "confidence": 0.007
+      },
+      {
+        "label": "Radio",
+        "confidence": 0.005
+      }
+    ],
+    "primary_event": "Speech"
+  },
+  {
+    "region": "Act 1: Prologue & Opening Dialogue",
+    "start_sec": 91.52,
+    "end_sec": 92.64,
+    "duration_sec": 1.12,
+    "start_timecode": "00:01:31.520",
+    "end_timecode": "00:01:32.640",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.3639
+      },
+      {
+        "label": "Silence",
+        "confidence": 0.1265
+      },
+      {
+        "label": "Bowed string instrument",
+        "confidence": 0.0162
+      },
+      {
+        "label": "Musical instrument",
+        "confidence": 0.012
+      },
+      {
+        "label": "Cello",
+        "confidence": 0.0115
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 1: Prologue & Opening Dialogue",
+    "start_sec": 92.64,
+    "end_sec": 101.04,
+    "duration_sec": 8.4,
+    "start_timecode": "00:01:32.640",
+    "end_timecode": "00:01:41.040",
+    "top_acoustic_events": [
+      {
+        "label": "Speech",
+        "confidence": 0.6327
+      },
+      {
+        "label": "Music",
+        "confidence": 0.5047
+      },
+      {
+        "label": "Narration, monologue",
+        "confidence": 0.0095
+      },
+      {
+        "label": "Bowed string instrument",
+        "confidence": 0.0024
+      },
+      {
+        "label": "Orchestra",
+        "confidence": 0.002
+      }
+    ],
+    "primary_event": "Speech"
+  },
+  {
+    "region": "Act 1: Prologue & Opening Dialogue",
+    "start_sec": 101.04,
+    "end_sec": 101.92,
+    "duration_sec": 0.88,
+    "start_timecode": "00:01:41.040",
+    "end_timecode": "00:01:41.920",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.9481
+      },
+      {
+        "label": "Speech",
+        "confidence": 0.0026
+      },
+      {
+        "label": "Inside, small room",
+        "confidence": 0.0009
+      },
+      {
+        "label": "Outside, rural or natural",
+        "confidence": 0.0008
+      },
+      {
+        "label": "Tender music",
+        "confidence": 0.0007
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 1: Prologue & Opening Dialogue",
+    "start_sec": 101.92,
+    "end_sec": 103.52,
+    "duration_sec": 1.6,
+    "start_timecode": "00:01:41.920",
+    "end_timecode": "00:01:43.520",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.9104
+      },
+      {
+        "label": "Musical instrument",
+        "confidence": 0.0167
+      },
+      {
+        "label": "Bowed string instrument",
+        "confidence": 0.0125
+      },
+      {
+        "label": "Violin, fiddle",
+        "confidence": 0.0118
+      },
+      {
+        "label": "Orchestra",
+        "confidence": 0.0064
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 1: Prologue & Opening Dialogue",
+    "start_sec": 103.52,
+    "end_sec": 105.68,
+    "duration_sec": 2.16,
+    "start_timecode": "00:01:43.520",
+    "end_timecode": "00:01:45.680",
+    "top_acoustic_events": [
+      {
+        "label": "Speech",
+        "confidence": 0.7881
+      },
+      {
+        "label": "Music",
+        "confidence": 0.207
+      },
+      {
+        "label": "Outside, urban or manmade",
+        "confidence": 0.0091
+      },
+      {
+        "label": "Animal",
+        "confidence": 0.0051
+      },
+      {
+        "label": "Narration, monologue",
+        "confidence": 0.005
+      }
+    ],
+    "primary_event": "Speech"
+  },
+  {
+    "region": "Act 1: Prologue & Opening Dialogue",
+    "start_sec": 105.68,
+    "end_sec": 109.96,
+    "duration_sec": 4.28,
+    "start_timecode": "00:01:45.680",
+    "end_timecode": "00:01:49.960",
+    "top_acoustic_events": [
+      {
+        "label": "Speech",
+        "confidence": 0.9311
+      },
+      {
+        "label": "Music",
+        "confidence": 0.4735
+      },
+      {
+        "label": "Narration, monologue",
+        "confidence": 0.0046
+      },
+      {
+        "label": "Outside, urban or manmade",
+        "confidence": 0.0014
+      },
+      {
+        "label": "Country",
+        "confidence": 0.001
+      }
+    ],
+    "primary_event": "Speech"
+  },
+  {
+    "region": "Act 1: Prologue & Opening Dialogue",
+    "start_sec": 109.96,
+    "end_sec": 112.36,
+    "duration_sec": 2.4,
+    "start_timecode": "00:01:49.960",
+    "end_timecode": "00:01:52.360",
+    "top_acoustic_events": [
+      {
+        "label": "Speech",
+        "confidence": 0.9135
+      },
+      {
+        "label": "Music",
+        "confidence": 0.2888
+      },
+      {
+        "label": "Narration, monologue",
+        "confidence": 0.0047
+      },
+      {
+        "label": "Conversation",
+        "confidence": 0.0019
+      },
+      {
+        "label": "Inside, small room",
+        "confidence": 0.0014
+      }
+    ],
+    "primary_event": "Speech"
+  },
+  {
+    "region": "Act 1: Prologue & Opening Dialogue",
+    "start_sec": 112.36,
+    "end_sec": 114.2,
+    "duration_sec": 1.84,
+    "start_timecode": "00:01:52.360",
+    "end_timecode": "00:01:54.200",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.9521
+      },
+      {
+        "label": "Tender music",
+        "confidence": 0.0155
+      },
+      {
+        "label": "Background music",
+        "confidence": 0.0046
+      },
+      {
+        "label": "Sad music",
+        "confidence": 0.0043
+      },
+      {
+        "label": "Musical instrument",
+        "confidence": 0.0039
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 1: Prologue & Opening Dialogue",
+    "start_sec": 114.2,
+    "end_sec": 119.12,
+    "duration_sec": 4.92,
+    "start_timecode": "00:01:54.200",
+    "end_timecode": "00:01:59.120",
+    "top_acoustic_events": [
+      {
+        "label": "Speech",
+        "confidence": 0.6528
+      },
+      {
+        "label": "Music",
+        "confidence": 0.4327
+      },
+      {
+        "label": "Narration, monologue",
+        "confidence": 0.006
+      },
+      {
+        "label": "Inside, small room",
+        "confidence": 0.0012
+      },
+      {
+        "label": "Conversation",
+        "confidence": 0.001
+      }
+    ],
+    "primary_event": "Speech"
+  },
+  {
+    "region": "Act 1: Prologue & Opening Dialogue",
+    "start_sec": 119.12,
+    "end_sec": 122.12,
+    "duration_sec": 3.0,
+    "start_timecode": "00:01:59.120",
+    "end_timecode": "00:02:02.120",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.8286
+      },
+      {
+        "label": "Speech",
+        "confidence": 0.2564
+      },
+      {
+        "label": "Narration, monologue",
+        "confidence": 0.005
+      },
+      {
+        "label": "Harpsichord",
+        "confidence": 0.0035
+      },
+      {
+        "label": "Musical instrument",
+        "confidence": 0.003
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 1: Prologue & Opening Dialogue",
+    "start_sec": 122.12,
+    "end_sec": 125.28,
+    "duration_sec": 3.16,
+    "start_timecode": "00:02:02.120",
+    "end_timecode": "00:02:05.280",
+    "top_acoustic_events": [
+      {
+        "label": "Speech",
+        "confidence": 0.546
+      },
+      {
+        "label": "Music",
+        "confidence": 0.5451
+      },
+      {
+        "label": "Narration, monologue",
+        "confidence": 0.0067
+      },
+      {
+        "label": "Television",
+        "confidence": 0.003
+      },
+      {
+        "label": "Inside, small room",
+        "confidence": 0.0016
+      }
+    ],
+    "primary_event": "Speech"
+  },
+  {
+    "region": "Act 1: Prologue & Opening Dialogue",
+    "start_sec": 125.28,
+    "end_sec": 129.48,
+    "duration_sec": 4.2,
+    "start_timecode": "00:02:05.280",
+    "end_timecode": "00:02:09.480",
+    "top_acoustic_events": [
+      {
+        "label": "Speech",
+        "confidence": 0.749
+      },
+      {
+        "label": "Music",
+        "confidence": 0.6742
+      },
+      {
+        "label": "Narration, monologue",
+        "confidence": 0.0084
+      },
+      {
+        "label": "Inside, small room",
+        "confidence": 0.0015
+      },
+      {
+        "label": "Music for children",
+        "confidence": 0.0013
+      }
+    ],
+    "primary_event": "Speech"
+  },
+  {
+    "region": "Act 1: Prologue & Opening Dialogue",
+    "start_sec": 129.48,
+    "end_sec": 133.76,
+    "duration_sec": 4.28,
+    "start_timecode": "00:02:09.480",
+    "end_timecode": "00:02:13.760",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.7993
+      },
+      {
+        "label": "Speech",
+        "confidence": 0.4584
+      },
+      {
+        "label": "Narration, monologue",
+        "confidence": 0.0048
+      },
+      {
+        "label": "Tender music",
+        "confidence": 0.0026
+      },
+      {
+        "label": "Inside, small room",
+        "confidence": 0.0015
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 1: Prologue & Opening Dialogue",
+    "start_sec": 133.76,
+    "end_sec": 138.28,
+    "duration_sec": 4.52,
+    "start_timecode": "00:02:13.760",
+    "end_timecode": "00:02:18.280",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.5307
+      },
+      {
+        "label": "Speech",
+        "confidence": 0.4158
+      },
+      {
+        "label": "Narration, monologue",
+        "confidence": 0.006
+      },
+      {
+        "label": "Orchestra",
+        "confidence": 0.0048
+      },
+      {
+        "label": "Snake",
+        "confidence": 0.0043
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 1: Prologue & Opening Dialogue",
+    "start_sec": 138.28,
+    "end_sec": 140.56,
+    "duration_sec": 2.28,
+    "start_timecode": "00:02:18.280",
+    "end_timecode": "00:02:20.560",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.8898
+      },
+      {
+        "label": "Television",
+        "confidence": 0.0056
+      },
+      {
+        "label": "Sound effect",
+        "confidence": 0.0052
+      },
+      {
+        "label": "Smash, crash",
+        "confidence": 0.0043
+      },
+      {
+        "label": "Theme music",
+        "confidence": 0.0041
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 1: Prologue & Opening Dialogue",
+    "start_sec": 140.56,
+    "end_sec": 143.24,
+    "duration_sec": 2.68,
+    "start_timecode": "00:02:20.560",
+    "end_timecode": "00:02:23.240",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.8221
+      },
+      {
+        "label": "Ding",
+        "confidence": 0.0095
+      },
+      {
+        "label": "Jingle bell",
+        "confidence": 0.0074
+      },
+      {
+        "label": "Theme music",
+        "confidence": 0.0066
+      },
+      {
+        "label": "Burst, pop",
+        "confidence": 0.0066
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 1: Prologue & Opening Dialogue",
+    "start_sec": 143.24,
+    "end_sec": 145.44,
+    "duration_sec": 2.2,
+    "start_timecode": "00:02:23.240",
+    "end_timecode": "00:02:25.440",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.8403
+      },
+      {
+        "label": "Burst, pop",
+        "confidence": 0.0235
+      },
+      {
+        "label": "Smash, crash",
+        "confidence": 0.0085
+      },
+      {
+        "label": "Explosion",
+        "confidence": 0.008
+      },
+      {
+        "label": "Sound effect",
+        "confidence": 0.007
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 1: Prologue & Opening Dialogue",
+    "start_sec": 145.44,
+    "end_sec": 147.76,
+    "duration_sec": 2.32,
+    "start_timecode": "00:02:25.440",
+    "end_timecode": "00:02:27.760",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.9359
+      },
+      {
+        "label": "Theme music",
+        "confidence": 0.0074
+      },
+      {
+        "label": "Smash, crash",
+        "confidence": 0.0053
+      },
+      {
+        "label": "Background music",
+        "confidence": 0.0049
+      },
+      {
+        "label": "Exciting music",
+        "confidence": 0.0043
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 1: Prologue & Opening Dialogue",
+    "start_sec": 147.76,
+    "end_sec": 150.0,
+    "duration_sec": 2.24,
+    "start_timecode": "00:02:27.760",
+    "end_timecode": "00:02:30.000",
+    "top_acoustic_events": [
+      {
+        "label": "Speech",
+        "confidence": 0.3134
+      },
+      {
+        "label": "Music",
+        "confidence": 0.3009
+      },
+      {
+        "label": "Basketball bounce",
+        "confidence": 0.0871
+      },
+      {
+        "label": "Vehicle",
+        "confidence": 0.0208
+      },
+      {
+        "label": "Air brake",
+        "confidence": 0.0184
+      }
+    ],
+    "primary_event": "Speech"
+  },
+  {
+    "region": "Act 2: Mid-Episode Action & Speech",
+    "start_sec": 690.0,
+    "end_sec": 691.6,
+    "duration_sec": 1.6,
+    "start_timecode": "00:11:30.000",
+    "end_timecode": "00:11:31.600",
+    "top_acoustic_events": [
+      {
+        "label": "Speech",
+        "confidence": 0.2318
+      },
+      {
+        "label": "Music",
+        "confidence": 0.1757
+      },
+      {
+        "label": "Inside, small room",
+        "confidence": 0.0111
+      },
+      {
+        "label": "Inside, large room or hall",
+        "confidence": 0.0076
+      },
+      {
+        "label": "Child speech, kid speaking",
+        "confidence": 0.0046
+      }
+    ],
+    "primary_event": "Speech"
+  },
+  {
+    "region": "Act 2: Mid-Episode Action & Speech",
+    "start_sec": 691.6,
+    "end_sec": 697.84,
+    "duration_sec": 6.24,
+    "start_timecode": "00:11:31.600",
+    "end_timecode": "00:11:37.840",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.2963
+      },
+      {
+        "label": "Speech",
+        "confidence": 0.1459
+      },
+      {
+        "label": "Timpani",
+        "confidence": 0.0305
+      },
+      {
+        "label": "Basketball bounce",
+        "confidence": 0.0299
+      },
+      {
+        "label": "Inside, large room or hall",
+        "confidence": 0.0263
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Mid-Episode Action & Speech",
+    "start_sec": 697.84,
+    "end_sec": 706.88,
+    "duration_sec": 9.04,
+    "start_timecode": "00:11:37.840",
+    "end_timecode": "00:11:46.880",
+    "top_acoustic_events": [
+      {
+        "label": "Speech",
+        "confidence": 0.4342
+      },
+      {
+        "label": "Music",
+        "confidence": 0.2204
+      },
+      {
+        "label": "Doorbell",
+        "confidence": 0.0249
+      },
+      {
+        "label": "Jingle, tinkle",
+        "confidence": 0.0131
+      },
+      {
+        "label": "Glockenspiel",
+        "confidence": 0.0128
+      }
+    ],
+    "primary_event": "Speech"
+  },
+  {
+    "region": "Act 2: Mid-Episode Action & Speech",
+    "start_sec": 706.88,
+    "end_sec": 708.92,
+    "duration_sec": 2.04,
+    "start_timecode": "00:11:46.880",
+    "end_timecode": "00:11:48.920",
+    "top_acoustic_events": [
+      {
+        "label": "Speech",
+        "confidence": 0.665
+      },
+      {
+        "label": "Music",
+        "confidence": 0.0431
+      },
+      {
+        "label": "Outside, urban or manmade",
+        "confidence": 0.0118
+      },
+      {
+        "label": "Outside, rural or natural",
+        "confidence": 0.0083
+      },
+      {
+        "label": "Animal",
+        "confidence": 0.0058
+      }
+    ],
+    "primary_event": "Speech"
+  },
+  {
+    "region": "Act 2: Mid-Episode Action & Speech",
+    "start_sec": 708.92,
+    "end_sec": 715.84,
+    "duration_sec": 6.92,
+    "start_timecode": "00:11:48.920",
+    "end_timecode": "00:11:55.840",
+    "top_acoustic_events": [
+      {
+        "label": "Speech",
+        "confidence": 0.6761
+      },
+      {
+        "label": "Music",
+        "confidence": 0.1698
+      },
+      {
+        "label": "Basketball bounce",
+        "confidence": 0.0261
+      },
+      {
+        "label": "Jingle, tinkle",
+        "confidence": 0.0056
+      },
+      {
+        "label": "Vehicle",
+        "confidence": 0.0037
+      }
+    ],
+    "primary_event": "Speech"
+  },
+  {
+    "region": "Act 2: Mid-Episode Action & Speech",
+    "start_sec": 715.84,
+    "end_sec": 718.12,
+    "duration_sec": 2.28,
+    "start_timecode": "00:11:55.840",
+    "end_timecode": "00:11:58.120",
+    "top_acoustic_events": [
+      {
+        "label": "Speech",
+        "confidence": 0.4196
+      },
+      {
+        "label": "Music",
+        "confidence": 0.1477
+      },
+      {
+        "label": "Inside, large room or hall",
+        "confidence": 0.0081
+      },
+      {
+        "label": "Inside, small room",
+        "confidence": 0.0075
+      },
+      {
+        "label": "Animal",
+        "confidence": 0.0066
+      }
+    ],
+    "primary_event": "Speech"
+  },
+  {
+    "region": "Act 2: Mid-Episode Action & Speech",
+    "start_sec": 718.12,
+    "end_sec": 720.08,
+    "duration_sec": 1.96,
+    "start_timecode": "00:11:58.120",
+    "end_timecode": "00:12:00.080",
+    "top_acoustic_events": [
+      {
+        "label": "Speech",
+        "confidence": 0.3018
+      },
+      {
+        "label": "Music",
+        "confidence": 0.1277
+      },
+      {
+        "label": "Narration, monologue",
+        "confidence": 0.0126
+      },
+      {
+        "label": "Singing",
+        "confidence": 0.0114
+      },
+      {
+        "label": "Conversation",
+        "confidence": 0.0095
+      }
+    ],
+    "primary_event": "Speech"
+  },
+  {
+    "region": "Act 2: Mid-Episode Action & Speech",
+    "start_sec": 720.08,
+    "end_sec": 726.28,
+    "duration_sec": 6.2,
+    "start_timecode": "00:12:00.080",
+    "end_timecode": "00:12:06.280",
+    "top_acoustic_events": [
+      {
+        "label": "Speech",
+        "confidence": 0.5055
+      },
+      {
+        "label": "Music",
+        "confidence": 0.1484
+      },
+      {
+        "label": "Sliding door",
+        "confidence": 0.0284
+      },
+      {
+        "label": "Inside, small room",
+        "confidence": 0.0172
+      },
+      {
+        "label": "Vehicle",
+        "confidence": 0.0169
+      }
+    ],
+    "primary_event": "Speech"
+  },
+  {
+    "region": "Act 2: Mid-Episode Action & Speech",
+    "start_sec": 726.28,
+    "end_sec": 727.76,
+    "duration_sec": 1.48,
+    "start_timecode": "00:12:06.280",
+    "end_timecode": "00:12:07.760",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.8389
+      },
+      {
+        "label": "Speech",
+        "confidence": 0.271
+      },
+      {
+        "label": "Orchestra",
+        "confidence": 0.0154
+      },
+      {
+        "label": "Classical music",
+        "confidence": 0.0111
+      },
+      {
+        "label": "Musical instrument",
+        "confidence": 0.0071
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Mid-Episode Action & Speech",
+    "start_sec": 727.76,
+    "end_sec": 736.08,
+    "duration_sec": 8.32,
+    "start_timecode": "00:12:07.760",
+    "end_timecode": "00:12:16.080",
+    "top_acoustic_events": [
+      {
+        "label": "Speech",
+        "confidence": 0.4952
+      },
+      {
+        "label": "Music",
+        "confidence": 0.4029
+      },
+      {
+        "label": "Narration, monologue",
+        "confidence": 0.0045
+      },
+      {
+        "label": "Bicycle",
+        "confidence": 0.003
+      },
+      {
+        "label": "Outside, urban or manmade",
+        "confidence": 0.0027
+      }
+    ],
+    "primary_event": "Speech"
+  },
+  {
+    "region": "Act 2: Mid-Episode Action & Speech",
+    "start_sec": 736.08,
+    "end_sec": 754.92,
+    "duration_sec": 18.84,
+    "start_timecode": "00:12:16.080",
+    "end_timecode": "00:12:34.920",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.6989
+      },
+      {
+        "label": "Speech",
+        "confidence": 0.4555
+      },
+      {
+        "label": "Musical instrument",
+        "confidence": 0.0031
+      },
+      {
+        "label": "Inside, small room",
+        "confidence": 0.0028
+      },
+      {
+        "label": "Inside, large room or hall",
+        "confidence": 0.0024
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Mid-Episode Action & Speech",
+    "start_sec": 754.92,
+    "end_sec": 758.44,
+    "duration_sec": 3.52,
+    "start_timecode": "00:12:34.920",
+    "end_timecode": "00:12:38.440",
+    "top_acoustic_events": [
+      {
+        "label": "Speech",
+        "confidence": 0.8551
+      },
+      {
+        "label": "Music",
+        "confidence": 0.2367
+      },
+      {
+        "label": "Narration, monologue",
+        "confidence": 0.0044
+      },
+      {
+        "label": "Inside, small room",
+        "confidence": 0.0039
+      },
+      {
+        "label": "Radio",
+        "confidence": 0.0019
+      }
+    ],
+    "primary_event": "Speech"
+  },
+  {
+    "region": "Act 2: Mid-Episode Action & Speech",
+    "start_sec": 758.44,
+    "end_sec": 759.76,
+    "duration_sec": 1.32,
+    "start_timecode": "00:12:38.440",
+    "end_timecode": "00:12:39.760",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.7708
+      },
+      {
+        "label": "Speech",
+        "confidence": 0.3223
+      },
+      {
+        "label": "Television",
+        "confidence": 0.0072
+      },
+      {
+        "label": "Narration, monologue",
+        "confidence": 0.0029
+      },
+      {
+        "label": "Inside, large room or hall",
+        "confidence": 0.0015
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Mid-Episode Action & Speech",
+    "start_sec": 759.76,
+    "end_sec": 764.0,
+    "duration_sec": 4.24,
+    "start_timecode": "00:12:39.760",
+    "end_timecode": "00:12:44.000",
+    "top_acoustic_events": [
+      {
+        "label": "Speech",
+        "confidence": 0.4982
+      },
+      {
+        "label": "Music",
+        "confidence": 0.1964
+      },
+      {
+        "label": "Narration, monologue",
+        "confidence": 0.007
+      },
+      {
+        "label": "Shout",
+        "confidence": 0.0056
+      },
+      {
+        "label": "Whoop",
+        "confidence": 0.0045
+      }
+    ],
+    "primary_event": "Speech"
+  },
+  {
+    "region": "Act 2: Mid-Episode Action & Speech",
+    "start_sec": 764.0,
+    "end_sec": 768.52,
+    "duration_sec": 4.52,
+    "start_timecode": "00:12:44.000",
+    "end_timecode": "00:12:48.520",
+    "top_acoustic_events": [
+      {
+        "label": "Speech",
+        "confidence": 0.6995
+      },
+      {
+        "label": "Music",
+        "confidence": 0.5497
+      },
+      {
+        "label": "Narration, monologue",
+        "confidence": 0.0066
+      },
+      {
+        "label": "Inside, small room",
+        "confidence": 0.002
+      },
+      {
+        "label": "Television",
+        "confidence": 0.0019
+      }
+    ],
+    "primary_event": "Speech"
+  },
+  {
+    "region": "Act 2: Mid-Episode Action & Speech",
+    "start_sec": 768.52,
+    "end_sec": 777.04,
+    "duration_sec": 8.52,
+    "start_timecode": "00:12:48.520",
+    "end_timecode": "00:12:57.040",
+    "top_acoustic_events": [
+      {
+        "label": "Speech",
+        "confidence": 0.6794
+      },
+      {
+        "label": "Music",
+        "confidence": 0.381
+      },
+      {
+        "label": "Narration, monologue",
+        "confidence": 0.0035
+      },
+      {
+        "label": "Outside, rural or natural",
+        "confidence": 0.0027
+      },
+      {
+        "label": "Inside, small room",
+        "confidence": 0.0023
+      }
+    ],
+    "primary_event": "Speech"
+  },
+  {
+    "region": "Act 2: Mid-Episode Action & Speech",
+    "start_sec": 777.04,
+    "end_sec": 778.84,
+    "duration_sec": 1.8,
+    "start_timecode": "00:12:57.040",
+    "end_timecode": "00:12:58.840",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.9105
+      },
+      {
+        "label": "Television",
+        "confidence": 0.0197
+      },
+      {
+        "label": "Orchestra",
+        "confidence": 0.0067
+      },
+      {
+        "label": "Sound effect",
+        "confidence": 0.0054
+      },
+      {
+        "label": "Musical instrument",
+        "confidence": 0.0038
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Mid-Episode Action & Speech",
+    "start_sec": 778.84,
+    "end_sec": 787.72,
+    "duration_sec": 8.88,
+    "start_timecode": "00:12:58.840",
+    "end_timecode": "00:13:07.720",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.6005
+      },
+      {
+        "label": "Speech",
+        "confidence": 0.5637
+      },
+      {
+        "label": "Percussion",
+        "confidence": 0.009
+      },
+      {
+        "label": "Musical instrument",
+        "confidence": 0.0044
+      },
+      {
+        "label": "Conversation",
+        "confidence": 0.0044
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Mid-Episode Action & Speech",
+    "start_sec": 787.72,
+    "end_sec": 791.48,
+    "duration_sec": 3.76,
+    "start_timecode": "00:13:07.720",
+    "end_timecode": "00:13:11.480",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.3435
+      },
+      {
+        "label": "Speech",
+        "confidence": 0.3326
+      },
+      {
+        "label": "Orchestra",
+        "confidence": 0.0167
+      },
+      {
+        "label": "Narration, monologue",
+        "confidence": 0.0055
+      },
+      {
+        "label": "Inside, small room",
+        "confidence": 0.0053
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Mid-Episode Action & Speech",
+    "start_sec": 791.48,
+    "end_sec": 800.48,
+    "duration_sec": 9.0,
+    "start_timecode": "00:13:11.480",
+    "end_timecode": "00:13:20.480",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.5459
+      },
+      {
+        "label": "Speech",
+        "confidence": 0.528
+      },
+      {
+        "label": "Rail transport",
+        "confidence": 0.043
+      },
+      {
+        "label": "Train",
+        "confidence": 0.0416
+      },
+      {
+        "label": "Railroad car, train wagon",
+        "confidence": 0.0329
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Mid-Episode Action & Speech",
+    "start_sec": 800.48,
+    "end_sec": 806.8,
+    "duration_sec": 6.32,
+    "start_timecode": "00:13:20.480",
+    "end_timecode": "00:13:26.800",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.5963
+      },
+      {
+        "label": "Speech",
+        "confidence": 0.4395
+      },
+      {
+        "label": "Scary music",
+        "confidence": 0.005
+      },
+      {
+        "label": "Spray",
+        "confidence": 0.0034
+      },
+      {
+        "label": "Television",
+        "confidence": 0.0033
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Mid-Episode Action & Speech",
+    "start_sec": 806.8,
+    "end_sec": 816.96,
+    "duration_sec": 10.16,
+    "start_timecode": "00:13:26.800",
+    "end_timecode": "00:13:36.960",
+    "top_acoustic_events": [
+      {
+        "label": "Speech",
+        "confidence": 0.5615
+      },
+      {
+        "label": "Music",
+        "confidence": 0.5535
+      },
+      {
+        "label": "Television",
+        "confidence": 0.0049
+      },
+      {
+        "label": "Narration, monologue",
+        "confidence": 0.0032
+      },
+      {
+        "label": "Inside, small room",
+        "confidence": 0.0019
+      }
+    ],
+    "primary_event": "Speech"
+  },
+  {
+    "region": "Act 2: Mid-Episode Action & Speech",
+    "start_sec": 816.96,
+    "end_sec": 822.84,
+    "duration_sec": 5.88,
+    "start_timecode": "00:13:36.960",
+    "end_timecode": "00:13:42.840",
+    "top_acoustic_events": [
+      {
+        "label": "Speech",
+        "confidence": 0.8078
+      },
+      {
+        "label": "Music",
+        "confidence": 0.3156
+      },
+      {
+        "label": "Narration, monologue",
+        "confidence": 0.0074
+      },
+      {
+        "label": "Outside, urban or manmade",
+        "confidence": 0.0038
+      },
+      {
+        "label": "Vehicle",
+        "confidence": 0.0027
+      }
+    ],
+    "primary_event": "Speech"
+  },
+  {
+    "region": "Act 2: Mid-Episode Action & Speech",
+    "start_sec": 822.84,
+    "end_sec": 824.64,
+    "duration_sec": 1.8,
+    "start_timecode": "00:13:42.840",
+    "end_timecode": "00:13:44.640",
+    "top_acoustic_events": [
+      {
+        "label": "Speech",
+        "confidence": 0.9606
+      },
+      {
+        "label": "Music",
+        "confidence": 0.0804
+      },
+      {
+        "label": "Narration, monologue",
+        "confidence": 0.0147
+      },
+      {
+        "label": "Inside, large room or hall",
+        "confidence": 0.0024
+      },
+      {
+        "label": "Inside, public space",
+        "confidence": 0.0021
+      }
+    ],
+    "primary_event": "Speech"
+  },
+  {
+    "region": "Act 2: Mid-Episode Action & Speech",
+    "start_sec": 824.64,
+    "end_sec": 827.68,
+    "duration_sec": 3.04,
+    "start_timecode": "00:13:44.640",
+    "end_timecode": "00:13:47.680",
+    "top_acoustic_events": [
+      {
+        "label": "Speech",
+        "confidence": 0.7741
+      },
+      {
+        "label": "Music",
+        "confidence": 0.5311
+      },
+      {
+        "label": "Narration, monologue",
+        "confidence": 0.0093
+      },
+      {
+        "label": "Inside, small room",
+        "confidence": 0.0017
+      },
+      {
+        "label": "Outside, urban or manmade",
+        "confidence": 0.0014
+      }
+    ],
+    "primary_event": "Speech"
+  },
+  {
+    "region": "Act 2: Mid-Episode Action & Speech",
+    "start_sec": 827.68,
+    "end_sec": 831.96,
+    "duration_sec": 4.28,
+    "start_timecode": "00:13:47.680",
+    "end_timecode": "00:13:51.960",
+    "top_acoustic_events": [
+      {
+        "label": "Speech",
+        "confidence": 0.5524
+      },
+      {
+        "label": "Music",
+        "confidence": 0.2866
+      },
+      {
+        "label": "Outside, urban or manmade",
+        "confidence": 0.0038
+      },
+      {
+        "label": "Inside, large room or hall",
+        "confidence": 0.0031
+      },
+      {
+        "label": "Outside, rural or natural",
+        "confidence": 0.003
+      }
+    ],
+    "primary_event": "Speech"
+  },
+  {
+    "region": "Act 2: Mid-Episode Action & Speech",
+    "start_sec": 831.96,
+    "end_sec": 833.8,
+    "duration_sec": 1.84,
+    "start_timecode": "00:13:51.960",
+    "end_timecode": "00:13:53.800",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.9075
+      },
+      {
+        "label": "Scary music",
+        "confidence": 0.0615
+      },
+      {
+        "label": "Television",
+        "confidence": 0.0539
+      },
+      {
+        "label": "Theme music",
+        "confidence": 0.0085
+      },
+      {
+        "label": "Soundtrack music",
+        "confidence": 0.0084
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Mid-Episode Action & Speech",
+    "start_sec": 833.8,
+    "end_sec": 834.84,
+    "duration_sec": 1.04,
+    "start_timecode": "00:13:53.800",
+    "end_timecode": "00:13:54.840",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.9455
+      },
+      {
+        "label": "Television",
+        "confidence": 0.0706
+      },
+      {
+        "label": "Sound effect",
+        "confidence": 0.0035
+      },
+      {
+        "label": "Theme music",
+        "confidence": 0.0024
+      },
+      {
+        "label": "Inside, small room",
+        "confidence": 0.0015
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Mid-Episode Action & Speech",
+    "start_sec": 834.84,
+    "end_sec": 838.72,
+    "duration_sec": 3.88,
+    "start_timecode": "00:13:54.840",
+    "end_timecode": "00:13:58.720",
+    "top_acoustic_events": [
+      {
+        "label": "Speech",
+        "confidence": 0.6984
+      },
+      {
+        "label": "Music",
+        "confidence": 0.3798
+      },
+      {
+        "label": "Orchestra",
+        "confidence": 0.0063
+      },
+      {
+        "label": "Timpani",
+        "confidence": 0.0054
+      },
+      {
+        "label": "Television",
+        "confidence": 0.0053
+      }
+    ],
+    "primary_event": "Speech"
+  },
+  {
+    "region": "Act 2: Mid-Episode Action & Speech",
+    "start_sec": 838.72,
+    "end_sec": 840.0,
+    "duration_sec": 1.28,
+    "start_timecode": "00:13:58.720",
+    "end_timecode": "00:14:00.000",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.6901
+      },
+      {
+        "label": "Television",
+        "confidence": 0.0271
+      },
+      {
+        "label": "Sound effect",
+        "confidence": 0.0075
+      },
+      {
+        "label": "Speech",
+        "confidence": 0.0045
+      },
+      {
+        "label": "Orchestra",
+        "confidence": 0.0033
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1270.0,
+    "end_sec": 1276.6,
+    "duration_sec": 6.6,
+    "start_timecode": "00:21:10.000",
+    "end_timecode": "00:21:16.600",
+    "top_acoustic_events": [
+      {
+        "label": "Vehicle",
+        "confidence": 0.1877
+      },
+      {
+        "label": "Siren",
+        "confidence": 0.1531
+      },
+      {
+        "label": "Alarm",
+        "confidence": 0.1493
+      },
+      {
+        "label": "Music",
+        "confidence": 0.1193
+      },
+      {
+        "label": "Outside, urban or manmade",
+        "confidence": 0.0678
+      }
+    ],
+    "primary_event": "Vehicle"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1276.6,
+    "end_sec": 1280.88,
+    "duration_sec": 4.28,
+    "start_timecode": "00:21:16.600",
+    "end_timecode": "00:21:20.880",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.6495
+      },
+      {
+        "label": "Orchestra",
+        "confidence": 0.0215
+      },
+      {
+        "label": "Vehicle",
+        "confidence": 0.0135
+      },
+      {
+        "label": "Wind",
+        "confidence": 0.0124
+      },
+      {
+        "label": "Artillery fire",
+        "confidence": 0.0115
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1280.88,
+    "end_sec": 1281.48,
+    "duration_sec": 0.6,
+    "start_timecode": "00:21:20.880",
+    "end_timecode": "00:21:21.480",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.8232
+      },
+      {
+        "label": "Burst, pop",
+        "confidence": 0.0093
+      },
+      {
+        "label": "Sailboat, sailing ship",
+        "confidence": 0.0083
+      },
+      {
+        "label": "Boat, Water vehicle",
+        "confidence": 0.0062
+      },
+      {
+        "label": "Wind",
+        "confidence": 0.0058
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1281.48,
+    "end_sec": 1282.36,
+    "duration_sec": 0.88,
+    "start_timecode": "00:21:21.480",
+    "end_timecode": "00:21:22.360",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.9539
+      },
+      {
+        "label": "Theme music",
+        "confidence": 0.0067
+      },
+      {
+        "label": "Video game music",
+        "confidence": 0.0055
+      },
+      {
+        "label": "Soundtrack music",
+        "confidence": 0.0054
+      },
+      {
+        "label": "Boat, Water vehicle",
+        "confidence": 0.0049
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1282.36,
+    "end_sec": 1307.92,
+    "duration_sec": 25.56,
+    "start_timecode": "00:21:22.360",
+    "end_timecode": "00:21:47.920",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.8563
+      },
+      {
+        "label": "Orchestra",
+        "confidence": 0.0256
+      },
+      {
+        "label": "Mechanisms",
+        "confidence": 0.0193
+      },
+      {
+        "label": "Musical instrument",
+        "confidence": 0.0163
+      },
+      {
+        "label": "Gears",
+        "confidence": 0.0156
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1307.92,
+    "end_sec": 1319.24,
+    "duration_sec": 11.32,
+    "start_timecode": "00:21:47.920",
+    "end_timecode": "00:21:59.240",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.8944
+      },
+      {
+        "label": "Christmas music",
+        "confidence": 0.0246
+      },
+      {
+        "label": "Tender music",
+        "confidence": 0.0222
+      },
+      {
+        "label": "Orchestra",
+        "confidence": 0.0149
+      },
+      {
+        "label": "Vehicle",
+        "confidence": 0.0117
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1319.24,
+    "end_sec": 1320.16,
+    "duration_sec": 0.92,
+    "start_timecode": "00:21:59.240",
+    "end_timecode": "00:22:00.160",
+    "top_acoustic_events": [
+      {
+        "label": "Vehicle",
+        "confidence": 0.3245
+      },
+      {
+        "label": "Air brake",
+        "confidence": 0.2299
+      },
+      {
+        "label": "Truck",
+        "confidence": 0.1965
+      },
+      {
+        "label": "Motor vehicle (road)",
+        "confidence": 0.1482
+      },
+      {
+        "label": "Car",
+        "confidence": 0.0653
+      }
+    ],
+    "primary_event": "Vehicle"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1320.16,
+    "end_sec": 1324.12,
+    "duration_sec": 3.96,
+    "start_timecode": "00:22:00.160",
+    "end_timecode": "00:22:04.120",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.1154
+      },
+      {
+        "label": "Vehicle",
+        "confidence": 0.0497
+      },
+      {
+        "label": "Motor vehicle (road)",
+        "confidence": 0.0382
+      },
+      {
+        "label": "Timpani",
+        "confidence": 0.0349
+      },
+      {
+        "label": "Car",
+        "confidence": 0.0346
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1324.12,
+    "end_sec": 1325.24,
+    "duration_sec": 1.12,
+    "start_timecode": "00:22:04.120",
+    "end_timecode": "00:22:05.240",
+    "top_acoustic_events": [
+      {
+        "label": "Sound effect",
+        "confidence": 0.1026
+      },
+      {
+        "label": "Chink, clink",
+        "confidence": 0.0508
+      },
+      {
+        "label": "Glass",
+        "confidence": 0.0504
+      },
+      {
+        "label": "Squish",
+        "confidence": 0.0467
+      },
+      {
+        "label": "Music",
+        "confidence": 0.0439
+      }
+    ],
+    "primary_event": "Sound effect"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1325.24,
+    "end_sec": 1327.96,
+    "duration_sec": 2.72,
+    "start_timecode": "00:22:05.240",
+    "end_timecode": "00:22:07.960",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.9847
+      },
+      {
+        "label": "Percussion",
+        "confidence": 0.062
+      },
+      {
+        "label": "Musical instrument",
+        "confidence": 0.0453
+      },
+      {
+        "label": "Timpani",
+        "confidence": 0.0391
+      },
+      {
+        "label": "Orchestra",
+        "confidence": 0.0386
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1327.96,
+    "end_sec": 1328.64,
+    "duration_sec": 0.68,
+    "start_timecode": "00:22:07.960",
+    "end_timecode": "00:22:08.640",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.9766
+      },
+      {
+        "label": "Speech",
+        "confidence": 0.0014
+      },
+      {
+        "label": "Musical instrument",
+        "confidence": 0.0007
+      },
+      {
+        "label": "Soundtrack music",
+        "confidence": 0.0007
+      },
+      {
+        "label": "Background music",
+        "confidence": 0.0005
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1328.64,
+    "end_sec": 1329.84,
+    "duration_sec": 1.2,
+    "start_timecode": "00:22:08.640",
+    "end_timecode": "00:22:09.840",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.9817
+      },
+      {
+        "label": "Theme music",
+        "confidence": 0.0075
+      },
+      {
+        "label": "Exciting music",
+        "confidence": 0.0051
+      },
+      {
+        "label": "Musical instrument",
+        "confidence": 0.005
+      },
+      {
+        "label": "Soundtrack music",
+        "confidence": 0.0048
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1329.84,
+    "end_sec": 1332.76,
+    "duration_sec": 2.92,
+    "start_timecode": "00:22:09.840",
+    "end_timecode": "00:22:12.760",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.8001
+      },
+      {
+        "label": "Orchestra",
+        "confidence": 0.066
+      },
+      {
+        "label": "Speech",
+        "confidence": 0.0631
+      },
+      {
+        "label": "Musical instrument",
+        "confidence": 0.0135
+      },
+      {
+        "label": "Brass instrument",
+        "confidence": 0.0078
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1332.76,
+    "end_sec": 1333.76,
+    "duration_sec": 1.0,
+    "start_timecode": "00:22:12.760",
+    "end_timecode": "00:22:13.760",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.8073
+      },
+      {
+        "label": "Laughter",
+        "confidence": 0.0268
+      },
+      {
+        "label": "Dog",
+        "confidence": 0.0257
+      },
+      {
+        "label": "Domestic animals, pets",
+        "confidence": 0.0173
+      },
+      {
+        "label": "Animal",
+        "confidence": 0.0139
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1333.76,
+    "end_sec": 1335.56,
+    "duration_sec": 1.8,
+    "start_timecode": "00:22:13.760",
+    "end_timecode": "00:22:15.560",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.9658
+      },
+      {
+        "label": "Jazz",
+        "confidence": 0.0073
+      },
+      {
+        "label": "Orchestra",
+        "confidence": 0.0055
+      },
+      {
+        "label": "Theme music",
+        "confidence": 0.0054
+      },
+      {
+        "label": "Swing music",
+        "confidence": 0.0047
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1335.56,
+    "end_sec": 1339.52,
+    "duration_sec": 3.96,
+    "start_timecode": "00:22:15.560",
+    "end_timecode": "00:22:19.520",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.9254
+      },
+      {
+        "label": "Orchestra",
+        "confidence": 0.0108
+      },
+      {
+        "label": "Musical instrument",
+        "confidence": 0.007
+      },
+      {
+        "label": "Jazz",
+        "confidence": 0.0059
+      },
+      {
+        "label": "Brass instrument",
+        "confidence": 0.0052
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1339.52,
+    "end_sec": 1341.44,
+    "duration_sec": 1.92,
+    "start_timecode": "00:22:19.520",
+    "end_timecode": "00:22:21.440",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.9822
+      },
+      {
+        "label": "Steelpan",
+        "confidence": 0.0272
+      },
+      {
+        "label": "Orchestra",
+        "confidence": 0.023
+      },
+      {
+        "label": "Musical instrument",
+        "confidence": 0.0156
+      },
+      {
+        "label": "Country",
+        "confidence": 0.0109
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1341.44,
+    "end_sec": 1343.4,
+    "duration_sec": 1.96,
+    "start_timecode": "00:22:21.440",
+    "end_timecode": "00:22:23.400",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.9869
+      },
+      {
+        "label": "Theme music",
+        "confidence": 0.0348
+      },
+      {
+        "label": "Video game music",
+        "confidence": 0.0106
+      },
+      {
+        "label": "Soundtrack music",
+        "confidence": 0.0085
+      },
+      {
+        "label": "Background music",
+        "confidence": 0.0079
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1343.4,
+    "end_sec": 1345.04,
+    "duration_sec": 1.64,
+    "start_timecode": "00:22:23.400",
+    "end_timecode": "00:22:25.040",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.953
+      },
+      {
+        "label": "Television",
+        "confidence": 0.007
+      },
+      {
+        "label": "Soundtrack music",
+        "confidence": 0.0066
+      },
+      {
+        "label": "Quack",
+        "confidence": 0.0064
+      },
+      {
+        "label": "Exciting music",
+        "confidence": 0.0064
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1345.04,
+    "end_sec": 1348.16,
+    "duration_sec": 3.12,
+    "start_timecode": "00:22:25.040",
+    "end_timecode": "00:22:28.160",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.8751
+      },
+      {
+        "label": "Orchestra",
+        "confidence": 0.0149
+      },
+      {
+        "label": "Vehicle",
+        "confidence": 0.0107
+      },
+      {
+        "label": "Jazz",
+        "confidence": 0.009
+      },
+      {
+        "label": "Musical instrument",
+        "confidence": 0.008
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1348.16,
+    "end_sec": 1349.76,
+    "duration_sec": 1.6,
+    "start_timecode": "00:22:28.160",
+    "end_timecode": "00:22:29.760",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.9169
+      },
+      {
+        "label": "Sound effect",
+        "confidence": 0.0054
+      },
+      {
+        "label": "Vehicle",
+        "confidence": 0.0042
+      },
+      {
+        "label": "Theme music",
+        "confidence": 0.0039
+      },
+      {
+        "label": "Car",
+        "confidence": 0.0034
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1349.76,
+    "end_sec": 1351.64,
+    "duration_sec": 1.88,
+    "start_timecode": "00:22:29.760",
+    "end_timecode": "00:22:31.640",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.9536
+      },
+      {
+        "label": "Exciting music",
+        "confidence": 0.006
+      },
+      {
+        "label": "Orchestra",
+        "confidence": 0.005
+      },
+      {
+        "label": "Soundtrack music",
+        "confidence": 0.0045
+      },
+      {
+        "label": "Video game music",
+        "confidence": 0.0043
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1351.64,
+    "end_sec": 1353.6,
+    "duration_sec": 1.96,
+    "start_timecode": "00:22:31.640",
+    "end_timecode": "00:22:33.600",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.9329
+      },
+      {
+        "label": "Orchestra",
+        "confidence": 0.009
+      },
+      {
+        "label": "Smash, crash",
+        "confidence": 0.008
+      },
+      {
+        "label": "Musical instrument",
+        "confidence": 0.005
+      },
+      {
+        "label": "Television",
+        "confidence": 0.0049
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1353.6,
+    "end_sec": 1355.68,
+    "duration_sec": 2.08,
+    "start_timecode": "00:22:33.600",
+    "end_timecode": "00:22:35.680",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.9818
+      },
+      {
+        "label": "Orchestra",
+        "confidence": 0.0074
+      },
+      {
+        "label": "Soundtrack music",
+        "confidence": 0.0036
+      },
+      {
+        "label": "Exciting music",
+        "confidence": 0.0036
+      },
+      {
+        "label": "Jazz",
+        "confidence": 0.0033
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1355.68,
+    "end_sec": 1357.16,
+    "duration_sec": 1.48,
+    "start_timecode": "00:22:35.680",
+    "end_timecode": "00:22:37.160",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.9645
+      },
+      {
+        "label": "Video game music",
+        "confidence": 0.0316
+      },
+      {
+        "label": "Soundtrack music",
+        "confidence": 0.0134
+      },
+      {
+        "label": "Theme music",
+        "confidence": 0.0115
+      },
+      {
+        "label": "Exciting music",
+        "confidence": 0.0094
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1357.16,
+    "end_sec": 1359.64,
+    "duration_sec": 2.48,
+    "start_timecode": "00:22:37.160",
+    "end_timecode": "00:22:39.640",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.9551
+      },
+      {
+        "label": "Video game music",
+        "confidence": 0.0052
+      },
+      {
+        "label": "Speech",
+        "confidence": 0.0047
+      },
+      {
+        "label": "Background music",
+        "confidence": 0.0042
+      },
+      {
+        "label": "Soundtrack music",
+        "confidence": 0.0029
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1359.64,
+    "end_sec": 1361.04,
+    "duration_sec": 1.4,
+    "start_timecode": "00:22:39.640",
+    "end_timecode": "00:22:41.040",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.9695
+      },
+      {
+        "label": "Exciting music",
+        "confidence": 0.0089
+      },
+      {
+        "label": "Theme music",
+        "confidence": 0.0067
+      },
+      {
+        "label": "Soundtrack music",
+        "confidence": 0.0052
+      },
+      {
+        "label": "Background music",
+        "confidence": 0.004
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1361.04,
+    "end_sec": 1362.88,
+    "duration_sec": 1.84,
+    "start_timecode": "00:22:41.040",
+    "end_timecode": "00:22:42.880",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.9777
+      },
+      {
+        "label": "Soundtrack music",
+        "confidence": 0.0046
+      },
+      {
+        "label": "Background music",
+        "confidence": 0.0039
+      },
+      {
+        "label": "Exciting music",
+        "confidence": 0.0038
+      },
+      {
+        "label": "Jingle (music)",
+        "confidence": 0.0035
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1362.88,
+    "end_sec": 1365.12,
+    "duration_sec": 2.24,
+    "start_timecode": "00:22:42.880",
+    "end_timecode": "00:22:45.120",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.8975
+      },
+      {
+        "label": "Video game music",
+        "confidence": 0.0084
+      },
+      {
+        "label": "Burst, pop",
+        "confidence": 0.007
+      },
+      {
+        "label": "Smash, crash",
+        "confidence": 0.0067
+      },
+      {
+        "label": "Television",
+        "confidence": 0.0066
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1365.12,
+    "end_sec": 1366.4,
+    "duration_sec": 1.28,
+    "start_timecode": "00:22:45.120",
+    "end_timecode": "00:22:46.400",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.7512
+      },
+      {
+        "label": "Vehicle",
+        "confidence": 0.0185
+      },
+      {
+        "label": "Outside, rural or natural",
+        "confidence": 0.0143
+      },
+      {
+        "label": "Outside, urban or manmade",
+        "confidence": 0.011
+      },
+      {
+        "label": "Motor vehicle (road)",
+        "confidence": 0.0093
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1366.4,
+    "end_sec": 1368.72,
+    "duration_sec": 2.32,
+    "start_timecode": "00:22:46.400",
+    "end_timecode": "00:22:48.720",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.9698
+      },
+      {
+        "label": "Background music",
+        "confidence": 0.005
+      },
+      {
+        "label": "Theme music",
+        "confidence": 0.0041
+      },
+      {
+        "label": "Water",
+        "confidence": 0.0041
+      },
+      {
+        "label": "Soundtrack music",
+        "confidence": 0.0034
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1368.72,
+    "end_sec": 1370.64,
+    "duration_sec": 1.92,
+    "start_timecode": "00:22:48.720",
+    "end_timecode": "00:22:50.640",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.3221
+      },
+      {
+        "label": "Vehicle",
+        "confidence": 0.1927
+      },
+      {
+        "label": "Motor vehicle (road)",
+        "confidence": 0.0886
+      },
+      {
+        "label": "Emergency vehicle",
+        "confidence": 0.0823
+      },
+      {
+        "label": "Fire engine, fire truck (siren)",
+        "confidence": 0.0538
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1370.64,
+    "end_sec": 1372.32,
+    "duration_sec": 1.68,
+    "start_timecode": "00:22:50.640",
+    "end_timecode": "00:22:52.320",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.9379
+      },
+      {
+        "label": "Vehicle",
+        "confidence": 0.0049
+      },
+      {
+        "label": "Speech",
+        "confidence": 0.0029
+      },
+      {
+        "label": "Background music",
+        "confidence": 0.0024
+      },
+      {
+        "label": "Motor vehicle (road)",
+        "confidence": 0.0024
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1372.32,
+    "end_sec": 1375.88,
+    "duration_sec": 3.56,
+    "start_timecode": "00:22:52.320",
+    "end_timecode": "00:22:55.880",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.9306
+      },
+      {
+        "label": "Musical instrument",
+        "confidence": 0.0078
+      },
+      {
+        "label": "Jazz",
+        "confidence": 0.0077
+      },
+      {
+        "label": "Swing music",
+        "confidence": 0.0061
+      },
+      {
+        "label": "Bowed string instrument",
+        "confidence": 0.0049
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1375.88,
+    "end_sec": 1376.64,
+    "duration_sec": 0.76,
+    "start_timecode": "00:22:55.880",
+    "end_timecode": "00:22:56.640",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.8909
+      },
+      {
+        "label": "Sound effect",
+        "confidence": 0.0092
+      },
+      {
+        "label": "Vehicle",
+        "confidence": 0.0048
+      },
+      {
+        "label": "Television",
+        "confidence": 0.0044
+      },
+      {
+        "label": "Bicycle",
+        "confidence": 0.0038
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1376.64,
+    "end_sec": 1377.44,
+    "duration_sec": 0.8,
+    "start_timecode": "00:22:56.640",
+    "end_timecode": "00:22:57.440",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.9856
+      },
+      {
+        "label": "Orchestra",
+        "confidence": 0.0039
+      },
+      {
+        "label": "Television",
+        "confidence": 0.0034
+      },
+      {
+        "label": "Video game music",
+        "confidence": 0.0028
+      },
+      {
+        "label": "Theme music",
+        "confidence": 0.0026
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1377.44,
+    "end_sec": 1378.52,
+    "duration_sec": 1.08,
+    "start_timecode": "00:22:57.440",
+    "end_timecode": "00:22:58.520",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.7765
+      },
+      {
+        "label": "Sound effect",
+        "confidence": 0.0086
+      },
+      {
+        "label": "Boat, Water vehicle",
+        "confidence": 0.0054
+      },
+      {
+        "label": "Vehicle",
+        "confidence": 0.0052
+      },
+      {
+        "label": "Mechanisms",
+        "confidence": 0.0048
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1378.52,
+    "end_sec": 1379.24,
+    "duration_sec": 0.72,
+    "start_timecode": "00:22:58.520",
+    "end_timecode": "00:22:59.240",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.9134
+      },
+      {
+        "label": "Bicycle",
+        "confidence": 0.0087
+      },
+      {
+        "label": "Ping",
+        "confidence": 0.0041
+      },
+      {
+        "label": "Smash, crash",
+        "confidence": 0.0037
+      },
+      {
+        "label": "Door",
+        "confidence": 0.0026
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1379.24,
+    "end_sec": 1380.52,
+    "duration_sec": 1.28,
+    "start_timecode": "00:22:59.240",
+    "end_timecode": "00:23:00.520",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.3389
+      },
+      {
+        "label": "Speech",
+        "confidence": 0.0786
+      },
+      {
+        "label": "Glass",
+        "confidence": 0.0228
+      },
+      {
+        "label": "Chink, clink",
+        "confidence": 0.0224
+      },
+      {
+        "label": "Bicycle",
+        "confidence": 0.009
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1380.52,
+    "end_sec": 1382.6,
+    "duration_sec": 2.08,
+    "start_timecode": "00:23:00.520",
+    "end_timecode": "00:23:02.600",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.9238
+      },
+      {
+        "label": "Bowed string instrument",
+        "confidence": 0.0075
+      },
+      {
+        "label": "Violin, fiddle",
+        "confidence": 0.0064
+      },
+      {
+        "label": "Soundtrack music",
+        "confidence": 0.0052
+      },
+      {
+        "label": "Orchestra",
+        "confidence": 0.0052
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1382.6,
+    "end_sec": 1384.52,
+    "duration_sec": 1.92,
+    "start_timecode": "00:23:02.600",
+    "end_timecode": "00:23:04.520",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.9897
+      },
+      {
+        "label": "Video game music",
+        "confidence": 0.0078
+      },
+      {
+        "label": "Soundtrack music",
+        "confidence": 0.0072
+      },
+      {
+        "label": "Theme music",
+        "confidence": 0.0071
+      },
+      {
+        "label": "Orchestra",
+        "confidence": 0.0037
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1384.52,
+    "end_sec": 1385.48,
+    "duration_sec": 0.96,
+    "start_timecode": "00:23:04.520",
+    "end_timecode": "00:23:05.480",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.9599
+      },
+      {
+        "label": "Boat, Water vehicle",
+        "confidence": 0.0047
+      },
+      {
+        "label": "Vehicle",
+        "confidence": 0.0033
+      },
+      {
+        "label": "Musical instrument",
+        "confidence": 0.0027
+      },
+      {
+        "label": "Soundtrack music",
+        "confidence": 0.0025
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1385.48,
+    "end_sec": 1386.36,
+    "duration_sec": 0.88,
+    "start_timecode": "00:23:05.480",
+    "end_timecode": "00:23:06.360",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.7047
+      },
+      {
+        "label": "Livestock, farm animals, working animals",
+        "confidence": 0.2761
+      },
+      {
+        "label": "Neigh, whinny",
+        "confidence": 0.1895
+      },
+      {
+        "label": "Horse",
+        "confidence": 0.1468
+      },
+      {
+        "label": "Goose",
+        "confidence": 0.1392
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1386.36,
+    "end_sec": 1387.04,
+    "duration_sec": 0.68,
+    "start_timecode": "00:23:06.360",
+    "end_timecode": "00:23:07.040",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.9709
+      },
+      {
+        "label": "Speech",
+        "confidence": 0.0032
+      },
+      {
+        "label": "Television",
+        "confidence": 0.0029
+      },
+      {
+        "label": "Sound effect",
+        "confidence": 0.0021
+      },
+      {
+        "label": "Exciting music",
+        "confidence": 0.0015
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1387.04,
+    "end_sec": 1388.4,
+    "duration_sec": 1.36,
+    "start_timecode": "00:23:07.040",
+    "end_timecode": "00:23:08.400",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.9825
+      },
+      {
+        "label": "Theme music",
+        "confidence": 0.0055
+      },
+      {
+        "label": "Background music",
+        "confidence": 0.0048
+      },
+      {
+        "label": "Video game music",
+        "confidence": 0.0042
+      },
+      {
+        "label": "Soundtrack music",
+        "confidence": 0.0035
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1388.4,
+    "end_sec": 1393.08,
+    "duration_sec": 4.68,
+    "start_timecode": "00:23:08.400",
+    "end_timecode": "00:23:13.080",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.9709
+      },
+      {
+        "label": "Bowed string instrument",
+        "confidence": 0.0217
+      },
+      {
+        "label": "Violin, fiddle",
+        "confidence": 0.0207
+      },
+      {
+        "label": "Musical instrument",
+        "confidence": 0.0135
+      },
+      {
+        "label": "Video game music",
+        "confidence": 0.0043
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1393.08,
+    "end_sec": 1394.2,
+    "duration_sec": 1.12,
+    "start_timecode": "00:23:13.080",
+    "end_timecode": "00:23:14.200",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.4399
+      },
+      {
+        "label": "Motor vehicle (road)",
+        "confidence": 0.0442
+      },
+      {
+        "label": "Vehicle",
+        "confidence": 0.0431
+      },
+      {
+        "label": "Car",
+        "confidence": 0.0404
+      },
+      {
+        "label": "Screaming",
+        "confidence": 0.0316
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1394.2,
+    "end_sec": 1396.32,
+    "duration_sec": 2.12,
+    "start_timecode": "00:23:14.200",
+    "end_timecode": "00:23:16.320",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.9739
+      },
+      {
+        "label": "Television",
+        "confidence": 0.0102
+      },
+      {
+        "label": "Theme music",
+        "confidence": 0.0077
+      },
+      {
+        "label": "Violin, fiddle",
+        "confidence": 0.0061
+      },
+      {
+        "label": "Video game music",
+        "confidence": 0.0057
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1396.32,
+    "end_sec": 1397.8,
+    "duration_sec": 1.48,
+    "start_timecode": "00:23:16.320",
+    "end_timecode": "00:23:17.800",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.9053
+      },
+      {
+        "label": "Theme music",
+        "confidence": 0.0054
+      },
+      {
+        "label": "Soundtrack music",
+        "confidence": 0.0042
+      },
+      {
+        "label": "Video game music",
+        "confidence": 0.0035
+      },
+      {
+        "label": "Background music",
+        "confidence": 0.0034
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1397.8,
+    "end_sec": 1399.16,
+    "duration_sec": 1.36,
+    "start_timecode": "00:23:17.800",
+    "end_timecode": "00:23:19.160",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.9857
+      },
+      {
+        "label": "Soundtrack music",
+        "confidence": 0.0033
+      },
+      {
+        "label": "Theme music",
+        "confidence": 0.0028
+      },
+      {
+        "label": "Video game music",
+        "confidence": 0.0025
+      },
+      {
+        "label": "Background music",
+        "confidence": 0.0025
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1399.16,
+    "end_sec": 1400.68,
+    "duration_sec": 1.52,
+    "start_timecode": "00:23:19.160",
+    "end_timecode": "00:23:20.680",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.9583
+      },
+      {
+        "label": "Vehicle",
+        "confidence": 0.0052
+      },
+      {
+        "label": "Boat, Water vehicle",
+        "confidence": 0.0038
+      },
+      {
+        "label": "Wind",
+        "confidence": 0.0024
+      },
+      {
+        "label": "Bicycle",
+        "confidence": 0.0023
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1400.68,
+    "end_sec": 1402.64,
+    "duration_sec": 1.96,
+    "start_timecode": "00:23:20.680",
+    "end_timecode": "00:23:22.640",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.4131
+      },
+      {
+        "label": "Motor vehicle (road)",
+        "confidence": 0.0289
+      },
+      {
+        "label": "Vehicle",
+        "confidence": 0.026
+      },
+      {
+        "label": "Car",
+        "confidence": 0.0167
+      },
+      {
+        "label": "Screaming",
+        "confidence": 0.0157
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1402.64,
+    "end_sec": 1403.56,
+    "duration_sec": 0.92,
+    "start_timecode": "00:23:22.640",
+    "end_timecode": "00:23:23.560",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.8842
+      },
+      {
+        "label": "Speech",
+        "confidence": 0.0241
+      },
+      {
+        "label": "Vehicle",
+        "confidence": 0.0038
+      },
+      {
+        "label": "Outside, urban or manmade",
+        "confidence": 0.0036
+      },
+      {
+        "label": "Background music",
+        "confidence": 0.0035
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1403.56,
+    "end_sec": 1404.72,
+    "duration_sec": 1.16,
+    "start_timecode": "00:23:23.560",
+    "end_timecode": "00:23:24.720",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.9704
+      },
+      {
+        "label": "Jazz",
+        "confidence": 0.0377
+      },
+      {
+        "label": "Blues",
+        "confidence": 0.0138
+      },
+      {
+        "label": "Swing music",
+        "confidence": 0.0121
+      },
+      {
+        "label": "Country",
+        "confidence": 0.0102
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1404.72,
+    "end_sec": 1405.56,
+    "duration_sec": 0.84,
+    "start_timecode": "00:23:24.720",
+    "end_timecode": "00:23:25.560",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.8865
+      },
+      {
+        "label": "Sound effect",
+        "confidence": 0.0112
+      },
+      {
+        "label": "Soundtrack music",
+        "confidence": 0.0044
+      },
+      {
+        "label": "Video game music",
+        "confidence": 0.0036
+      },
+      {
+        "label": "Background music",
+        "confidence": 0.0034
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1405.56,
+    "end_sec": 1406.48,
+    "duration_sec": 0.92,
+    "start_timecode": "00:23:25.560",
+    "end_timecode": "00:23:26.480",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.9794
+      },
+      {
+        "label": "Background music",
+        "confidence": 0.0051
+      },
+      {
+        "label": "Tender music",
+        "confidence": 0.0047
+      },
+      {
+        "label": "Television",
+        "confidence": 0.0034
+      },
+      {
+        "label": "Theme music",
+        "confidence": 0.0033
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1406.48,
+    "end_sec": 1407.52,
+    "duration_sec": 1.04,
+    "start_timecode": "00:23:26.480",
+    "end_timecode": "00:23:27.520",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.9763
+      },
+      {
+        "label": "Television",
+        "confidence": 0.0068
+      },
+      {
+        "label": "Theme music",
+        "confidence": 0.006
+      },
+      {
+        "label": "Background music",
+        "confidence": 0.006
+      },
+      {
+        "label": "Exciting music",
+        "confidence": 0.0046
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1407.52,
+    "end_sec": 1410.04,
+    "duration_sec": 2.52,
+    "start_timecode": "00:23:27.520",
+    "end_timecode": "00:23:30.040",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.9837
+      },
+      {
+        "label": "Theme music",
+        "confidence": 0.0103
+      },
+      {
+        "label": "Video game music",
+        "confidence": 0.0076
+      },
+      {
+        "label": "Background music",
+        "confidence": 0.007
+      },
+      {
+        "label": "Soundtrack music",
+        "confidence": 0.0065
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1410.04,
+    "end_sec": 1411.52,
+    "duration_sec": 1.48,
+    "start_timecode": "00:23:30.040",
+    "end_timecode": "00:23:31.520",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.9303
+      },
+      {
+        "label": "Jazz",
+        "confidence": 0.007
+      },
+      {
+        "label": "Smash, crash",
+        "confidence": 0.0034
+      },
+      {
+        "label": "Video game music",
+        "confidence": 0.0033
+      },
+      {
+        "label": "Soundtrack music",
+        "confidence": 0.0026
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1411.52,
+    "end_sec": 1412.76,
+    "duration_sec": 1.24,
+    "start_timecode": "00:23:31.520",
+    "end_timecode": "00:23:32.760",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.9748
+      },
+      {
+        "label": "Background music",
+        "confidence": 0.0051
+      },
+      {
+        "label": "Sound effect",
+        "confidence": 0.0048
+      },
+      {
+        "label": "Theme music",
+        "confidence": 0.0042
+      },
+      {
+        "label": "Soundtrack music",
+        "confidence": 0.0038
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1412.76,
+    "end_sec": 1415.28,
+    "duration_sec": 2.52,
+    "start_timecode": "00:23:32.760",
+    "end_timecode": "00:23:35.280",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.9745
+      },
+      {
+        "label": "Orchestra",
+        "confidence": 0.0059
+      },
+      {
+        "label": "Country",
+        "confidence": 0.0051
+      },
+      {
+        "label": "Theme music",
+        "confidence": 0.0044
+      },
+      {
+        "label": "Background music",
+        "confidence": 0.0043
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1415.28,
+    "end_sec": 1417.16,
+    "duration_sec": 1.88,
+    "start_timecode": "00:23:35.280",
+    "end_timecode": "00:23:37.160",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.9191
+      },
+      {
+        "label": "Exciting music",
+        "confidence": 0.0052
+      },
+      {
+        "label": "Singing",
+        "confidence": 0.0045
+      },
+      {
+        "label": "Television",
+        "confidence": 0.0043
+      },
+      {
+        "label": "Pop music",
+        "confidence": 0.0041
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1417.16,
+    "end_sec": 1420.36,
+    "duration_sec": 3.2,
+    "start_timecode": "00:23:37.160",
+    "end_timecode": "00:23:40.360",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.8759
+      },
+      {
+        "label": "Vehicle",
+        "confidence": 0.018
+      },
+      {
+        "label": "Motor vehicle (road)",
+        "confidence": 0.0091
+      },
+      {
+        "label": "Car",
+        "confidence": 0.0089
+      },
+      {
+        "label": "Orchestra",
+        "confidence": 0.0088
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1420.36,
+    "end_sec": 1421.52,
+    "duration_sec": 1.16,
+    "start_timecode": "00:23:40.360",
+    "end_timecode": "00:23:41.520",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.903
+      },
+      {
+        "label": "Orchestra",
+        "confidence": 0.0207
+      },
+      {
+        "label": "Musical instrument",
+        "confidence": 0.0142
+      },
+      {
+        "label": "Jazz",
+        "confidence": 0.0083
+      },
+      {
+        "label": "Country",
+        "confidence": 0.0063
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1421.52,
+    "end_sec": 1423.28,
+    "duration_sec": 1.76,
+    "start_timecode": "00:23:41.520",
+    "end_timecode": "00:23:43.280",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.5534
+      },
+      {
+        "label": "Animal",
+        "confidence": 0.0324
+      },
+      {
+        "label": "Livestock, farm animals, working animals",
+        "confidence": 0.029
+      },
+      {
+        "label": "Laughter",
+        "confidence": 0.0157
+      },
+      {
+        "label": "Fowl",
+        "confidence": 0.0106
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1423.28,
+    "end_sec": 1424.04,
+    "duration_sec": 0.76,
+    "start_timecode": "00:23:43.280",
+    "end_timecode": "00:23:44.040",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.955
+      },
+      {
+        "label": "Orchestra",
+        "confidence": 0.004
+      },
+      {
+        "label": "Speech",
+        "confidence": 0.0031
+      },
+      {
+        "label": "Musical instrument",
+        "confidence": 0.0029
+      },
+      {
+        "label": "Country",
+        "confidence": 0.0027
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1424.04,
+    "end_sec": 1424.64,
+    "duration_sec": 0.6,
+    "start_timecode": "00:23:44.040",
+    "end_timecode": "00:23:44.640",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.746
+      },
+      {
+        "label": "Vehicle horn, car horn, honking",
+        "confidence": 0.01
+      },
+      {
+        "label": "Sound effect",
+        "confidence": 0.0045
+      },
+      {
+        "label": "Motor vehicle (road)",
+        "confidence": 0.0042
+      },
+      {
+        "label": "Speech",
+        "confidence": 0.004
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1424.64,
+    "end_sec": 1426.08,
+    "duration_sec": 1.44,
+    "start_timecode": "00:23:44.640",
+    "end_timecode": "00:23:46.080",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.9426
+      },
+      {
+        "label": "Scary music",
+        "confidence": 0.0182
+      },
+      {
+        "label": "Soundtrack music",
+        "confidence": 0.0103
+      },
+      {
+        "label": "Car",
+        "confidence": 0.0047
+      },
+      {
+        "label": "Background music",
+        "confidence": 0.0047
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1426.08,
+    "end_sec": 1426.96,
+    "duration_sec": 0.88,
+    "start_timecode": "00:23:46.080",
+    "end_timecode": "00:23:46.960",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.8101
+      },
+      {
+        "label": "Boat, Water vehicle",
+        "confidence": 0.015
+      },
+      {
+        "label": "Vehicle",
+        "confidence": 0.0091
+      },
+      {
+        "label": "Sailboat, sailing ship",
+        "confidence": 0.009
+      },
+      {
+        "label": "Sound effect",
+        "confidence": 0.0073
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1426.96,
+    "end_sec": 1429.8,
+    "duration_sec": 2.84,
+    "start_timecode": "00:23:46.960",
+    "end_timecode": "00:23:49.800",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.8815
+      },
+      {
+        "label": "Orchestra",
+        "confidence": 0.0066
+      },
+      {
+        "label": "Speech",
+        "confidence": 0.006
+      },
+      {
+        "label": "Outside, rural or natural",
+        "confidence": 0.0054
+      },
+      {
+        "label": "Sound effect",
+        "confidence": 0.0053
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1429.8,
+    "end_sec": 1431.8,
+    "duration_sec": 2.0,
+    "start_timecode": "00:23:49.800",
+    "end_timecode": "00:23:51.800",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.7281
+      },
+      {
+        "label": "Heart sounds, heartbeat",
+        "confidence": 0.143
+      },
+      {
+        "label": "Heart murmur",
+        "confidence": 0.0757
+      },
+      {
+        "label": "Throbbing",
+        "confidence": 0.0656
+      },
+      {
+        "label": "Hum",
+        "confidence": 0.0348
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1431.8,
+    "end_sec": 1433.4,
+    "duration_sec": 1.6,
+    "start_timecode": "00:23:51.800",
+    "end_timecode": "00:23:53.400",
+    "top_acoustic_events": [
+      {
+        "label": "Heart sounds, heartbeat",
+        "confidence": 0.9812
+      },
+      {
+        "label": "Heart murmur",
+        "confidence": 0.6213
+      },
+      {
+        "label": "Throbbing",
+        "confidence": 0.1457
+      },
+      {
+        "label": "Hum",
+        "confidence": 0.102
+      },
+      {
+        "label": "Noise",
+        "confidence": 0.0488
+      }
+    ],
+    "primary_event": "Heart sounds, heartbeat"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1433.4,
+    "end_sec": 1436.4,
+    "duration_sec": 3.0,
+    "start_timecode": "00:23:53.400",
+    "end_timecode": "00:23:56.400",
+    "top_acoustic_events": [
+      {
+        "label": "Heart sounds, heartbeat",
+        "confidence": 0.4834
+      },
+      {
+        "label": "Heart murmur",
+        "confidence": 0.3428
+      },
+      {
+        "label": "Music",
+        "confidence": 0.3378
+      },
+      {
+        "label": "Throbbing",
+        "confidence": 0.1453
+      },
+      {
+        "label": "Hum",
+        "confidence": 0.0927
+      }
+    ],
+    "primary_event": "Heart sounds, heartbeat"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1436.4,
+    "end_sec": 1437.92,
+    "duration_sec": 1.52,
+    "start_timecode": "00:23:56.400",
+    "end_timecode": "00:23:57.920",
+    "top_acoustic_events": [
+      {
+        "label": "Heart sounds, heartbeat",
+        "confidence": 0.648
+      },
+      {
+        "label": "Heart murmur",
+        "confidence": 0.4295
+      },
+      {
+        "label": "Music",
+        "confidence": 0.3079
+      },
+      {
+        "label": "Throbbing",
+        "confidence": 0.2417
+      },
+      {
+        "label": "Hum",
+        "confidence": 0.2199
+      }
+    ],
+    "primary_event": "Heart sounds, heartbeat"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1437.92,
+    "end_sec": 1440.32,
+    "duration_sec": 2.4,
+    "start_timecode": "00:23:57.920",
+    "end_timecode": "00:24:00.320",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.2103
+      },
+      {
+        "label": "Mechanisms",
+        "confidence": 0.0394
+      },
+      {
+        "label": "Ratchet, pawl",
+        "confidence": 0.0275
+      },
+      {
+        "label": "Gears",
+        "confidence": 0.0253
+      },
+      {
+        "label": "Power windows, electric windows",
+        "confidence": 0.0204
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1440.32,
+    "end_sec": 1445.48,
+    "duration_sec": 5.16,
+    "start_timecode": "00:24:00.320",
+    "end_timecode": "00:24:05.480",
+    "top_acoustic_events": [
+      {
+        "label": "Sliding door",
+        "confidence": 0.0871
+      },
+      {
+        "label": "Inside, small room",
+        "confidence": 0.0813
+      },
+      {
+        "label": "Inside, large room or hall",
+        "confidence": 0.0676
+      },
+      {
+        "label": "Speech",
+        "confidence": 0.0674
+      },
+      {
+        "label": "Door",
+        "confidence": 0.0559
+      }
+    ],
+    "primary_event": "Sliding door"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1445.48,
+    "end_sec": 1447.16,
+    "duration_sec": 1.68,
+    "start_timecode": "00:24:05.480",
+    "end_timecode": "00:24:07.160",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.5589
+      },
+      {
+        "label": "Inside, large room or hall",
+        "confidence": 0.0174
+      },
+      {
+        "label": "Percussion",
+        "confidence": 0.0117
+      },
+      {
+        "label": "Musical instrument",
+        "confidence": 0.009
+      },
+      {
+        "label": "Tambourine",
+        "confidence": 0.008
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1447.16,
+    "end_sec": 1449.24,
+    "duration_sec": 2.08,
+    "start_timecode": "00:24:07.160",
+    "end_timecode": "00:24:09.240",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.7722
+      },
+      {
+        "label": "Singing",
+        "confidence": 0.0246
+      },
+      {
+        "label": "Music of Asia",
+        "confidence": 0.0105
+      },
+      {
+        "label": "Pop music",
+        "confidence": 0.0103
+      },
+      {
+        "label": "Middle Eastern music",
+        "confidence": 0.0042
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1449.24,
+    "end_sec": 1451.16,
+    "duration_sec": 1.92,
+    "start_timecode": "00:24:09.240",
+    "end_timecode": "00:24:11.160",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.9399
+      },
+      {
+        "label": "Percussion",
+        "confidence": 0.0105
+      },
+      {
+        "label": "Musical instrument",
+        "confidence": 0.01
+      },
+      {
+        "label": "Drum",
+        "confidence": 0.0089
+      },
+      {
+        "label": "Drum kit",
+        "confidence": 0.0084
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1451.16,
+    "end_sec": 1452.24,
+    "duration_sec": 1.08,
+    "start_timecode": "00:24:11.160",
+    "end_timecode": "00:24:12.240",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.887
+      },
+      {
+        "label": "Musical instrument",
+        "confidence": 0.009
+      },
+      {
+        "label": "Sound effect",
+        "confidence": 0.0083
+      },
+      {
+        "label": "Television",
+        "confidence": 0.0076
+      },
+      {
+        "label": "Burst, pop",
+        "confidence": 0.0044
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1452.24,
+    "end_sec": 1453.4,
+    "duration_sec": 1.16,
+    "start_timecode": "00:24:12.240",
+    "end_timecode": "00:24:13.400",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.9232
+      },
+      {
+        "label": "Television",
+        "confidence": 0.0113
+      },
+      {
+        "label": "Musical instrument",
+        "confidence": 0.0081
+      },
+      {
+        "label": "Theme music",
+        "confidence": 0.0035
+      },
+      {
+        "label": "Percussion",
+        "confidence": 0.0029
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1453.4,
+    "end_sec": 1456.88,
+    "duration_sec": 3.48,
+    "start_timecode": "00:24:13.400",
+    "end_timecode": "00:24:16.880",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.8381
+      },
+      {
+        "label": "Tambourine",
+        "confidence": 0.011
+      },
+      {
+        "label": "Clip-clop",
+        "confidence": 0.0077
+      },
+      {
+        "label": "Horse",
+        "confidence": 0.0069
+      },
+      {
+        "label": "Percussion",
+        "confidence": 0.0055
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1456.88,
+    "end_sec": 1458.4,
+    "duration_sec": 1.52,
+    "start_timecode": "00:24:16.880",
+    "end_timecode": "00:24:18.400",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.9723
+      },
+      {
+        "label": "Television",
+        "confidence": 0.0075
+      },
+      {
+        "label": "Theme music",
+        "confidence": 0.0058
+      },
+      {
+        "label": "Background music",
+        "confidence": 0.0052
+      },
+      {
+        "label": "Soundtrack music",
+        "confidence": 0.005
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1458.4,
+    "end_sec": 1459.4,
+    "duration_sec": 1.0,
+    "start_timecode": "00:24:18.400",
+    "end_timecode": "00:24:19.400",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.9348
+      },
+      {
+        "label": "Percussion",
+        "confidence": 0.0133
+      },
+      {
+        "label": "Snare drum",
+        "confidence": 0.0129
+      },
+      {
+        "label": "Drum",
+        "confidence": 0.0123
+      },
+      {
+        "label": "Musical instrument",
+        "confidence": 0.0121
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1459.4,
+    "end_sec": 1463.96,
+    "duration_sec": 4.56,
+    "start_timecode": "00:24:19.400",
+    "end_timecode": "00:24:23.960",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.753
+      },
+      {
+        "label": "Pop music",
+        "confidence": 0.009
+      },
+      {
+        "label": "Smash, crash",
+        "confidence": 0.0076
+      },
+      {
+        "label": "Door",
+        "confidence": 0.0072
+      },
+      {
+        "label": "Arrow",
+        "confidence": 0.0069
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 2: Dialogue Migration & Dropout",
+    "start_sec": 1463.96,
+    "end_sec": 1470.0,
+    "duration_sec": 6.04,
+    "start_timecode": "00:24:23.960",
+    "end_timecode": "00:24:30.000",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.4598
+      },
+      {
+        "label": "Silence",
+        "confidence": 0.0708
+      },
+      {
+        "label": "Opera",
+        "confidence": 0.0306
+      },
+      {
+        "label": "Classical music",
+        "confidence": 0.023
+      },
+      {
+        "label": "Inside, large room or hall",
+        "confidence": 0.0178
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 3: Waterfall Jharna & Dialogue Scene",
+    "start_sec": 2160.0,
+    "end_sec": 2166.24,
+    "duration_sec": 6.24,
+    "start_timecode": "00:36:00.000",
+    "end_timecode": "00:36:06.240",
+    "top_acoustic_events": [
+      {
+        "label": "Speech",
+        "confidence": 0.4753
+      },
+      {
+        "label": "Music",
+        "confidence": 0.3128
+      },
+      {
+        "label": "Ambient music",
+        "confidence": 0.0234
+      },
+      {
+        "label": "Gong",
+        "confidence": 0.015
+      },
+      {
+        "label": "Musical instrument",
+        "confidence": 0.0116
+      }
+    ],
+    "primary_event": "Speech"
+  },
+  {
+    "region": "Act 3: Waterfall Jharna & Dialogue Scene",
+    "start_sec": 2166.24,
+    "end_sec": 2171.8,
+    "duration_sec": 5.56,
+    "start_timecode": "00:36:06.240",
+    "end_timecode": "00:36:11.800",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.4084
+      },
+      {
+        "label": "Speech",
+        "confidence": 0.3531
+      },
+      {
+        "label": "Musical instrument",
+        "confidence": 0.0206
+      },
+      {
+        "label": "Percussion",
+        "confidence": 0.0169
+      },
+      {
+        "label": "Ambient music",
+        "confidence": 0.0151
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 3: Waterfall Jharna & Dialogue Scene",
+    "start_sec": 2171.8,
+    "end_sec": 2210.92,
+    "duration_sec": 39.12,
+    "start_timecode": "00:36:11.800",
+    "end_timecode": "00:36:50.920",
+    "top_acoustic_events": [
+      {
+        "label": "Ocean",
+        "confidence": 0.4504
+      },
+      {
+        "label": "Waves, surf",
+        "confidence": 0.4374
+      },
+      {
+        "label": "Water",
+        "confidence": 0.4336
+      },
+      {
+        "label": "Waterfall",
+        "confidence": 0.273
+      },
+      {
+        "label": "Pink noise",
+        "confidence": 0.2209
+      }
+    ],
+    "primary_event": "Ocean"
+  },
+  {
+    "region": "Act 3: Waterfall Jharna & Dialogue Scene",
+    "start_sec": 2210.92,
+    "end_sec": 2214.2,
+    "duration_sec": 3.28,
+    "start_timecode": "00:36:50.920",
+    "end_timecode": "00:36:54.200",
+    "top_acoustic_events": [
+      {
+        "label": "Vehicle",
+        "confidence": 0.3426
+      },
+      {
+        "label": "Bus",
+        "confidence": 0.1542
+      },
+      {
+        "label": "Traffic noise, roadway noise",
+        "confidence": 0.1127
+      },
+      {
+        "label": "Ship",
+        "confidence": 0.0936
+      },
+      {
+        "label": "Water",
+        "confidence": 0.0912
+      }
+    ],
+    "primary_event": "Vehicle"
+  },
+  {
+    "region": "Act 3: Waterfall Jharna & Dialogue Scene",
+    "start_sec": 2214.2,
+    "end_sec": 2215.88,
+    "duration_sec": 1.68,
+    "start_timecode": "00:36:54.200",
+    "end_timecode": "00:36:55.880",
+    "top_acoustic_events": [
+      {
+        "label": "Vehicle",
+        "confidence": 0.329
+      },
+      {
+        "label": "Boat, Water vehicle",
+        "confidence": 0.2372
+      },
+      {
+        "label": "Ocean",
+        "confidence": 0.2321
+      },
+      {
+        "label": "Waves, surf",
+        "confidence": 0.2207
+      },
+      {
+        "label": "Air conditioning",
+        "confidence": 0.2174
+      }
+    ],
+    "primary_event": "Vehicle"
+  },
+  {
+    "region": "Act 3: Waterfall Jharna & Dialogue Scene",
+    "start_sec": 2215.88,
+    "end_sec": 2218.16,
+    "duration_sec": 2.28,
+    "start_timecode": "00:36:55.880",
+    "end_timecode": "00:36:58.160",
+    "top_acoustic_events": [
+      {
+        "label": "Vehicle",
+        "confidence": 0.2079
+      },
+      {
+        "label": "Water",
+        "confidence": 0.1009
+      },
+      {
+        "label": "Ocean",
+        "confidence": 0.0955
+      },
+      {
+        "label": "Waves, surf",
+        "confidence": 0.0947
+      },
+      {
+        "label": "Speech",
+        "confidence": 0.0855
+      }
+    ],
+    "primary_event": "Vehicle"
+  },
+  {
+    "region": "Act 3: Waterfall Jharna & Dialogue Scene",
+    "start_sec": 2218.16,
+    "end_sec": 2224.32,
+    "duration_sec": 6.16,
+    "start_timecode": "00:36:58.160",
+    "end_timecode": "00:37:04.320",
+    "top_acoustic_events": [
+      {
+        "label": "Ocean",
+        "confidence": 0.2802
+      },
+      {
+        "label": "Waves, surf",
+        "confidence": 0.2667
+      },
+      {
+        "label": "Water",
+        "confidence": 0.2533
+      },
+      {
+        "label": "Waterfall",
+        "confidence": 0.1944
+      },
+      {
+        "label": "Pink noise",
+        "confidence": 0.1691
+      }
+    ],
+    "primary_event": "Ocean"
+  },
+  {
+    "region": "Act 3: Waterfall Jharna & Dialogue Scene",
+    "start_sec": 2224.32,
+    "end_sec": 2229.12,
+    "duration_sec": 4.8,
+    "start_timecode": "00:37:04.320",
+    "end_timecode": "00:37:09.120",
+    "top_acoustic_events": [
+      {
+        "label": "Speech",
+        "confidence": 0.2854
+      },
+      {
+        "label": "Ocean",
+        "confidence": 0.2036
+      },
+      {
+        "label": "Water",
+        "confidence": 0.1952
+      },
+      {
+        "label": "Waves, surf",
+        "confidence": 0.183
+      },
+      {
+        "label": "Waterfall",
+        "confidence": 0.1802
+      }
+    ],
+    "primary_event": "Speech"
+  },
+  {
+    "region": "Act 3: Waterfall Jharna & Dialogue Scene",
+    "start_sec": 2229.12,
+    "end_sec": 2230.28,
+    "duration_sec": 1.16,
+    "start_timecode": "00:37:09.120",
+    "end_timecode": "00:37:10.280",
+    "top_acoustic_events": [
+      {
+        "label": "Ocean",
+        "confidence": 0.5365
+      },
+      {
+        "label": "Water",
+        "confidence": 0.5283
+      },
+      {
+        "label": "Waves, surf",
+        "confidence": 0.484
+      },
+      {
+        "label": "Waterfall",
+        "confidence": 0.1798
+      },
+      {
+        "label": "Boat, Water vehicle",
+        "confidence": 0.1761
+      }
+    ],
+    "primary_event": "Ocean"
+  },
+  {
+    "region": "Act 3: Waterfall Jharna & Dialogue Scene",
+    "start_sec": 2230.28,
+    "end_sec": 2232.24,
+    "duration_sec": 1.96,
+    "start_timecode": "00:37:10.280",
+    "end_timecode": "00:37:12.240",
+    "top_acoustic_events": [
+      {
+        "label": "Air conditioning",
+        "confidence": 0.3153
+      },
+      {
+        "label": "Water",
+        "confidence": 0.2256
+      },
+      {
+        "label": "Waterfall",
+        "confidence": 0.1909
+      },
+      {
+        "label": "Mechanisms",
+        "confidence": 0.1781
+      },
+      {
+        "label": "Vehicle",
+        "confidence": 0.1512
+      }
+    ],
+    "primary_event": "Air conditioning"
+  },
+  {
+    "region": "Act 3: Waterfall Jharna & Dialogue Scene",
+    "start_sec": 2232.24,
+    "end_sec": 2238.2,
+    "duration_sec": 5.96,
+    "start_timecode": "00:37:12.240",
+    "end_timecode": "00:37:18.200",
+    "top_acoustic_events": [
+      {
+        "label": "Ocean",
+        "confidence": 0.3621
+      },
+      {
+        "label": "Waves, surf",
+        "confidence": 0.3335
+      },
+      {
+        "label": "Water",
+        "confidence": 0.313
+      },
+      {
+        "label": "Speech",
+        "confidence": 0.1899
+      },
+      {
+        "label": "Waterfall",
+        "confidence": 0.1716
+      }
+    ],
+    "primary_event": "Ocean"
+  },
+  {
+    "region": "Act 3: Waterfall Jharna & Dialogue Scene",
+    "start_sec": 2238.2,
+    "end_sec": 2246.28,
+    "duration_sec": 8.08,
+    "start_timecode": "00:37:18.200",
+    "end_timecode": "00:37:26.280",
+    "top_acoustic_events": [
+      {
+        "label": "Speech",
+        "confidence": 0.245
+      },
+      {
+        "label": "Ocean",
+        "confidence": 0.219
+      },
+      {
+        "label": "Water",
+        "confidence": 0.2049
+      },
+      {
+        "label": "Waves, surf",
+        "confidence": 0.1971
+      },
+      {
+        "label": "Waterfall",
+        "confidence": 0.107
+      }
+    ],
+    "primary_event": "Speech"
+  },
+  {
+    "region": "Act 3: Waterfall Jharna & Dialogue Scene",
+    "start_sec": 2246.28,
+    "end_sec": 2249.92,
+    "duration_sec": 3.64,
+    "start_timecode": "00:37:26.280",
+    "end_timecode": "00:37:29.920",
+    "top_acoustic_events": [
+      {
+        "label": "Ocean",
+        "confidence": 0.5623
+      },
+      {
+        "label": "Waves, surf",
+        "confidence": 0.5383
+      },
+      {
+        "label": "Water",
+        "confidence": 0.4902
+      },
+      {
+        "label": "Waterfall",
+        "confidence": 0.25
+      },
+      {
+        "label": "Pink noise",
+        "confidence": 0.1802
+      }
+    ],
+    "primary_event": "Ocean"
+  },
+  {
+    "region": "Act 3: Waterfall Jharna & Dialogue Scene",
+    "start_sec": 2249.92,
+    "end_sec": 2252.12,
+    "duration_sec": 2.2,
+    "start_timecode": "00:37:29.920",
+    "end_timecode": "00:37:32.120",
+    "top_acoustic_events": [
+      {
+        "label": "Water",
+        "confidence": 0.2851
+      },
+      {
+        "label": "Waterfall",
+        "confidence": 0.2261
+      },
+      {
+        "label": "Ocean",
+        "confidence": 0.2122
+      },
+      {
+        "label": "Waves, surf",
+        "confidence": 0.1894
+      },
+      {
+        "label": "Stream",
+        "confidence": 0.1554
+      }
+    ],
+    "primary_event": "Water"
+  },
+  {
+    "region": "Act 3: Waterfall Jharna & Dialogue Scene",
+    "start_sec": 2252.12,
+    "end_sec": 2253.2,
+    "duration_sec": 1.08,
+    "start_timecode": "00:37:32.120",
+    "end_timecode": "00:37:33.200",
+    "top_acoustic_events": [
+      {
+        "label": "Ocean",
+        "confidence": 0.4559
+      },
+      {
+        "label": "Waves, surf",
+        "confidence": 0.389
+      },
+      {
+        "label": "Water",
+        "confidence": 0.3663
+      },
+      {
+        "label": "Speech",
+        "confidence": 0.1795
+      },
+      {
+        "label": "Waterfall",
+        "confidence": 0.1082
+      }
+    ],
+    "primary_event": "Ocean"
+  },
+  {
+    "region": "Act 3: Waterfall Jharna & Dialogue Scene",
+    "start_sec": 2253.2,
+    "end_sec": 2258.16,
+    "duration_sec": 4.96,
+    "start_timecode": "00:37:33.200",
+    "end_timecode": "00:37:38.160",
+    "top_acoustic_events": [
+      {
+        "label": "Water",
+        "confidence": 0.2952
+      },
+      {
+        "label": "Ocean",
+        "confidence": 0.2867
+      },
+      {
+        "label": "Waves, surf",
+        "confidence": 0.2746
+      },
+      {
+        "label": "Vehicle",
+        "confidence": 0.2107
+      },
+      {
+        "label": "Waterfall",
+        "confidence": 0.1703
+      }
+    ],
+    "primary_event": "Water"
+  },
+  {
+    "region": "Act 3: Waterfall Jharna & Dialogue Scene",
+    "start_sec": 2258.16,
+    "end_sec": 2261.28,
+    "duration_sec": 3.12,
+    "start_timecode": "00:37:38.160",
+    "end_timecode": "00:37:41.280",
+    "top_acoustic_events": [
+      {
+        "label": "Water",
+        "confidence": 0.3006
+      },
+      {
+        "label": "Ocean",
+        "confidence": 0.254
+      },
+      {
+        "label": "Waves, surf",
+        "confidence": 0.2415
+      },
+      {
+        "label": "Speech",
+        "confidence": 0.2165
+      },
+      {
+        "label": "Waterfall",
+        "confidence": 0.2089
+      }
+    ],
+    "primary_event": "Water"
+  },
+  {
+    "region": "Act 3: Waterfall Jharna & Dialogue Scene",
+    "start_sec": 2261.28,
+    "end_sec": 2262.72,
+    "duration_sec": 1.44,
+    "start_timecode": "00:37:41.280",
+    "end_timecode": "00:37:42.720",
+    "top_acoustic_events": [
+      {
+        "label": "Vehicle",
+        "confidence": 0.4485
+      },
+      {
+        "label": "Bus",
+        "confidence": 0.1555
+      },
+      {
+        "label": "Waves, surf",
+        "confidence": 0.1169
+      },
+      {
+        "label": "Ocean",
+        "confidence": 0.1069
+      },
+      {
+        "label": "Traffic noise, roadway noise",
+        "confidence": 0.0966
+      }
+    ],
+    "primary_event": "Vehicle"
+  },
+  {
+    "region": "Act 3: Waterfall Jharna & Dialogue Scene",
+    "start_sec": 2262.72,
+    "end_sec": 2264.16,
+    "duration_sec": 1.44,
+    "start_timecode": "00:37:42.720",
+    "end_timecode": "00:37:44.160",
+    "top_acoustic_events": [
+      {
+        "label": "Ocean",
+        "confidence": 0.9041
+      },
+      {
+        "label": "Waves, surf",
+        "confidence": 0.8636
+      },
+      {
+        "label": "Water",
+        "confidence": 0.7906
+      },
+      {
+        "label": "Wind",
+        "confidence": 0.2721
+      },
+      {
+        "label": "Wind noise (microphone)",
+        "confidence": 0.2163
+      }
+    ],
+    "primary_event": "Ocean"
+  },
+  {
+    "region": "Act 3: Waterfall Jharna & Dialogue Scene",
+    "start_sec": 2264.16,
+    "end_sec": 2269.56,
+    "duration_sec": 5.4,
+    "start_timecode": "00:37:44.160",
+    "end_timecode": "00:37:49.560",
+    "top_acoustic_events": [
+      {
+        "label": "Ocean",
+        "confidence": 0.3339
+      },
+      {
+        "label": "Water",
+        "confidence": 0.3282
+      },
+      {
+        "label": "Waves, surf",
+        "confidence": 0.3114
+      },
+      {
+        "label": "Waterfall",
+        "confidence": 0.177
+      },
+      {
+        "label": "Stream",
+        "confidence": 0.1189
+      }
+    ],
+    "primary_event": "Ocean"
+  },
+  {
+    "region": "Act 3: Waterfall Jharna & Dialogue Scene",
+    "start_sec": 2269.56,
+    "end_sec": 2271.44,
+    "duration_sec": 1.88,
+    "start_timecode": "00:37:49.560",
+    "end_timecode": "00:37:51.440",
+    "top_acoustic_events": [
+      {
+        "label": "Water",
+        "confidence": 0.4852
+      },
+      {
+        "label": "Ocean",
+        "confidence": 0.4585
+      },
+      {
+        "label": "Waves, surf",
+        "confidence": 0.4568
+      },
+      {
+        "label": "Waterfall",
+        "confidence": 0.3414
+      },
+      {
+        "label": "Pink noise",
+        "confidence": 0.2086
+      }
+    ],
+    "primary_event": "Water"
+  },
+  {
+    "region": "Act 3: Waterfall Jharna & Dialogue Scene",
+    "start_sec": 2271.44,
+    "end_sec": 2276.24,
+    "duration_sec": 4.8,
+    "start_timecode": "00:37:51.440",
+    "end_timecode": "00:37:56.240",
+    "top_acoustic_events": [
+      {
+        "label": "Ocean",
+        "confidence": 0.4035
+      },
+      {
+        "label": "Waves, surf",
+        "confidence": 0.3852
+      },
+      {
+        "label": "Water",
+        "confidence": 0.385
+      },
+      {
+        "label": "Waterfall",
+        "confidence": 0.1762
+      },
+      {
+        "label": "Wind",
+        "confidence": 0.1295
+      }
+    ],
+    "primary_event": "Ocean"
+  },
+  {
+    "region": "Act 3: Waterfall Jharna & Dialogue Scene",
+    "start_sec": 2276.24,
+    "end_sec": 2278.12,
+    "duration_sec": 1.88,
+    "start_timecode": "00:37:56.240",
+    "end_timecode": "00:37:58.120",
+    "top_acoustic_events": [
+      {
+        "label": "Water",
+        "confidence": 0.5828
+      },
+      {
+        "label": "Ocean",
+        "confidence": 0.5649
+      },
+      {
+        "label": "Waves, surf",
+        "confidence": 0.5245
+      },
+      {
+        "label": "Waterfall",
+        "confidence": 0.4726
+      },
+      {
+        "label": "Pink noise",
+        "confidence": 0.386
+      }
+    ],
+    "primary_event": "Water"
+  },
+  {
+    "region": "Act 3: Waterfall Jharna & Dialogue Scene",
+    "start_sec": 2278.12,
+    "end_sec": 2279.6,
+    "duration_sec": 1.48,
+    "start_timecode": "00:37:58.120",
+    "end_timecode": "00:37:59.600",
+    "top_acoustic_events": [
+      {
+        "label": "Water",
+        "confidence": 0.2434
+      },
+      {
+        "label": "Ocean",
+        "confidence": 0.2327
+      },
+      {
+        "label": "Waves, surf",
+        "confidence": 0.2048
+      },
+      {
+        "label": "Vehicle",
+        "confidence": 0.1658
+      },
+      {
+        "label": "Gurgling",
+        "confidence": 0.1237
+      }
+    ],
+    "primary_event": "Water"
+  },
+  {
+    "region": "Act 3: Waterfall Jharna & Dialogue Scene",
+    "start_sec": 2279.6,
+    "end_sec": 2282.32,
+    "duration_sec": 2.72,
+    "start_timecode": "00:37:59.600",
+    "end_timecode": "00:38:02.320",
+    "top_acoustic_events": [
+      {
+        "label": "Ocean",
+        "confidence": 0.6471
+      },
+      {
+        "label": "Waves, surf",
+        "confidence": 0.5891
+      },
+      {
+        "label": "Water",
+        "confidence": 0.564
+      },
+      {
+        "label": "Pink noise",
+        "confidence": 0.1306
+      },
+      {
+        "label": "Speech",
+        "confidence": 0.124
+      }
+    ],
+    "primary_event": "Ocean"
+  },
+  {
+    "region": "Act 3: Waterfall Jharna & Dialogue Scene",
+    "start_sec": 2282.32,
+    "end_sec": 2286.84,
+    "duration_sec": 4.52,
+    "start_timecode": "00:38:02.320",
+    "end_timecode": "00:38:06.840",
+    "top_acoustic_events": [
+      {
+        "label": "Ocean",
+        "confidence": 0.5802
+      },
+      {
+        "label": "Water",
+        "confidence": 0.5662
+      },
+      {
+        "label": "Waves, surf",
+        "confidence": 0.5627
+      },
+      {
+        "label": "Waterfall",
+        "confidence": 0.3639
+      },
+      {
+        "label": "Pink noise",
+        "confidence": 0.2724
+      }
+    ],
+    "primary_event": "Ocean"
+  },
+  {
+    "region": "Act 3: Waterfall Jharna & Dialogue Scene",
+    "start_sec": 2286.84,
+    "end_sec": 2289.76,
+    "duration_sec": 2.92,
+    "start_timecode": "00:38:06.840",
+    "end_timecode": "00:38:09.760",
+    "top_acoustic_events": [
+      {
+        "label": "Ocean",
+        "confidence": 0.4724
+      },
+      {
+        "label": "Waves, surf",
+        "confidence": 0.465
+      },
+      {
+        "label": "Water",
+        "confidence": 0.4457
+      },
+      {
+        "label": "Waterfall",
+        "confidence": 0.1955
+      },
+      {
+        "label": "Ship",
+        "confidence": 0.1519
+      }
+    ],
+    "primary_event": "Ocean"
+  },
+  {
+    "region": "Act 3: Waterfall Jharna & Dialogue Scene",
+    "start_sec": 2289.76,
+    "end_sec": 2295.48,
+    "duration_sec": 5.72,
+    "start_timecode": "00:38:09.760",
+    "end_timecode": "00:38:15.480",
+    "top_acoustic_events": [
+      {
+        "label": "Water",
+        "confidence": 0.3767
+      },
+      {
+        "label": "Ocean",
+        "confidence": 0.3583
+      },
+      {
+        "label": "Waves, surf",
+        "confidence": 0.3533
+      },
+      {
+        "label": "Waterfall",
+        "confidence": 0.3053
+      },
+      {
+        "label": "Pink noise",
+        "confidence": 0.2892
+      }
+    ],
+    "primary_event": "Water"
+  },
+  {
+    "region": "Act 3: Waterfall Jharna & Dialogue Scene",
+    "start_sec": 2295.48,
+    "end_sec": 2309.96,
+    "duration_sec": 14.48,
+    "start_timecode": "00:38:15.480",
+    "end_timecode": "00:38:29.960",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.5792
+      },
+      {
+        "label": "Speech",
+        "confidence": 0.3911
+      },
+      {
+        "label": "Silence",
+        "confidence": 0.0662
+      },
+      {
+        "label": "Musical instrument",
+        "confidence": 0.0098
+      },
+      {
+        "label": "Narration, monologue",
+        "confidence": 0.0091
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 3: Waterfall Jharna & Dialogue Scene",
+    "start_sec": 2309.96,
+    "end_sec": 2315.04,
+    "duration_sec": 5.08,
+    "start_timecode": "00:38:29.960",
+    "end_timecode": "00:38:35.040",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.7662
+      },
+      {
+        "label": "Speech",
+        "confidence": 0.3917
+      },
+      {
+        "label": "Keyboard (musical)",
+        "confidence": 0.0113
+      },
+      {
+        "label": "Piano",
+        "confidence": 0.011
+      },
+      {
+        "label": "Musical instrument",
+        "confidence": 0.0096
+      }
+    ],
+    "primary_event": "Music"
+  },
+  {
+    "region": "Act 3: Waterfall Jharna & Dialogue Scene",
+    "start_sec": 2315.04,
+    "end_sec": 2320.0,
+    "duration_sec": 4.96,
+    "start_timecode": "00:38:35.040",
+    "end_timecode": "00:38:40.000",
+    "top_acoustic_events": [
+      {
+        "label": "Music",
+        "confidence": 0.8439
+      },
+      {
+        "label": "Speech",
+        "confidence": 0.1834
+      },
+      {
+        "label": "Keyboard (musical)",
+        "confidence": 0.011
+      },
+      {
+        "label": "Musical instrument",
+        "confidence": 0.0098
+      },
+      {
+        "label": "Piano",
+        "confidence": 0.0074
+      }
+    ],
+    "primary_event": "Music"
+  }
+]

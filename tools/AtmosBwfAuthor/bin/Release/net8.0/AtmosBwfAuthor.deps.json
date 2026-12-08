@@ -1,0 +1,50 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "AtmosBwfAuthor/1.0.0": {
+        "dependencies": {
+          "Cavern": "2.1.0",
+          "Cavern.Format": "2.1.0"
+        },
+        "runtime": {
+          "AtmosBwfAuthor.dll": {}
+        }
+      },
+      "Cavern/2.1.0": {
+        "runtime": {
+          "Cavern.dll": {}
+        }
+      },
+      "Cavern.Format/2.1.0": {
+        "dependencies": {
+          "Cavern": "2.1.0"
+        },
+        "runtime": {
+          "Cavern.Format.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "AtmosBwfAuthor/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Cavern/2.1.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Cavern.Format/2.1.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

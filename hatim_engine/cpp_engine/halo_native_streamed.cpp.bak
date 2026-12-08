@@ -1,0 +1,351 @@
+#include <iostream>
+#include <vector>
+#include <string>
+#include <cmath>
+#include <algorithm>
+#include <sndfile.h>
+#include <fftw3.h>
+#include <fann.h>
+
+const int N_FFT = 2048;
+const int HOP_SIZE = 512;
+const int NUM_BANDS = 37;
+
+// Robert Bristow-Johnson Audio EQ Cookbook Biquad Filter (Direct Form Transposed II)
+struct Biquad {
+    float b0 = 1.0f, b1 = 0.0f, b2 = 0.0f, a1 = 0.0f, a2 = 0.0f;
+    float z1_l = 0.0f, z2_l = 0.0f;
+    float z1_r = 0.0f, z2_r = 0.0f;
+
+    void setLowPass(float cutoff_hz, float sample_rate, float q = 0.7071f) {
+        float omega = 2.0f * M_PI * cutoff_hz / sample_rate;
+        float sn = std::sin(omega);
+        float cs = std::cos(omega);
+        float alpha = sn / (2.0f * q);
+
+        float a0 = 1.0f + alpha;
+        b0 = ((1.0f - cs) / 2.0f) / a0;
+        b1 = (1.0f - cs) / a0;
+        b2 = ((1.0f - cs) / 2.0f) / a0;
+        a1 = (-2.0f * cs) / a0;
+        a2 = (1.0f - alpha) / a0;
+    }
+
+    void setHighPass(float cutoff_hz, float sample_rate, float q = 0.7071f) {
+        float omega = 2.0f * M_PI * cutoff_hz / sample_rate;
+        float sn = std::sin(omega);
+        float cs = std::cos(omega);
+        float alpha = sn / (2.0f * q);
+
+        float a0 = 1.0f + alpha;
+        b0 = ((1.0f + cs) / 2.0f) / a0;
+        b1 = (-(1.0f + cs)) / a0;
+        b2 = ((1.0f + cs) / 2.0f) / a0;
+        a1 = (-2.0f * cs) / a0;
+        a2 = (1.0f - alpha) / a0;
+    }
+
+    void setHighShelf(float cutoff_hz, float sample_rate, float gain_db, float q = 0.7071f) {
+        float A = std::pow(10.0f, gain_db / 40.0f);
+        float omega = 2.0f * M_PI * cutoff_hz / sample_rate;
+        float sn = std::sin(omega);
+        float cs = std::cos(omega);
+        float alpha = sn / (2.0f * q);
+        float beta = 2.0f * std::sqrt(A) * alpha;
+
+        float a0 = (A + 1.0f) - (A - 1.0f) * cs + beta;
+        b0 = (A * ((A + 1.0f) + (A - 1.0f) * cs + beta)) / a0;
+        b1 = (-2.0f * A * ((A - 1.0f) + (A + 1.0f) * cs)) / a0;
+        b2 = (A * ((A + 1.0f) + (A - 1.0f) * cs - beta)) / a0;
+        a1 = (2.0f * ((A - 1.0f) - (A + 1.0f) * cs)) / a0;
+        a2 = ((A + 1.0f) - (A - 1.0f) * cs - beta) / a0;
+    }
+
+    inline float process_l(float in) {
+        float out = b0 * in + z1_l;
+        z1_l = b1 * in - a1 * out + z2_l;
+        z2_l = b2 * in - a2 * out;
+        return out;
+    }
+
+    inline float process_r(float in) {
+        float out = b0 * in + z1_r;
+        z1_r = b1 * in - a1 * out + z2_r;
+        z2_r = b2 * in - a2 * out;
+        return out;
+    }
+};
+
+// Zwicker Bark Auditory Scale
+inline float hz_to_bark(float f) {
+    return 13.0f * std::atan(0.00076f * f) + 3.5f * std::atan(std::pow(f / 7500.0f, 2.0f));
+}
+
+inline float bark_to_hz(float b) {
+    float low = 20.0f, high = 22000.0f;
+    for (int iter = 0; iter < 24; ++iter) {
+        float mid = (low + high) * 0.5f;
+        if (hz_to_bark(mid) < b) low = mid;
+        else high = mid;
+    }
+    return (low + high) * 0.5f;
+}
+
+int main(int argc, char* argv[]) {
+    if (argc < 3) {
+        std::cerr << "Usage: " << argv[0] << " <input_stereo.flac/wav> <output_5.1.flac/wav> [model_path] [divergence] [space] [lfe_gain]" << std::endl;
+        return 1;
+    }
+
+    std::string in_file = argv[1];
+    std::string out_file = argv[2];
+    std::string model_path = (argc > 3) ? argv[3] : "/home/ubuntu/hatim/halo_extracted/app/dialog_unix.net";
+    float divergence = (argc > 4) ? std::stof(argv[4]) : 0.5f;
+    float space = (argc > 5) ? std::stof(argv[5]) : 0.80f;
+    float lfe_gain_scalar = (argc > 6) ? std::stof(argv[6]) : 0.85f; // Calibrated cinema LFE
+
+    std::cout << "[*] Halo Native C++ DSP Engine v2.0 [Binary-Matched / Zero Wine]" << std::endl;
+    std::cout << "    Input:       " << in_file << std::endl;
+    std::cout << "    Output:      " << out_file << std::endl;
+    std::cout << "    Model:       " << model_path << std::endl;
+    std::cout << "    Divergence:  " << divergence << std::endl;
+    std::cout << "    Space:       " << space << std::endl;
+    std::cout << "    LFE Gain:    " << lfe_gain_scalar << std::endl;
+
+    // 1. Load FANN Neural Network
+    struct fann* ann = fann_create_from_file(model_path.c_str());
+    if (!ann) {
+        std::cerr << "[-] Error: Failed to load FANN model from " << model_path << std::endl;
+        return 1;
+    }
+    std::cout << "[+] FANN model loaded: " << fann_get_num_input(ann) << " inputs -> " 
+              << fann_get_num_output(ann) << " outputs." << std::endl;
+
+    // 2. Open Audio Input
+    SF_INFO sf_in;
+    SNDFILE* snd_in = sf_open(in_file.c_str(), SFM_READ, &sf_in);
+    if (!snd_in) {
+        std::cerr << "[-] Error opening input file: " << sf_strerror(snd_in) << std::endl;
+        fann_destroy(ann);
+        return 1;
+    }
+
+    sf_count_t total_frames = sf_in.frames;
+    int sr = sf_in.samplerate;
+    int channels = sf_in.channels;
+    std::cout << "[*] Audio stream: " << total_frames << " frames, " << sr << " Hz, " << channels << " channels" << std::endl;
+
+    // Read full stereo stream
+    std::vector<float> in_interleaved(total_frames * channels);
+    sf_readf_float(snd_in, in_interleaved.data(), total_frames);
+    sf_close(snd_in);
+
+    std::vector<float> l_in(total_frames), r_in(total_frames);
+    if (channels == 1) {
+        for (sf_count_t i = 0; i < total_frames; ++i) {
+            l_in[i] = in_interleaved[i];
+            r_in[i] = in_interleaved[i];
+        }
+    } else {
+        for (sf_count_t i = 0; i < total_frames; ++i) {
+            l_in[i] = in_interleaved[i * channels];
+            r_in[i] = in_interleaved[i * channels + 1];
+        }
+    }
+
+    // 3. Setup STFT and FFTW3
+    int num_stft_frames = (total_frames - N_FFT) / HOP_SIZE + 1;
+    if (num_stft_frames <= 0) num_stft_frames = 1;
+
+    float* fft_in = (float*) fftwf_malloc(sizeof(float) * N_FFT);
+    fftwf_complex* fft_out_l = (fftwf_complex*) fftwf_malloc(sizeof(fftwf_complex) * (N_FFT / 2 + 1));
+    fftwf_complex* fft_out_r = (fftwf_complex*) fftwf_malloc(sizeof(fftwf_complex) * (N_FFT / 2 + 1));
+
+    fftwf_plan plan_l = fftwf_plan_dft_r2c_1d(N_FFT, fft_in, fft_out_l, FFTW_ESTIMATE);
+    fftwf_plan plan_r = fftwf_plan_dft_r2c_1d(N_FFT, fft_in, fft_out_r, FFTW_ESTIMATE);
+
+    // Build Hann window
+    std::vector<float> window(N_FFT);
+    for (int i = 0; i < N_FFT; ++i) {
+        window[i] = 0.5f * (1.0f - std::cos(2.0f * M_PI * i / (N_FFT - 1)));
+    }
+
+    // 37 Bark Critical Sub-Bands (Zwicker Scale: 80 Hz to 16 kHz)
+    std::vector<float> band_edges(NUM_BANDS + 1);
+    float b_min = hz_to_bark(80.0f);
+    float b_max = hz_to_bark(std::min(16000.0f, (float)sr / 2.0f - 100.0f));
+    for (int b = 0; b <= NUM_BANDS; ++b) {
+        float bk = b_min + (b_max - b_min) * ((float)b / NUM_BANDS);
+        band_edges[b] = bark_to_hz(bk);
+    }
+
+    std::vector<std::vector<int>> band_bins(NUM_BANDS);
+    float freq_bin_hz = (float)sr / N_FFT;
+    for (int b = 0; b < NUM_BANDS; ++b) {
+        int k_start = std::max(0, (int)(band_edges[b] / freq_bin_hz));
+        int k_end = std::min(N_FFT / 2, (int)(band_edges[b + 1] / freq_bin_hz));
+        for (int k = k_start; k <= k_end; ++k) {
+            band_bins[b].push_back(k);
+        }
+    }
+
+    std::cout << "[*] Executing 37-band Bark STFT + Neural Forward Pass across " << num_stft_frames << " frames..." << std::endl;
+    std::vector<float> mask_frames(num_stft_frames, 0.0f);
+
+    for (int f_idx = 0; f_idx < num_stft_frames; ++f_idx) {
+        int pos = f_idx * HOP_SIZE;
+
+        // FFT for Left
+        for (int i = 0; i < N_FFT; ++i) {
+            fft_in[i] = ((pos + i) < total_frames) ? (l_in[pos + i] * window[i]) : 0.0f;
+        }
+        fftwf_execute(plan_l);
+
+        // FFT for Right
+        for (int i = 0; i < N_FFT; ++i) {
+            fft_in[i] = ((pos + i) < total_frames) ? (r_in[pos + i] * window[i]) : 0.0f;
+        }
+        fftwf_execute(plan_r);
+
+        // Compute 37 Sub-Band Features
+        fann_type features[NUM_BANDS];
+        for (int b = 0; b < NUM_BANDS; ++b) {
+            float pow_l = 0.0f, pow_r = 0.0f, pow_mid = 0.0f;
+            for (int k : band_bins[b]) {
+                float rl = fft_out_l[k][0], il = fft_out_l[k][1];
+                float rr = fft_out_r[k][0], ir = fft_out_r[k][1];
+                float r_mid = (rl + rr) * 0.7071f, i_mid = (il + ir) * 0.7071f;
+
+                pow_l += rl * rl + il * il;
+                pow_r += rr * rr + ir * ir;
+                pow_mid += r_mid * r_mid + i_mid * i_mid;
+            }
+            float tot = pow_l + pow_r + 1e-9f;
+            float feat = (pow_mid - (tot * 0.5f)) / (tot * 0.5f + 1e-9f);
+            features[b] = std::clamp(feat, -1.0f, 1.0f);
+        }
+
+        // Run FANN neural forward pass
+        fann_type* out_ann = fann_run(ann, features);
+        mask_frames[f_idx] = out_ann[0];
+
+        if (f_idx % (num_stft_frames / 10 + 1) == 0) {
+            std::cout << "    Progress: " << (f_idx * 100 / num_stft_frames) << "%" << std::endl;
+        }
+    }
+
+    fftwf_destroy_plan(plan_l);
+    fftwf_destroy_plan(plan_r);
+    fftwf_free(fft_in);
+    fftwf_free(fft_out_l);
+    fftwf_free(fft_out_r);
+    fann_destroy(ann);
+
+    // 4. Interpolate and Ballistic Attack/Release Smoothing (Matching dialog_attack / dialog_release)
+    std::cout << "[*] Applying ballistic envelope dynamics and synthesizing 5.1 surround matrix..." << std::endl;
+    std::vector<float> sample_mask(total_frames);
+    for (sf_count_t i = 0; i < total_frames; ++i) {
+        float f_pos = (float)i / HOP_SIZE;
+        int i_pos = (int)f_pos;
+        float frac = f_pos - i_pos;
+        if (i_pos >= num_stft_frames - 1) {
+            sample_mask[i] = mask_frames.back();
+        } else {
+            sample_mask[i] = (1.0f - frac) * mask_frames[i_pos] + frac * mask_frames[i_pos + 1];
+        }
+    }
+
+    // Ballistic smoothing filter (attack: 10ms, release: 60ms)
+    float attack_coeff = std::exp(-1.0f / (0.010f * sr));
+    float release_coeff = std::exp(-1.0f / (0.060f * sr));
+    std::vector<float> smoothed_mask(total_frames, 0.0f);
+    float current_env = 0.0f;
+    for (int i = 0; i < total_frames; ++i) {
+        float target = sample_mask[i];
+        if (target > current_env) {
+            current_env = target + attack_coeff * (current_env - target);
+        } else {
+            current_env = target + release_coeff * (current_env - target);
+        }
+        smoothed_mask[i] = std::clamp(current_env, 0.0f, 1.0f);
+    }
+
+    // 5. Open Output File for Streaming 5.1 Multichannel Writing
+    SF_INFO sf_out = sf_in;
+    sf_out.channels = 6;
+    sf_out.format = (out_file.rfind(".wav") != std::string::npos) ? (SF_FORMAT_WAV | SF_FORMAT_PCM_24) : (SF_FORMAT_FLAC | SF_FORMAT_PCM_16);
+
+    SNDFILE* snd_out = sf_open(out_file.c_str(), SFM_WRITE, &sf_out);
+    if (!snd_out) {
+        std::cerr << "[-] Error writing output file: " << sf_strerror(snd_out) << std::endl;
+        return 1;
+    }
+
+    // LFE Crossover: 100 Hz 2nd-order Butterworth
+    Biquad lfe_filter;
+    lfe_filter.setLowPass(100.0f, sr);
+
+    // Rear High-Shelf Filter: 7.5 kHz -6.0 dB rolloff (CRecursiveFilterBiquadHighShelf)
+    Biquad rear_shelf;
+    rear_shelf.setHighShelf(7500.0f, sr, -6.0f);
+
+    int delay_ls = (int)(0.015f * sr); // 15ms Haas decorrelation
+    int delay_rs = (int)(0.018f * sr); // 18ms Haas decorrelation
+
+    const size_t CHUNK_FRAMES = 65536;
+    std::vector<float> chunk_out(CHUNK_FRAMES * 6);
+    float max_peak = 0.0f;
+
+    std::cout << "[*] Streaming 5.1 synthesis to disk..." << std::endl;
+    for (sf_count_t frame_start = 0; frame_start < total_frames; frame_start += CHUNK_FRAMES) {
+        sf_count_t frames_in_chunk = std::min((sf_count_t)CHUNK_FRAMES, total_frames - frame_start);
+
+        for (sf_count_t n = 0; n < frames_in_chunk; ++n) {
+            sf_count_t i = frame_start + n;
+            float l = l_in[i];
+            float r = r_in[i];
+            float mid = (l + r) * 0.7071f;
+            float side = (l - r) * 0.7071f;
+
+            float w = smoothed_mask[i];
+
+            // Center: Isolated Speech Mask (Unity nominal gain)
+            float center = mid * w * 1.0f;
+
+            // Front L & R: Divergence Pocket Dip
+            float pocket = w * (1.0f - divergence);
+            float ch_l = l - 0.5f * mid * pocket;
+            float ch_r = r - 0.5f * mid * pocket;
+
+            // LFE: Low-Pass Subwoofer + Calibrated Gain
+            float ch_lfe = lfe_filter.process_l((l + r) * 0.5f) * lfe_gain_scalar;
+
+            // Surround Ls & Rs: Side Ambience + Haas Delay + RBJ High-Shelf Rolloff
+            float side_amb = side * (1.0f - w * 0.5f);
+            float side_ls_del = (i >= delay_ls) ? side_amb : 0.0f;
+            float side_rs_del = (i >= delay_rs) ? side_amb : 0.0f;
+
+            float ch_ls = rear_shelf.process_l(side_ls_del) * 0.7071f * space;
+            float ch_rs = rear_shelf.process_r(side_rs_del) * 0.7071f * space;
+
+            // Track peak
+            max_peak = std::max({max_peak, std::abs(ch_l), std::abs(ch_r), std::abs(center), 
+                                 std::abs(ch_lfe), std::abs(ch_ls), std::abs(ch_rs)});
+
+            // SMPTE Interleaved [L, R, C, LFE, Ls, Rs]
+            chunk_out[n * 6 + 0] = ch_l;
+            chunk_out[n * 6 + 1] = ch_r;
+            chunk_out[n * 6 + 2] = center;
+            chunk_out[n * 6 + 3] = ch_lfe;
+            chunk_out[n * 6 + 4] = ch_ls;
+            chunk_out[n * 6 + 5] = ch_rs;
+        }
+
+        sf_writef_float(snd_out, chunk_out.data(), frames_in_chunk);
+    }
+
+    sf_close(snd_out);
+    std::cout << "[*] Streamed 5.1 Peak: " << max_peak << " (" << (20.0f * std::log10(std::max(max_peak, 1e-6f))) << " dBFS)" << std::endl;
+    std::cout << "[+] SUCCESS! Wrote refined 5.1 master: " << out_file << std::endl;
+    return 0;
+}

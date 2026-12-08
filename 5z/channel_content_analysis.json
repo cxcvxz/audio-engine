@@ -1,0 +1,39 @@
+{
+  "audio_file": "/home/ubuntu/hatim/Hatim EP 01.aac",
+  "sample_rate": 44100,
+  "total_duration_sec": 2597,
+  "state_breakdown_seconds": {
+    "IDENTICAL_DUAL_MONO": 5,
+    "RIGHT_ACTIVE_LEFT_DEAD": 1349,
+    "BOTH_ACTIVE_UNCORRELATED": 926,
+    "LEFT_DOMINANT": 107,
+    "RIGHT_DOMINANT": 162,
+    "MUTED_SILENCE": 26,
+    "LEFT_ACTIVE_RIGHT_DEAD": 22
+  },
+  "state_breakdown_percent": {
+    "IDENTICAL_DUAL_MONO": 0.19,
+    "RIGHT_ACTIVE_LEFT_DEAD": 51.94,
+    "BOTH_ACTIVE_UNCORRELATED": 35.66,
+    "LEFT_DOMINANT": 4.12,
+    "RIGHT_DOMINANT": 6.24,
+    "MUTED_SILENCE": 1.0,
+    "LEFT_ACTIVE_RIGHT_DEAD": 0.85
+  },
+  "channel_metrics": {
+    "left": {
+      "active_time_sec": 1089,
+      "dead_time_sec": 1465,
+      "mean_speech_prob_when_active": 0.917,
+      "mean_music_prob_when_active": 0.515,
+      "mean_50hz_hum_prominence_db": 2.3
+    },
+    "right": {
+      "active_time_sec": 2496,
+      "dead_time_sec": 54,
+      "mean_speech_prob_when_active": 0.393,
+      "mean_music_prob_when_active": 0.888,
+      "mean_50hz_hum_prominence_db": -0.0
+    }
+  }
+}

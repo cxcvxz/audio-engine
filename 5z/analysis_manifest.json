@@ -1,0 +1,199 @@
+{
+  "investigation_title": "Full-Length Forensic Audio Investigation of Hatim EP 01",
+  "date_utc": "2026-11-12T14:25:00Z",
+  "source_file": {
+    "path": "/home/ubuntu/hatim/Hatim EP 01.aac",
+    "sha256": "13ec4017a778fce13e5aba9ceca8367107b969d5935828e955f2790aa2e19201",
+    "size_bytes": 41545885,
+    "duration_seconds": 2596.0,
+    "format": "AAC-LC (2-channel, 44100 Hz, 127 kbps)"
+  },
+  "deliverables_directory": "/home/ubuntu/hatim/5z",
+  "generated_deliverables": {
+    "generate_listening_excerpts.py": {
+      "sha256": "38c1823cc6c4f382bbf6a8e3456ec7627a54c7852f584da6ef225e4ccf4fb086",
+      "size_bytes": 3495
+    },
+    "correlation_coherence.json": {
+      "sha256": "3aaf1629f34e00a208811997ccab738a730c2e3ca315c84aa9a5b74a519098e5",
+      "size_bytes": 351
+    },
+    "stereo_architecture_assessment.md": {
+      "sha256": "aed935fa940b056d81cda03c5ad5972b38c646cd7f765af107a8b3c7d4dbf456",
+      "size_bytes": 5257
+    },
+    "timeline.csv": {
+      "sha256": "740e0637f9de4dded1914dcd2d3da26272ba82b8629a0cf9ad47c79f71d5ccf6",
+      "size_bytes": 351004
+    },
+    "evidence_matrix.csv": {
+      "sha256": "deeade12657e8ea0ce73afb16ee5b72ac55eb0f096fcd990299537699c28079a",
+      "size_bytes": 2959
+    },
+    "channel_content_analysis.json": {
+      "sha256": "9e4c0d7da5fe2fe75d6cc54bd8e27f78a2164de0c27be5ff73fd97623d79bd90",
+      "size_bytes": 1070
+    },
+    "run_full_forensic_analysis.py": {
+      "sha256": "ac921754aa830dd5d913d19fc1fc04d2249883d0c1e29ab85555a1b72733b9bd",
+      "size_bytes": 16303
+    },
+    "nuendo15_workflow.md": {
+      "sha256": "d22e4a6655b0bd2b6cbd0cfd3f7a1cff0a7f760b8ec3508dff895aa951589787",
+      "size_bytes": 5912
+    },
+    "contradictions_audit.md": {
+      "sha256": "5e7157e04387695726f4dc8abf3d20d61356159556e7866d6aefd6207975dccd",
+      "size_bytes": 5257
+    },
+    "final_diagnosis.md": {
+      "sha256": "c448ab988c6e0c24ff975ee7664c5bcfce20e9d7fb832b705e26388c893b7b06",
+      "size_bytes": 8644
+    },
+    "restoration_options.md": {
+      "sha256": "588407d45b87d2465c1d98fed30c2d7292a8e27eb78be644f459cbf85198f320",
+      "size_bytes": 4662
+    },
+    "plots/correlation_and_state_distributions.png": {
+      "sha256": "df171fe4bcfbb71fe33064ce38cc86b5a488a873cf48e320dc2185cf1e445c28",
+      "size_bytes": 123076
+    },
+    "plots/full_episode_forensic_timeline.png": {
+      "sha256": "7bce76d14ccff46b81fb5b7c7688bcd5099ad412d1d068254120b8849dcbc406",
+      "size_bytes": 814217
+    },
+    "listening_excerpts/06_climax_right_dominant_mono_sum.wav": {
+      "sha256": "66fdaf130178f9f260d4d92f32e88a262de9a520d9f00fe4bf6cdf5908d25958",
+      "size_bytes": 3528044
+    },
+    "listening_excerpts/01_intro_dual_mono_left_centered.wav": {
+      "sha256": "28598c4df48307be48dbc642d6343129afe292269e22fcdbdee97ab4ad02112d",
+      "size_bytes": 2646044
+    },
+    "listening_excerpts/02_left_active_right_quiet_orig_stereo.wav": {
+      "sha256": "98f3defe98c970f054b17e0e2ab6b865c57c5afeac928de910d1d9bf429ef728",
+      "size_bytes": 3175278
+    },
+    "listening_excerpts/06_climax_right_dominant_left_centered.wav": {
+      "sha256": "08eeca6a1a1b15d686e5a59b742b549e1dcb14493f1490952a1e63b597e37a32",
+      "size_bytes": 3528044
+    },
+    "listening_excerpts/02_left_active_right_quiet_diff_side.wav": {
+      "sha256": "885a1533198fdd2acc3b3ec70a2aed936253ad3eb7699102bfb8058daaf6a1bf",
+      "size_bytes": 3175244
+    },
+    "listening_excerpts/02_left_active_right_quiet_left_centered.wav": {
+      "sha256": "f8e260704b280a5c70fa3febfb9909a15abfe0dbbd8b44d6e62229c9f171e89b",
+      "size_bytes": 3175244
+    },
+    "listening_excerpts/03_transition_dropout_onset_orig_stereo.wav": {
+      "sha256": "5338620b46933f675776d6c45cff92c265d8f6e33504ff325789ae4876287cd6",
+      "size_bytes": 3528078
+    },
+    "listening_excerpts/05_left_dead_speech_on_right_left_centered.wav": {
+      "sha256": "69f97837e4bccd7256d0d23f2f012b67eec3a924d19c562ae9a2700502b49980",
+      "size_bytes": 3528044
+    },
+    "listening_excerpts/04_balanced_both_active_right_centered.wav": {
+      "sha256": "491304caf113981da12ce2c00bb20dd87dd0365ba15999e5576a6ddca4ed6fc0",
+      "size_bytes": 3528044
+    },
+    "listening_excerpts/05_left_dead_speech_on_right_diff_side.wav": {
+      "sha256": "b6559a740d6885ca4d6a6be727e0f792c6e4436db5320368e0a8f8e889dc8a49",
+      "size_bytes": 3528044
+    },
+    "listening_excerpts/01_intro_dual_mono_orig_stereo.wav": {
+      "sha256": "9a2f2fc72b4c13bd31c5439a9768fde0482d60771500317f8654cf094994487c",
+      "size_bytes": 2646078
+    },
+    "listening_excerpts/04_balanced_both_active_left_centered.wav": {
+      "sha256": "5eeb4d8cd9a88f1b229b61027bee1e32be62b4d15714050b0ba90edd7c39ba96",
+      "size_bytes": 3528044
+    },
+    "listening_excerpts/03_transition_dropout_onset_left_centered.wav": {
+      "sha256": "e90b3ebcd4be6c83fcd6a98f587f388c4b1b5f7e5c8b9efe4bea3f476d6cb827",
+      "size_bytes": 3528044
+    },
+    "listening_excerpts/05_left_dead_speech_on_right_orig_stereo.wav": {
+      "sha256": "50021209de58551aea414789d7225e9274900f309434e4b6b2071d0782c18660",
+      "size_bytes": 3528078
+    },
+    "listening_excerpts/01_intro_dual_mono_right_centered.wav": {
+      "sha256": "d5aa2fc19a9af5d4ae1e69a3551ed89883465fddf78b895afd63b48cbb74a0dc",
+      "size_bytes": 2646044
+    },
+    "listening_excerpts/02_left_active_right_quiet_mono_sum.wav": {
+      "sha256": "63a5afacdd6047462fbd07f5ce122d18adbca620775b58cc39ff68e340b51254",
+      "size_bytes": 3175244
+    },
+    "listening_excerpts/05_left_dead_speech_on_right_right_centered.wav": {
+      "sha256": "432b978fd30fd8464cdeb1dc9cf5977bb0c5c2008c003c3afeb06e0c196298ad",
+      "size_bytes": 3528044
+    },
+    "listening_excerpts/04_balanced_both_active_orig_stereo.wav": {
+      "sha256": "559909810c9cfb5bb048f29ac4595b0fd5c3b842bf89800b9703e6437f071fd1",
+      "size_bytes": 3528078
+    },
+    "listening_excerpts/06_climax_right_dominant_right_centered.wav": {
+      "sha256": "3a2e4e9ed08263329c28676bb586c595a54ff06f2bf354ab8353b98ea28f147c",
+      "size_bytes": 3528044
+    },
+    "listening_excerpts/04_balanced_both_active_mono_sum.wav": {
+      "sha256": "65c909d5f8b3865f20eceb631fbe949309d6050b2dff63b98050005e3c2851ce",
+      "size_bytes": 3528044
+    },
+    "listening_excerpts/06_climax_right_dominant_diff_side.wav": {
+      "sha256": "d44ae3af923a42d9f1b48810a8edd049ef0f85e38b720e3c4f3afc39dd5a672f",
+      "size_bytes": 3528044
+    },
+    "listening_excerpts/03_transition_dropout_onset_mono_sum.wav": {
+      "sha256": "cdd81ed81efc31be3a202346fd7dc14e362a73b364a99723f6c13c77921b8851",
+      "size_bytes": 3528044
+    },
+    "listening_excerpts/06_climax_right_dominant_orig_stereo.wav": {
+      "sha256": "15ee064196da47a41128662b237bf09bd31c446d449fe3d51f8d8ab5b44cd52d",
+      "size_bytes": 3528078
+    },
+    "listening_excerpts/01_intro_dual_mono_mono_sum.wav": {
+      "sha256": "b044733192b36e9fa480f833330e68a22a563613e1fa95821a63e11e97ba0327",
+      "size_bytes": 2646044
+    },
+    "listening_excerpts/04_balanced_both_active_diff_side.wav": {
+      "sha256": "03de76676bdba5b63028466634525e5cdb79786a606013089b813da5e3e7b312",
+      "size_bytes": 3528044
+    },
+    "listening_excerpts/03_transition_dropout_onset_right_centered.wav": {
+      "sha256": "cadcac6b16c05ee0444bceadefb22b7c875f55806a4a41683f7d692d8af4981f",
+      "size_bytes": 3528044
+    },
+    "listening_excerpts/02_left_active_right_quiet_right_centered.wav": {
+      "sha256": "f5d8a63d8efcf438bde2e287d446b6be38fb65d4c759344c0bfa9e5bb1e1ffa4",
+      "size_bytes": 3175244
+    },
+    "listening_excerpts/03_transition_dropout_onset_diff_side.wav": {
+      "sha256": "d1b4520e14df162f17a378381dc1034ffb137636d5404a196bfbd7c40f495afc",
+      "size_bytes": 3528044
+    },
+    "listening_excerpts/01_intro_dual_mono_diff_side.wav": {
+      "sha256": "5cfee6cd999d25375d18647ed1ab3d467324626c4481dfc2757cea6a607cf24c",
+      "size_bytes": 2646044
+    },
+    "listening_excerpts/05_left_dead_speech_on_right_mono_sum.wav": {
+      "sha256": "36eb9177926fd53361b0638c5e673ae503b6d7e12588b2116c4d52917c016ad2",
+      "size_bytes": 3528044
+    },
+    "adversarial_verification_report.md": {
+      "sha256": "d70dcfc34b7b7f6fe03861f85a319a1e0ceff2c140c5d600f5594ad27fd0bfd7",
+      "size_bytes": 19172
+    }
+  },
+  "environment": {
+    "os": "Linux x86_64",
+    "python_version": "3.10.12",
+    "ffmpeg_version": "ffmpeg version 7.0.2-static https://johnvansickle.com/ffmpeg/  Copyright (c) 2000-2024 the FFmpeg developers"
+  },
+  "reproducibility": {
+    "stream_analysis_command": "python3 /home/ubuntu/hatim/5z/run_full_forensic_analysis.py",
+    "listening_excerpts_command": "python3 /home/ubuntu/hatim/5z/generate_listening_excerpts.py"
+  }
+}

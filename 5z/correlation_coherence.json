@@ -1,0 +1,14 @@
+{
+  "mean_broadband_correlation": -0.0595,
+  "median_broadband_correlation": -0.0087,
+  "percent_frames_below_0_1_correlation": 74.68,
+  "frequency_dependent_coherence_means": {
+    "low_under_300hz": 0.081,
+    "mid_300_3400hz": 0.027,
+    "high_above_3400hz": 0.047
+  },
+  "side_to_mid_energy_ratio_db": {
+    "mean": -0.11,
+    "median": 0.01
+  }
+}

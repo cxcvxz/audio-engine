@@ -1,0 +1,178 @@
+{
+  "format": 1,
+  "restore": {
+    "/home/ubuntu/hatim/tools/AtmosBwfAuthor/AtmosBwfAuthor.csproj": {}
+  },
+  "projects": {
+    "/home/ubuntu/hatim/tools/AtmosBwfAuthor/AtmosBwfAuthor.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/ubuntu/hatim/tools/AtmosBwfAuthor/AtmosBwfAuthor.csproj",
+        "projectName": "AtmosBwfAuthor",
+        "projectPath": "/home/ubuntu/hatim/tools/AtmosBwfAuthor/AtmosBwfAuthor.csproj",
+        "packagesPath": "/home/ubuntu/.nuget/packages/",
+        "outputPath": "/home/ubuntu/hatim/tools/AtmosBwfAuthor/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/ubuntu/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/ubuntu/hatim/tools/cavern/Cavern.Format/Cavern.Format.csproj": {
+                "projectPath": "/home/ubuntu/hatim/tools/cavern/Cavern.Format/Cavern.Format.csproj"
+              },
+              "/home/ubuntu/hatim/tools/cavern/Cavern/Cavern.csproj": {
+                "projectPath": "/home/ubuntu/hatim/tools/cavern/Cavern/Cavern.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.133/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/ubuntu/hatim/tools/cavern/Cavern.Format/Cavern.Format.csproj": {
+      "version": "2.1.0",
+      "restore": {
+        "projectUniqueName": "/home/ubuntu/hatim/tools/cavern/Cavern.Format/Cavern.Format.csproj",
+        "projectName": "Cavern.Format",
+        "projectPath": "/home/ubuntu/hatim/tools/cavern/Cavern.Format/Cavern.Format.csproj",
+        "packagesPath": "/home/ubuntu/.nuget/packages/",
+        "outputPath": "/home/ubuntu/hatim/tools/cavern/Cavern.Format/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/ubuntu/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.1"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.1": {
+            "targetAlias": "netstandard2.1",
+            "projectReferences": {
+              "/home/ubuntu/hatim/tools/cavern/Cavern/Cavern.csproj": {
+                "projectPath": "/home/ubuntu/hatim/tools/cavern/Cavern/Cavern.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "targetAlias": "netstandard2.1",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "NETStandard.Library": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.133/RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/ubuntu/hatim/tools/cavern/Cavern/Cavern.csproj": {
+      "version": "2.1.0",
+      "restore": {
+        "projectUniqueName": "/home/ubuntu/hatim/tools/cavern/Cavern/Cavern.csproj",
+        "projectName": "Cavern",
+        "projectPath": "/home/ubuntu/hatim/tools/cavern/Cavern/Cavern.csproj",
+        "packagesPath": "/home/ubuntu/.nuget/packages/",
+        "outputPath": "/home/ubuntu/hatim/tools/cavern/Cavern/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/ubuntu/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.1"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.1": {
+            "targetAlias": "netstandard2.1",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "targetAlias": "netstandard2.1",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "NETStandard.Library": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.133/RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<NUGENAudioPreset RegistryPath="HaloUpmix_1" Version="1.0.0.1">
+  <Parameters Routing="1" TimecodeFramerate="0.00600000005" ParamMapVersion="0.00100000005"
+              AudioThru="1" DialogIsolate="0" DialogExtractionAggression="0.5"
+              DialogAttack="0.300000012" DialogRelease="0.75" DialogMixInC="0"
+              DE_RampS="0.5" DE_Stability="0" DDGate0="0.400000006" DDGate1="0.300000012"
+              DDGate2="0.300000012" DialogExtractionActive="0" DialogExtractionStrength="0.75"
+              UpmixPsdWidth="0.800000012" ShelfFreq="0.680080116" ShelfGain="0.23499997"
+              ShelfEnable="1" Lfe="1" LfeFreq="0.685000062" LfeSplit="0" LfeGain="0.507727087"
+              Divergence="0.424145162" FadeFS="0.161038309" FadeSB="0.16" Diffusion="0.53000015"
+              BackBoost="1" DivergeLfcEnable="0" DivergeLfcAmount="1" DivergeLfcFreq="0.215338275"
+              DownmixC="0.000999999931" DownmixS="0.000999999931" DownmixB="0.000999999931"
+              DownmixLfe="0.00300000003" DownmixExact="0" Bypass="0" MonitorSource="0"
+              MonitorUpmix="1" MonitorCLF="0" MonitorLsRs="0" MonitorC="0"
+              MonitorLfe="0" MonitorLLs="0" MonitorRRs="0" MonitorLC="0" MonitorCR="0"
+              MonitorLbRb="0" MonitorLsLb="0" MonitorLLb="0" MonitorDownmix="0"
+              MonitorDelta="0" TrimSource0="0.853658557" TrimSource1="0.853658557"
+              Trim0="0.853658557" Trim1="0.853658557" Trim2="0.853658557" Trim3="0.853658557"
+              Trim4="0.853658557" Trim5="0.853658557" Trim6="0.853658557" Trim7="0.853658557"
+              MuteSource0="0" MuteSource1="0" Mute0="0" Mute1="0" Mute2="0"
+              Mute3="0" Mute4="0" Mute5="0" Mute6="0" Mute7="0" MuteDownmix0="0"
+              MuteDownmix1="0" Solo0="0" Solo1="0" Solo2="0" Solo3="0" Solo4="0"
+              Solo5="0" Solo6="0" Solo7="0" ArcLink="0" MixType="0.00499999989"
+              ColC="0.328000009" ColLR="0.328000009" ColLsRs="0.400000006"
+              ColLbRb="0.43599999" ColLfe="0.328000009" ColDiffusion="0.328000009"
+              ColButtonOn="0.328000009" ColButtonOff="0.323000014" ColMeterPeak="0.201000005"
+              ColText="0.328000009" Split1LM="0.892857134" Split2LM="0.821428597"
+              Split3LM="0.357142866" Split4LM="0" Col0LM="0.275999993" Col1LM="0.342000008"
+              Col2LM="0.107000001" Col3LM="0.107000001" Col4LM="0.107000001"/>
+</NUGENAudioPreset>
